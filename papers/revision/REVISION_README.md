@@ -1,6 +1,6 @@
 # RSV G revision analysis package
 
-The current source is `papers/RSV_G_SELECTION_PAPER.tex`. The revised PDFs were rebuilt and visually checked on 17 November 2026, including the completed second-pass analyses. The original submitted PDF and original FEL/MEME/GARD raw JSON remain unchanged from baseline commit `7e99fbf`.
+The current source is `papers/RSV_G_SELECTION_PAPER.tex`. The revised PDFs were rebuilt and visually checked on 17 November 2026, including the completed second-pass analyses. The original submitted PDF and original FEL/MEME/GARD raw JSON remain unchanged from baseline commit `0a0d2cf`.
 
 ## Current manuscript files
 
@@ -84,7 +84,7 @@ The sequence calibration is a longer computation. Its config fixes all four scen
 
 Existing completed `result.json` files are reused for an interrupted run; the configuration must match. Preserve the archived run and use a separate checkout to regenerate it independently. `summary.csv` reports every scenario against both targets, with exact binomial confidence intervals; `replicates.csv`, raw alignments, truth sets, FEL JSON and console logs are retained. Fixed nucleotide-tree branch lengths are converted to codon-state units with scale 3. Any non-ACGT codon is wholly missing. These implementation choices are explicit, and development unit/mask checks are documented in `notes/simulation_development.md`.
 
-`revision_build.py` uses immutable commit `7e99fbf` to identify changed lines for the blue-marked manuscript and temporary root-level TeX inputs so Tectonic resolves relative figure paths correctly. Temporary files are removed. Rendering QA checks the final PDFs, including the reformatted Table 2 and supplemental eligibility ranges.
+`revision_build.py` uses immutable commit `0a0d2cf` to identify changed lines for the blue-marked manuscript and temporary root-level TeX inputs so Tectonic resolves relative figure paths correctly. Temporary files are removed. Rendering QA checks the final PDFs, including the reformatted Table 2 and supplemental eligibility ranges.
 
 ## Reviewer-to-evidence map
 

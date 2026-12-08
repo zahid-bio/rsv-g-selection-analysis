@@ -1,14 +1,14 @@
 """Build clean/blue-marked manuscripts, response and cover PDFs with Tectonic.
 Run from any directory: python code/revision_build.py --tectonic /path/to/tectonic
 Use --include-letters for locally held journal correspondence (not published).
-Original baseline is immutable git commit 7e99fbf. Blue marks changed text;
+Original baseline is immutable git commit 0a0d2cf. Blue marks changed text;
 complete replacement tables and revised figures are identified as revised.
 """
 import argparse,subprocess,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'papers/revision'
 def marked_source(source):
- baseline=subprocess.check_output(['git','show','7e99fbf:papers/RSV_G_SELECTION_PAPER.tex'],cwd=ROOT,text=True)
+ baseline=subprocess.check_output(['git','show','0a0d2cf:papers/RSV_G_SELECTION_PAPER.tex'],cwd=ROOT,text=True)
  old=set(baseline.splitlines());lines=[];in_document=False
  for line in source.splitlines():
   if line==r'\begin{document}':in_document=True
