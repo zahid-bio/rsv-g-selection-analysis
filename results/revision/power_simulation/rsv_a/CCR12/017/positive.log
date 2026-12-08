@@ -1,0 +1,43 @@
+IQ-TREE version 3.1.3 for Linux x86 64-bit built Nov  7 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Zahidsdesktop (AVX2, FMA3, 31 GB RAM)
+Command: /tmp/rsv-iqtree-source/build/iqtree3 --alisim /home/zahid/Documents/RSV-G/rsv-g-selection-analysis/results/revision/power_simulation/rsv_a/CCR12/017/positive -m MG{5}+F1X4{0.405159861978/0.319684065660/0.106597921695/0.168558150667}+G4{0.5} -t /home/zahid/Documents/RSV-G/rsv-g-selection-analysis/results/rsv_a_codon_iqtree.treefile --length 966 --out-format fasta -seed 731171 -T 1 --branch-scale 3 --prefix /home/zahid/Documents/RSV-G/rsv-g-selection-analysis/results/revision/power_simulation/rsv_a/CCR12/017/positive
+Seed:    731171 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Nov  7 20:39:46 2026
+Kernel:  AVX+FMA - 1 threads (16 CPU cores detected)
+
+[Alignment Simulator] Executing
+ - Tree filepath: /home/zahid/Documents/RSV-G/rsv-g-selection-analysis/results/rsv_a_codon_iqtree.treefile
+ - Length of output sequences: 966
+ - Model: MG{5}+F1X4{0.405159861978/0.319684065660/0.106597921695/0.168558150667}+G4{0.5}
+ - Number of output datasets: 1
+ - Number of threads: 1
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: MG+F1X4+G4
+
+Nonsynonymous/synonymous ratio (omega): 5.000
+Transition/transversion ratio (kappa): 1.000
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.500
+
+ Category  Relative_rate  Proportion
+  1         0.033          0.250
+  2         0.252          0.250
+  3         0.820          0.250
+  4         2.894          0.250
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+Nonsynonymous/synonymous ratio (omega): 5.000
+Transition/transversion ratio (kappa): 1.000
+An alignment written to /home/zahid/Documents/RSV-G/rsv-g-selection-analysis/results/revision/power_simulation/rsv_a/CCR12/017/positive.fa
+Screen log file: /home/zahid/Documents/RSV-G/rsv-g-selection-analysis/results/revision/power_simulation/rsv_a/CCR12/017/positive.log
+[Alignment Simulator] Done
+Simulation CPU time: 0.079 sec (0h:0m:0s)
+Simulation wall-clock time: 0.088 sec (0h:0m:0s)
+
+Date and Time: Sat Nov  7 20:39:46 2026

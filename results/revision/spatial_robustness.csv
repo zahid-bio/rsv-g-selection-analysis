@@ -1,0 +1,9 @@
+dataset,method,block_codons,replicates,rank_biserial,p_one_sided,seed
+rsv_a,circular_shift,all,322,-0.26357142857142857,0.059006211180124224,not random; all offsets including identity
+rsv_a,random_origin_block_permutation,5,10000,-0.26357142857142857,0.011998800119988001,20261112
+rsv_a,random_origin_block_permutation,10,10000,-0.26357142857142857,0.012698730126987301,20261117
+rsv_a,random_origin_block_permutation,20,10000,-0.26357142857142857,0.0156984301569843,20261127
+rsv_b,circular_shift,all,336,-0.15426587301587302,0.10119047619047619,not random; all offsets including identity
+rsv_b,random_origin_block_permutation,5,10000,-0.15426587301587302,0.065993400659934,20261112
+rsv_b,random_origin_block_permutation,10,10000,-0.15426587301587302,0.05629437056294371,20261117
+rsv_b,random_origin_block_permutation,20,10000,-0.15426587301587302,0.06209379062093791,20261127

@@ -3,11 +3,15 @@ from Bio import SeqIO
 
 SIGNAL_PEPTIDE = 16
 HA1_LENGTH = 329
+REFERENCE_ID = "U26830.1"  # Validated against curated H3 A/Aichi/2/1968 P03437
 
 
 def build_column_to_h3(prot_aln_path):
-    recs = list(SeqIO.parse(prot_aln_path, "fasta"))
-    ref = min(recs, key=lambda r: str(r.seq).count("-"))
+    with open(prot_aln_path) as handle:
+        recs = list(SeqIO.parse(handle, "fasta"))
+    ref = next((r for r in recs if r.id == REFERENCE_ID), None)
+    if ref is None:
+        raise ValueError(f"Validated H3 reference {REFERENCE_ID} is missing")
     col_to_h3 = {}
     precursor_idx = 0
     for col, aa in enumerate(str(ref.seq), start=1):
@@ -45,7 +49,7 @@ def main():
         for m in mapped:
             w.writerow(m)
 
-    print(f"reference sequence used : {ref_id} (fewest gaps)")
+    print(f"reference sequence used : {ref_id} (validated H3 numbering reference)")
     print(f"signal peptide offset   : {SIGNAL_PEPTIDE}  (mature HA1 = precursor - 16)")
     print(f"selected sites total    : {len(rows)}")
     print(f"  mapped into HA1        : {in_ha1}")

@@ -1,0 +1,117 @@
+\begin{table}[H]
+\centering
+\small
+\ifdefined\MARKED\color{blue}\fi
+\setlength{\tabcolsep}{5pt}
+\caption{\ifdefined\MARKED\color{blue}\fi Spatial sensitivity of the CCR-versus-mucin contrast. Circular shifts enumerate all offsets including identity; block permutations use random origins. These conditional comparisons do not propagate tree or site-estimation uncertainty.}
+\label{tab:spatial}
+\begin{tabular}{llrrr}
+\toprule
+Target & Scheme & Replicates & $r_{bc}$ & One-sided $p$ \\
+\midrule
+RSV-A & Circular shift & 322 & -0.264 & 0.0590 \\
+RSV-A & Blocks: 5 codons & 10000 & -0.264 & 0.0120 \\
+RSV-A & Blocks: 10 codons & 10000 & -0.264 & 0.0127 \\
+RSV-A & Blocks: 20 codons & 10000 & -0.264 & 0.0157 \\
+RSV-B & Circular shift & 336 & -0.154 & 0.1012 \\
+RSV-B & Blocks: 5 codons & 10000 & -0.154 & 0.0660 \\
+RSV-B & Blocks: 10 codons & 10000 & -0.154 & 0.0563 \\
+RSV-B & Blocks: 20 codons & 10000 & -0.154 & 0.0621 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[H]
+\centering
+\small
+\ifdefined\MARKED\color{blue}\fi
+\setlength{\tabcolsep}{5pt}
+\caption{\ifdefined\MARKED\color{blue}\fi RSV-A pair-exclusion sensitivities (KC297324.1 and KU955276.1). Alignment columns are retained. FEL is refitted on either the pruned original topology or an independently re-inferred IQ-TREE/ModelFinder topology; TN+F+I+R2 is selected again.}
+\label{tab:outlier}
+\begin{tabular}{lrrr}
+\toprule
+Quantity & Original & Pruned & Re-inferred \\
+\midrule
+Taxa & 108 & 106 & 106 \\
+CCR/mucin codons & 42/100 & 42/100 & 42/100 \\
+CCR-minus-mucin $r_{bc}$ & -0.264 & -0.285 & -0.283 \\
+Conventional MWU $p$ & 0.00662 & 0.00366 & 0.00387 \\
+Circular-shift $p$ & 0.0590 & 0.0342 & 0.0342 \\
+Block 5-codon $p$ & 0.0120 & 0.0052 & 0.0056 \\
+Block 10-codon $p$ & 0.0127 & 0.0064 & 0.0068 \\
+Block 20-codon $p$ & 0.0157 & 0.0090 & 0.0093 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[H]
+\centering
+\small
+\ifdefined\MARKED\color{blue}\fi
+\setlength{\tabcolsep}{5pt}
+\caption{\ifdefined\MARKED\color{blue}\fi Coordinate eligibility. Listed ranges are unmappable alignment codons, not missing A2 reference positions. RSV-B A2 residues 285--288 have no alignment column; all CCR/CX3C residues are retained. Complete per-column eligibility is deposited in \texttt{results/revision/codon\_eligibility.csv}.}
+\label{tab:eligibility}
+\begin{tabular}{lrrrp{5.2cm}}
+\toprule
+Target & Aligned & Mapped & Unmapped & Unmapped alignment codons \\
+\midrule
+RSV-A & 322 & 298 & 24 & 266--289 \\
+RSV-B & 336 & 294 & 42 & 1--17, 229, 264--266, 274--290, 333--336 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[H]
+\centering
+\small
+\ifdefined\MARKED\color{blue}\fi
+\setlength{\tabcolsep}{5pt}
+\caption{\ifdefined\MARKED\color{blue}\fi Complete exploratory coverage/rate-scale sensitivity grid. Raw denotes $\beta-\alpha$; nonzero excludes jointly zero rate estimates; relative denotes $(\beta-\alpha)/(\beta+\alpha)$. Coverage is the minimum fraction of unambiguous codons. Each subtype reports CCR/mucin codon counts, rank-biserial contrast and all-offset circular-shift $p$. Rates and eligibility move together. All comparisons are post hoc and unadjusted.}
+\label{tab:coverage}
+\begin{tabular}{llrrrrrr}
+\toprule
+Metric & Coverage & \multicolumn{3}{c}{RSV-A: $n$, $r_{bc}$, $p$} & \multicolumn{3}{c}{RSV-B: $n$, $r_{bc}$, $p$} \\
+\midrule
+Raw/all & 0\% & 42/100 & -0.264 & 0.0590 & 42/96 & -0.154 & 0.1012 \\
+Raw/all & 90\% & 42/99 & -0.256 & 0.0776 & 40/93 & -0.136 & 0.1786 \\
+Raw/all & 95\% & 42/99 & -0.256 & 0.0776 & 40/87 & -0.126 & 0.2173 \\
+Raw/all & 100\% & 42/96 & -0.247 & 0.0714 & 40/86 & -0.116 & 0.2470 \\
+Raw/nonzero & 0\% & 28/91 & -0.401 & 0.0342 & 23/84 & -0.286 & 0.0774 \\
+Raw/nonzero & 90\% & 28/90 & -0.395 & 0.0342 & 23/81 & -0.259 & 0.1429 \\
+Raw/nonzero & 95\% & 28/90 & -0.395 & 0.0342 & 23/75 & -0.241 & 0.1696 \\
+Raw/nonzero & 100\% & 28/87 & -0.385 & 0.0342 & 23/74 & -0.230 & 0.1726 \\
+Relative/nonzero & 0\% & 28/91 & -0.461 & 0.1304 & 23/84 & -0.431 & 0.0327 \\
+Relative/nonzero & 90\% & 28/90 & -0.459 & 0.1335 & 23/81 & -0.410 & 0.0387 \\
+Relative/nonzero & 95\% & 28/90 & -0.459 & 0.1335 & 23/75 & -0.397 & 0.0625 \\
+Relative/nonzero & 100\% & 28/87 & -0.448 & 0.1398 & 23/74 & -0.388 & 0.0685 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[p]
+\centering
+\begingroup\singlespacing\scriptsize
+\ifdefined\MARKED\color{blue}\fi
+\setlength{\tabcolsep}{5pt}
+\caption{\ifdefined\MARKED\color{blue}\fi Sequence-to-FEL calibration on the observed phylogenies. All 160 fits are included (20 per subtype/scenario). Positive sites use $\omega=5$ against background $\omega=0.5$. Rejection uses the exact hypergeometric analogue of the original enrichment test at 0.05 per target without multiplicity adjustment; intervals are exact 95\% binomial confidence intervals. The final column is the mean number of mapped screening-positive sites. Both targets are reported in every scenario, including off-target comparisons. These are model-dependent estimates with limited Monte Carlo precision, not sampling/topology-averaged power.}
+\label{tab:sequence_power}
+\begin{tabular}{lllrlr}
+\toprule
+Target & True positives & Test region & Rejects & Rejection \% [95\% CI] & Mean detected \\
+\midrule
+RSV-A & None & CCR & 0/20 & 0 [0.0, 16.8] & 0.30 \\
+RSV-A & None & CX3C & 0/20 & 0 [0.0, 16.8] & 0.30 \\
+RSV-A & 3 CCR & CCR & 0/20 & 0 [0.0, 16.8] & 0.70 \\
+RSV-A & 3 CCR & CX3C & 0/20 & 0 [0.0, 16.8] & 0.70 \\
+RSV-A & 12 CCR & CCR & 2/20 & 10 [1.2, 31.7] & 0.75 \\
+RSV-A & 12 CCR & CX3C & 0/20 & 0 [0.0, 16.8] & 0.75 \\
+RSV-A & 3 CX3C & CCR & 1/20 & 5 [0.1, 24.9] & 0.70 \\
+RSV-A & 3 CX3C & CX3C & 6/20 & 30 [11.9, 54.3] & 0.70 \\
+RSV-B & None & CCR & 0/20 & 0 [0.0, 16.8] & 0.45 \\
+RSV-B & None & CX3C & 0/20 & 0 [0.0, 16.8] & 0.45 \\
+RSV-B & 3 CCR & CCR & 0/20 & 0 [0.0, 16.8] & 0.30 \\
+RSV-B & 3 CCR & CX3C & 1/20 & 5 [0.1, 24.9] & 0.30 \\
+RSV-B & 12 CCR & CCR & 1/20 & 5 [0.1, 24.9] & 0.50 \\
+RSV-B & 12 CCR & CX3C & 1/20 & 5 [0.1, 24.9] & 0.50 \\
+RSV-B & 3 CX3C & CCR & 0/20 & 0 [0.0, 16.8] & 0.50 \\
+RSV-B & 3 CX3C & CX3C & 4/20 & 20 [5.7, 43.7] & 0.50 \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}

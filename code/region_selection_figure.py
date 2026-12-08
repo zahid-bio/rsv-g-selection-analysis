@@ -53,9 +53,9 @@ def panel(ax, label, title):
     cm = tests.get("CCR_vs_Mucin_dNdS_less", {})
     lines = []
     if kw:
-        lines.append(f"Kruskal-Wallis: H={kw['H']:.2f}, p={kw['p']:.3g}")
+        lines.append(f"Exploratory KW: H={kw['H']:.2f}, p={kw['p']:.3g}")
     if cm:
-        lines.append(f"CCR<Mucin (MWU): p={cm['p_one_sided_CCR_lower']:.3g}, "
+        lines.append(f"Exploratory MWU: p={cm['p_one_sided_CCR_lower']:.3g}, "
                      f"rbc={cm['rank_biserial']:+.2f}")
     ax.text(0.02, 0.02, "\n".join(lines), transform=ax.transAxes,
             fontsize=8, va="bottom", ha="left",
@@ -66,11 +66,11 @@ def main():
     fig, axes = plt.subplots(1, 2, figsize=(11, 5), sharey=True)
     panel(axes[0], "rsv_a", "RSV-A  (per-codon selection by region)")
     panel(axes[1], "rsv_b", "RSV-B  (per-codon selection by region)")
-    fig.suptitle("Region-level selection pressure on RSV G: CCR is more constrained than the mucin domain",
+    fig.suptitle("RSV G regional FEL rate estimates (descriptive; shared-tree uncertainty not propagated)",
                  fontsize=12, fontweight="bold")
     fig.tight_layout(rect=[0, 0, 1, 0.96])
     out = FIG_DIR / "rsv_region_selection_dnds.png"
-    fig.savefig(out, dpi=200)
+    fig.savefig(out, dpi=300)
     print(f"wrote -> {out}")
 
 

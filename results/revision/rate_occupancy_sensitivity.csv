@@ -1,0 +1,25 @@
+dataset,metric,minimum_occupancy,n_ccr,n_mucin,rank_biserial,conventional_mwu_p,circular_shift_p,scope
+rsv_a,beta_minus_alpha,0,42,100,-0.26357142857142857,0.00662179358653065,0.059006211180124224,exploratory; filtered statistic; conditional on fit
+rsv_a,beta_minus_alpha,0.9,42,99,-0.2561327561327561,0.008116895860207508,0.07763975155279502,exploratory; filtered statistic; conditional on fit
+rsv_a,beta_minus_alpha,0.95,42,99,-0.2561327561327561,0.008116895860207508,0.07763975155279502,exploratory; filtered statistic; conditional on fit
+rsv_a,beta_minus_alpha,1.0,42,96,-0.2467757936507936,0.010580138773349068,0.07142857142857142,exploratory; filtered statistic; conditional on fit
+rsv_a,beta_minus_alpha_informative,0,28,91,-0.4014913657770801,0.000683946383692579,0.034161490683229816,exploratory; filtered statistic; conditional on fit
+rsv_a,beta_minus_alpha_informative,0.9,28,90,-0.3948412698412699,0.0008332395571768354,0.034161490683229816,exploratory; filtered statistic; conditional on fit
+rsv_a,beta_minus_alpha_informative,0.95,28,90,-0.3948412698412699,0.0008332395571768354,0.034161490683229816,exploratory; filtered statistic; conditional on fit
+rsv_a,beta_minus_alpha_informative,1.0,28,87,-0.3854679802955665,0.0011201231938971757,0.034161490683229816,exploratory; filtered statistic; conditional on fit
+rsv_a,relative_beta_minus_alpha,0,28,91,-0.46114599686028257,0.00011777908769665366,0.13043478260869565,exploratory; filtered statistic; conditional on fit
+rsv_a,relative_beta_minus_alpha,0.9,28,90,-0.45912698412698416,0.00012788219323569107,0.13354037267080746,exploratory; filtered statistic; conditional on fit
+rsv_a,relative_beta_minus_alpha,0.95,28,90,-0.45912698412698416,0.00012788219323569107,0.13354037267080746,exploratory; filtered statistic; conditional on fit
+rsv_a,relative_beta_minus_alpha,1.0,28,87,-0.44786535303776687,0.00019140399510953713,0.13975155279503104,exploratory; filtered statistic; conditional on fit
+rsv_b,beta_minus_alpha,0,42,96,-0.15426587301587302,0.07422736846244206,0.10119047619047619,exploratory; filtered statistic; conditional on fit
+rsv_b,beta_minus_alpha,0.9,40,93,-0.13602150537634405,0.10649519432401267,0.17857142857142858,exploratory; filtered statistic; conditional on fit
+rsv_b,beta_minus_alpha,0.95,40,87,-0.12586206896551722,0.12694741604452686,0.21726190476190477,exploratory; filtered statistic; conditional on fit
+rsv_b,beta_minus_alpha,1.0,40,86,-0.11569767441860468,0.14760430985145423,0.24702380952380953,exploratory; filtered statistic; conditional on fit
+rsv_b,beta_minus_alpha_informative,0,23,84,-0.2857142857142857,0.018335018144009504,0.07738095238095238,exploratory; filtered statistic; conditional on fit
+rsv_b,beta_minus_alpha_informative,0.9,23,81,-0.2592592592592593,0.0295316904198195,0.14285714285714285,exploratory; filtered statistic; conditional on fit
+rsv_b,beta_minus_alpha_informative,0.95,23,75,-0.24057971014492752,0.04133972497059601,0.16964285714285715,exploratory; filtered statistic; conditional on fit
+rsv_b,beta_minus_alpha_informative,1.0,23,74,-0.23031727379553468,0.048620754053198385,0.17261904761904762,exploratory; filtered statistic; conditional on fit
+rsv_b,relative_beta_minus_alpha,0,23,84,-0.4311594202898551,0.0008025118062009168,0.03273809523809524,exploratory; filtered statistic; conditional on fit
+rsv_b,relative_beta_minus_alpha,0.9,23,81,-0.41009125067096086,0.0014029124431730413,0.03869047619047619,exploratory; filtered statistic; conditional on fit
+rsv_b,relative_beta_minus_alpha,0.95,23,75,-0.39652173913043476,0.0020988377088153533,0.0625,exploratory; filtered statistic; conditional on fit
+rsv_b,relative_beta_minus_alpha,1.0,23,74,-0.3883666274970623,0.0025605599116223787,0.06845238095238096,exploratory; filtered statistic; conditional on fit

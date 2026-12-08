@@ -1,0 +1,80 @@
+[
+  {
+    "dataset": "rsv_a",
+    "method": "FEL",
+    "analysis_version": "2.6",
+    "settings": {
+      "ci": 0,
+      "multihit": "None",
+      "pvalue": 0.1,
+      "resample": 0,
+      "site-filter": {
+        "site-filter": null,
+        "site-save-filter": null
+      },
+      "srv": 1
+    },
+    "fit_models": [
+      "Global MG94xREV",
+      "Nucleotide GTR"
+    ]
+  },
+  {
+    "dataset": "rsv_a",
+    "method": "MEME",
+    "analysis_version": "4.1",
+    "settings": {
+      "Imputed States": 0,
+      "fit-mode": 0,
+      "multihit": "None",
+      "rates": 2,
+      "site-filter": {
+        "site-filter": null,
+        "site-save-filter": null
+      }
+    },
+    "fit_models": [
+      "Global MG94xREV",
+      "Nucleotide GTR"
+    ]
+  },
+  {
+    "dataset": "rsv_b",
+    "method": "FEL",
+    "analysis_version": "2.6",
+    "settings": {
+      "ci": 0,
+      "multihit": "None",
+      "pvalue": 0.1,
+      "resample": 0,
+      "site-filter": {
+        "site-filter": null,
+        "site-save-filter": null
+      },
+      "srv": 1
+    },
+    "fit_models": [
+      "Global MG94xREV",
+      "Nucleotide GTR"
+    ]
+  },
+  {
+    "dataset": "rsv_b",
+    "method": "MEME",
+    "analysis_version": "4.1",
+    "settings": {
+      "Imputed States": 0,
+      "fit-mode": 0,
+      "multihit": "None",
+      "rates": 2,
+      "site-filter": {
+        "site-filter": null,
+        "site-save-filter": null
+      }
+    },
+    "fit_models": [
+      "Global MG94xREV",
+      "Nucleotide GTR"
+    ]
+  }
+]

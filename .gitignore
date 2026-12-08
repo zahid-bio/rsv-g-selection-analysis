@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.entrez_secrets.txt
+papers/revision/*.log
+papers/revision/*.aux
+papers/revision/*.out
+papers/revision/*.toc
+
+# Local journal correspondence and submission working files
+tmp/
+output/
+papers/revision/Response_to_Reviewers.*
+papers/revision/Cover_Letter.*
+notes/submission_preflight.md
+notes/revision_second_pass.md

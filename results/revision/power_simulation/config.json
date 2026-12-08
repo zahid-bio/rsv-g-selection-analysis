@@ -1,0 +1,29 @@
+{
+  "replicates_per_dataset_scenario": 20,
+  "scenarios": {
+    "null": [
+      0,
+      null
+    ],
+    "CCR3": [
+      3,
+      "CCR"
+    ],
+    "CCR12": [
+      12,
+      "CCR"
+    ],
+    "CX3C3": [
+      3,
+      "CX3C"
+    ]
+  },
+  "seed_formula": "711000 + dataset_index*100000 + scenario_index*10000 + replicate*10",
+  "background_omega": 0.5,
+  "selected_omega": 5,
+  "rate_heterogeneity": "G4 shape 0.5",
+  "frequencies": "empirical F1X4 A/C/G/T",
+  "gap_mask": "whole codon missing if any original base is not A/C/G/T",
+  "generator_tree": "original archived IQ-TREE topology; nucleotide branch lengths multiplied by 3 for codon-state simulation",
+  "enrichment_rule": "exact hypergeometric one-sided p <= .05; simulation calibrates finite-site sequence-to-FEL pipeline, not sampling/tree inference"
+}

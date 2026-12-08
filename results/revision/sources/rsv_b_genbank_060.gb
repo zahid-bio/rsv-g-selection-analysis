@@ -1,0 +1,3516 @@
+LOCUS       KU954845                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 3496A/2013 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954845
+VERSION     KU954845.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="3496A/2013"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2013"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH56965.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTTTPPIHKNSVTISPNTKSETHHTTAQTKGRTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQFTVLDTTTSKHTERDTSASQSIALDTTTSK
+                     HTTQQQSLYSTTPENTPNSTQTPTASEPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacaac cacaccacca atccacaaaa actcagtcac aatatcacct
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcagaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa cttcgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaatt cactgtgctc gacacaacca catcaaaaca cacagaaaga
+      781 gacaccagcg cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac cacccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattccacc taa
+//
+
+LOCUS       KU954891                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 1854A/2010 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954891
+VERSION     KU954891.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="1854A/2010"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2010"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH57011.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTTTPPIHTNSATISPNTKSETHHTTAQTKGRTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTIKPTNKTPTKTTNKRDPKTPA
+                     KTPKKDTTINPTKKPTPKTTERDTSTPQSTVLDTTTSNHTERDTSTSQSIVLDTTTSK
+                     HTIQQQSLHSTTPGNTPNSTQTPTASEPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc tcataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacaac cacaccacca atccacacaa attcagccac aatatcacct
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcagaac ctctactcca
+      421 acacagaaca acaaaccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa cttcgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccatct gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac cataaaacca
+      601 acaaacaaaa cacccaccaa aaccacaaac aaaagagacc caaaaacacc agctaaaaca
+      661 ccgaaaaaag ataccaccat taacccaaca aaaaaaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaacca cacagaaaga
+      781 gacaccagca cctcacaatc tattgtgctc gacacaacca catcaaaaca cacaatccaa
+      841 cagcaatccc tccactcaac cacccccgga aacacaccca actccacaca gacacccaca
+      901 gcatccgagc cctccacatc aaattccacc taa
+//
+
+LOCUS       KU954994                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 1028A/2008 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954994
+VERSION     KU954994.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="1028A/2008"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2008"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH57114.1"
+                     /translation="MSKNKNQRTARTLEKTWGTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPEGVGPS
+                     KQPTTTPPIHTNSATISPNTKSETHHTTAQTKGRTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTIKPTNKPPTKTTNKRDPKTLA
+                     KTPEKETTINPTKRPTPKTTERDTSTPQSTVPDTTTSKHTERDTSTSQSIVLDTTTSK
+                     HTIQQQSLYSTTPGNTPNSTQTPIASEPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg gggtactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc tcataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aggggttggc
+      301 ccatccaaac aacccacaac cacaccacca atccacacaa attcagccac aatatcacct
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcagaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa cttcgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac cataaaacca
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagacc caaaaacact agccaaaaca
+      661 ccggaaaaag aaaccaccat taacccaaca aaaagaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaatc cactgtgccc gacacaacca catcaaaaca cacagaaaga
+      781 gacaccagca cctcacaatc tattgtgctc gacacaacca catcaaaaca tacaatccaa
+      841 cagcaatccc tctactcaac cacccccgga aacacaccca actccacaca aacacccata
+      901 gcatccgagc cctccacatc aaattccacc taa
+//
+
+LOCUS       KU954888                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 1893A/2010 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954888
+VERSION     KU954888.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="1893A/2010"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2010"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH57008.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTTTPPIHTNSATISPNTKSETHHTTAQTKGRTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTIKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSKHTERDTSTSQSTALDTTTSK
+                     HTTQQQSLYSTTPENTPNSTQTPTASDPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattga atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc tcataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacaac cacaccacca atccacacaa actcagccac aatatcacct
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcagaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa cttcgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tataaaaccc
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagacc ctaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaaaca cacagaaaga
+      781 gacaccagca cctcacaatc cactgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatccc tctactcaac cacccccgaa aacacaccaa actccacaca aacacccaca
+      901 gcatccgatc cttccacatc aaattccacc taa
+//
+
+LOCUS       KU954896                 954 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 1824A/2010 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954896
+VERSION     KU954896.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="1824A/2010"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2010"
+                     /note="group: B"
+     gene            1..954
+                     /gene="G"
+     CDS             1..954
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH57016.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTTTPPIHTNSATISPNTKSETHHTTAQTKGRTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTIKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQYTVLDTTTSKHTERGTSTSQSIVLDTTTSK
+                     HTIQQQSLHSTTPENTPNSTQTPTASEPSTSNSTQKLQSYA"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc tcataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tttcaccaga aagggttagc
+      301 ccatccaaac aacccacaac cacaccacca atccacacaa actcagccac aatatcacct
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcagaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa cttcgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac cataaaaccc
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagacc caaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaata cactgtgctc gacacaacca catcaaaaca cacagaaaga
+      781 ggcaccagca cctcacaatc cattgtgctc gacacaacca catcaaaaca cacaatccaa
+      841 cagcaatccc tccactcaac cacccccgaa aatacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctacc caaaaactcc agtcatatgc ttag
+//
+
+LOCUS       KU954970                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 1131A/2008 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954970
+VERSION     KU954970.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="1131A/2008"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2008"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH57090.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPEGVGPS
+                     KQPTTTPPIHTNSATISPNTKSETHHTTAQTKGRTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTIKPTNKPPTKTTNKRDPKTLA
+                     KTPEKETTINPTKRPTPKTTERDTSTPQSTVPDTTTSKHTERDTSTSQSIVLDTTTSK
+                     HTIQQQSLYSTTPGNTPNSTQTPIASEPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc tcataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aggggttggc
+      301 ccatccaaac aacccacaac cacaccacca atccacacaa attcagccac aatatcacct
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcagaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa cttcgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac cataaaacca
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagacc caaaaacact agccaaaaca
+      661 ccggaaaaag aaaccaccat taacccaaca aaaagaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaatc cactgtgccc gacacaacca catcaaaaca cacagaaaga
+      781 gacaccagca cctcacaatc tattgtgctc gacacaacca catcaaaaca tacaatccaa
+      841 cagcaatccc tctactcaac cacccccgga aacacaccca actccacaca aacacccata
+      901 gcatccgagc cctccacatc aaattccacc taa
+//
+
+LOCUS       KU954941                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 1336A/2009 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954941
+VERSION     KU954941.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="1336A/2009"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2009"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH57061.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTTTPPIHTNSATISPNTRSETHHTTAQTKGRTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSKHTERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTTPENTPNSTQTPTASEPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc tcataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacaac cacaccacca atccacacaa actcagccac aatatcacct
+      361 aatacaagat cagaaacaca ccatacaaca gcacaaacca aaggcagaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa cttcgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac cacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ctaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaaaca cacagaaaga
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac cacccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattccacc taa
+//
+
+LOCUS       MF445707                 948 bp    cRNA    linear   VRL 31-DEC-2019
+DEFINITION  Human respiratory syncytial virus B strain FJ111207-15 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   MF445707
+VERSION     MF445707.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 948)
+  AUTHORS   Su,Y., Wu,Y., Tian,R. and Liang,G.
+  TITLE     Gene variability of the human respiratory syncytial virus G and F
+            proteins in Fujian Province, Southeast China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 948)
+  AUTHORS   Su,Y., Wu,Y., Tian,R. and Liang,G.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUL-2017) Department of Clinical Laboratory, Fujian
+            Provincial Hospital, 134 East Street, Fuzhou, Fujian 350001, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..948
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="FJ111207-15"
+                     /isolation_source="nasopharyngeal swab"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="07-Dec-2011"
+                     /collected_by="Su Yueqing, Wu Yan'an, Tian Ruping"
+     gene            1..948
+                     /gene="G"
+     CDS             1..948
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ASU44390.1"
+                     /translation="MSKNKNQRTARTLEKTRDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTTTPPIHTNSATISPNTKSETHHTTAQTKGRTTTPTQNNKPSTKPRPKNPPNKPK
+                     DDYHFELFNFVPCSICGNNQLCKSICKTIPNNKPKKKPTTKPTNKPPTKTTNKRDPKT
+                     PAKTLKKETTINPTTKLTPKTTERDTSIPQSTVLDTTTSKHTERDTSTSQSTVLDTTT
+                     SKHTIQQQSLHSATPENTPNSTQTPTASEPSTSNSTQKL"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacccg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc tcataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat caccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacaac cacaccacca atccacacaa actcagccac aatatcacct
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcagaac caccactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtcctaaaa atccaccaaa taaaccaaaa
+      481 gatgattacc attttgaact gttcaacttc gttccctgta gtatatgtgg caacaatcaa
+      541 ctctgcaaat ccatttgcaa aacaatacca aacaataaac caaagaaaaa accaaccaca
+      601 aaacccacaa acaaaccacc caccaaaacc acaaacaaaa gagacccaaa aacaccagcc
+      661 aaaacactga aaaaagaaac caccatcaac ccaacaacaa aactaacccc caagaccaca
+      721 gaaagagaca ccagcatccc acaatccact gtgctcgaca caaccacatc aaaacacaca
+      781 gaaagagaca ccagcacctc acaatccact gtgctcgaca caaccacatc aaaacacaca
+      841 atccaacagc aatccctcca ctcagccacc cccgaaaaca cacccaactc cacacaaaca
+      901 cctacagcat ccgagccctc cacatcaaat tccacccaaa aactctag
+//
+
+LOCUS       KU954990                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 1042A/2008 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954990
+VERSION     KU954990.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="1042A/2008"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2008"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH57110.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTTTPPIHTNSATISPNTKSETHHTTEQTKGRTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTIKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSKHTERDTSTSQSIALDTTTSK
+                     HTIQQQSLYSTTPENTPNSTQTPTASDPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattga atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc tcataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacaac cacaccacca atccacacaa actcagccac aatatcacct
+      361 aatacaaaat cagaaacaca ccatacaaca gaacaaacca aaggcagaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa cttcgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tataaaaccc
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagacc ctaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaaaca cacagaaaga
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaatccaa
+      841 cagcaatccc tctactcaac cacccccgaa aacacaccaa actccacaca aacacccaca
+      901 gcatccgatc cctccacatc aaattccacc taa
+//
+
+LOCUS       KU954804                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 4038A/2014 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954804
+VERSION     KU954804.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="4038A/2014"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2014"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH56924.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTAIPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTTPENTPNSTQTPTASEPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagagttagc
+      301 ccatccaaac aacccacagc cataccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cacagaaaga
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac cacccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctacc taa
+//
+
+LOCUS       KU954952                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 1215A/2008 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954952
+VERSION     KU954952.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="1215A/2008"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2008"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH57072.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTTTPPIHTNSATISPNTKSETHHTTAQTKGRTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTIKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSKHTERDTSTSQSTALDTTTSK
+                     HTTQQQSLYSTTPENTPNSTQTPTASDPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattga atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc tcataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacaac cacaccacca atccacacaa actcagccac aatatcacct
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcagaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa cttcgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tataaaaccc
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagacc ctaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaaaca cacagaaaga
+      781 gacaccagca cctcacaatc cactgcgctt gacacaacca catcaaaaca cacaactcaa
+      841 cagcaatccc tctactcaac cacccccgaa aacacaccaa actccacaca aacacccaca
+      901 gcatccgatc cctccacatc aaattccacc taa
+//
+
+LOCUS       KU954841                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 3508A/2013 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954841
+VERSION     KU954841.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="3508A/2013"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2013"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH56961.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTTTPPIHTNSATISPNTKSETHHTTAQTKGRTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSKHTERDTSTPQSTALDTTTSK
+                     HTTQQQSLHSTTPENTPNSTQTPTASEPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagtcaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacaac tacaccacca atccacacaa actcagccac aatatcacct
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcagaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa cttcgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccatct gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaaaca cacagaaaga
+      781 gacaccagca ccccacaatc cactgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tccactcaac cacccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattccacc taa
+//
+
+LOCUS       KU954939                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 1346A/2009 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954939
+VERSION     KU954939.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="1346A/2009"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2009"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH57059.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSSS
+                     KQPTTTPPIHTNSATISPNTKSETHHTTAQTKGRTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTIKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSKHTERDTSTSQSTALDTTTSK
+                     HTTQQQSLYSTTPENTPNSTQTPTASDPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattga atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc tcataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 tcatccaaac aacccacaac cacaccacca atccacacaa actcagccac aatatcacct
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcagaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa cttcgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tataaaaccc
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagacc ctaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaaaca cacagaaaga
+      781 gacaccagca cctcacaatc cactgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatccc tctactcaac cacccccgaa aacacaccaa actccacaca aacacccaca
+      901 gcatccgatc cctccacatc aaattccacc taa
+//
+
+LOCUS       KU954792                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 13844/2014 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954792
+VERSION     KU954792.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="13844/2014"
+                     /isolation_source="nasal and throat swab"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2014"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH56912.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTANKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTTPENTPNSTQTPTASEPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccgcaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cacagaaaga
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac cacccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctacc taa
+//
+
+LOCUS       KU954965                 933 bp    cRNA    linear   VRL 31-MAR-2019
+DEFINITION  Human respiratory syncytial virus B strain 1162A/2008 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   KU954965
+VERSION     KU954965.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Jia,B., Xiao,Y., Wang,Y., Chen,L., Zhang,J., Ren,L. and Wang,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-2016) Chinese Academy of Medical Sciences &
+            Peking Union Medical College, Institute of Pathogen Biology, No. 9,
+            Dong Dan San Tiao, Beijing 100730, People's Repbulic of China
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="1162A/2008"
+                     /isolation_source="nasopharyngeal aspirate"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2008"
+                     /note="group: B"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="ANH57085.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYFTQVSPERVSPS
+                     NQPTTTPPIHTNSATISPNTKSETHHTTAQTKGRTSTPTQNNKPGTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTIKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINSTKKPTPKTTERDTSTPQSTVLDTTTSKHTERDTSTSQSIALDTTTSE
+                     HTIQQQSLYSTTPGNTPNSTQTPTASEPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactttag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc tcataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac tttactcaag tctcaccaga aagggttagc
+      301 ccatccaacc aacccacaac cacaccacca atccacacaa actcagccac aatatcacct
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcagaac ctctactcca
+      421 acacagaaca acaagccagg cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa cttcgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac cataaaaccc
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagacc caaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat caactcaaca aaaaaaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaatc tactgtgctc gacacaacca catcaaaaca cacagaaaga
+      781 gacaccagca cctcacaatc cattgcgctc gacacaacca catcagaaca cacaatccaa
+      841 cagcaatccc tctactcaac cacccccgga aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattccacc taa
+//
+
+LOCUS       OP928061                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2021/7
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928061
+VERSION     OP928061.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2021/7"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="12-Sep-2021"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38568.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLAQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTTQTKGTISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTPA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHAERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag agaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttgctcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca acacaaacca aaggcacaat ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgac
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacacc agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cgcggaaagg
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatcac tctactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcgtccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928130                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2019/13
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928130
+VERSION     OP928130.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2019/13"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="22-Jul-2019"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38637.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTDSATISPNTKSETHHTTTQTKGTISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTSTSQSIALDTTTSK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccgga aagggttggc
+      301 ccatccaaac aacccacagc cacaccacca atccacacag actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca acacaaacta aaggcacaat ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cacagaaagg
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tccactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928086                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2021/32
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928086
+VERSION     OP928086.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2021/32"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="27-Sep-2021"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38593.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTVKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTTQTKGTISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTPA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTSTSQSIVLDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSASNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacagtaaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccacca atccacacaa actcagcaac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca acacaaacca aaggcacaat ctctactcca
+      421 acacaaaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagacc ccaaaacacc agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catctaaaca cacagaaagg
+      781 gacaccagca cctcacaatc cattgtgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccgcatc aaattctatc taa
+//
+
+LOCUS       OP928136                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2020/4
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928136
+VERSION     OP928136.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2020/4"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="10-Feb-2020"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38643.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTTQTKGTISTPTQNNKPSTKPHPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac ctcactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca acacaaacca aaggcacaat ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca catccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cacagaaagg
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928064                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2021/10
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928064
+VERSION     OP928064.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2021/10"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="14-Sep-2021"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38571.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTPNHTERDTSTPQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat caacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca caccaaacca cacagaaagg
+      781 gacaccagca ccccacaatc cactgcgctc gacacaacca caccaaaaca cacaacccaa
+      841 cagcaatccc tccactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928042                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2021/89
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928042
+VERSION     OP928042.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2021/89"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="12-Nov-2021"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38549.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTIERDTSTPQSTVLDTTTPNHTERDTSTPQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 tatcattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat caacccaaca aaaaaaccaa cccccaagac tatagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca caccaaacca cacagaaagg
+      781 gacaccagca ccccacaatc cactgcgctc gacacaacca caccaaaaca cacaacccaa
+      841 cagcaatccc tccactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928076                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2021/22
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928076
+VERSION     OP928076.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2021/22"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="21-Sep-2021"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38583.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPSIHTNSATISPNTKSETHHTTTQTKGTISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTPA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHAERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag agaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccatca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca acacaaacca aaggcacaat ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgac
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacacc agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cgcggaaagg
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatcac tctactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcgtccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928128                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2019/11
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928128
+VERSION     OP928128.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2019/11"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="11-Apr-2019"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38635.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAKIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQTTVLDITTSKHTERDTSTSQSIALDTTTSN
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSTSNPT"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactttag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcaaaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacagacca aaggcacaac ctccactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaac aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaaac cactgtgctc gacataacca catcaaaaca cacagaaagg
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaacca cacaacccaa
+      841 cagcaatctc tctattcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaatcctacc taa
+//
+
+LOCUS       OP928043                 942 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2021/90
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928043
+VERSION     OP928043.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 942)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 942)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..942
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2021/90"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="12-Nov-2021"
+     CDS             1..942
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38550.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KHPTATPPIHTNSATISPNTKSETHYTTTQTKSTISTPKQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTSTASEPSTSNSIQRL"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgtactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaggttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac atcccacagc cacaccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ctatacaaca acacaaacca aaagcacaat ctctactcca
+      421 aaacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaataaac cacctaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cacagaaagg
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac catccccgaa aacacaccca actccacaca aacatccaca
+      901 gcatctgagc cctccacatc aaattccatc caaagactct ag
+//
+
+LOCUS       OP928027                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2021/73
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928027
+VERSION     OP928027.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2021/73"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="22-Oct-2021"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38534.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLTMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTTQTKGTISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTPA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHAERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag agaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttgac aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca acacaaacca aaggcacaat ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgac
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaat aaaagagacc ccaaaacacc agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cgcggaaagg
+      781 gacaccagca cctcacaatc catagcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatcac tctactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcgtccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928108                 954 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2018/7
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928108
+VERSION     OP928108.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2018/7"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="31-Jan-2018"
+     CDS             1..954
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38615.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISLNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKAIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTPA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTSTPQSIALDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTPKASEPSTSNSTQRLQSYA"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccacca atccacacaa actcagccac aatatcactc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaagcaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacacc agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cacagaaagg
+      781 gacaccagca ccccacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac catccccgaa aacacaccca actccacaca aacacccaaa
+      901 gcatccgagc cctccacatc aaattctacc caaagactcc agtcatatgc ttag
+//
+
+LOCUS       OP928077                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2021/23
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928077
+VERSION     OP928077.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2021/23"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="22-Sep-2021"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38584.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTTQTKGTISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTNTSQSIALDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc atcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca acacaaacca aaggcacaat ctccactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccatct gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc caccgtgctc gacataacca catcaaaaca cacagaaagg
+      781 gacaccaaca cctcacaatc catcgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928109                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2018/8
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928109
+VERSION     OP928109.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2018/8"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="02-Feb-2018"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38616.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTAIPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTALDTTTPKHTERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSTSNST"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttact ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cataccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac cacagaaaga
+      721 gacaccagca ccccacaatc cactgcgctc gacacaacca caccaaaaca cacagaaagg
+      781 gacaccagca cctcacaatc cattgcgctc gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatccc tctactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctacc taa
+//
+
+LOCUS       OP928001                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2021/46
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928001
+VERSION     OP928001.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2021/46"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="06-Oct-2021"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38508.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTPNHTERDTSTPQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat caacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca caccaaacca cacagaaagg
+      781 gacaccagca ccccacaatc cactgcgctc gacacaacca caccaaaaca cacaacccaa
+      841 cagcaatccc tccactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcgtccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928035                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2021/82
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928035
+VERSION     OP928035.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2021/82"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="29-Oct-2021"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38542.1"
+                     /translation="MSKNKNQHTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTPNHTERDTSTPQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acacactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat caacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca caccaaacca cacagaaagg
+      781 gacaccagca ccccacaatc cactgcgctc gacacaacca caccaaaaca cacaacccaa
+      841 cagcaatccc tccactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OK357498                1038 bp    cRNA    linear   VRL 10-JAN-2023
+DEFINITION  Human respiratory syncytial virus B strain GER/1876/18-19
+            attachment glycoprotein (G) gene, complete cds.
+ACCESSION   OK357498
+VERSION     OK357498.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 1038)
+  AUTHORS   Kondgen,S.
+  TITLE     Molecular characterization of RSV in Germany
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1038)
+  AUTHORS   Kondgen,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-OCT-2021) Unit 17, Influenza and other Respiratory
+            Viruses, Robert Koch Institute, Seestrasse 10, Berlin, Berlin
+            13353, Germany
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1038
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /strain="GER/1876/18-19"
+                     /isolation_source="nasal swab, throat swab or
+                     nasopharyngeal aspirate from patient with respiratory
+                     illness"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="2019-01-28"
+                     /note="subtype: B"
+     gene            16..948
+                     /gene="G"
+     CDS             16..948
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="UIB01715.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDSSTPQSTVLDITTSKHTERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTTPENTPNSTQTPTASEPSTSNST"
+ORIGIN      
+        1 ggggcaaatg caacaatgtc caaaaacaag aatcaacgca ctgccaggac tctagaaaag
+       61 acctgggata ctcttaatca tctaattgta atatcctctt gtttatacaa attaaattta
+      121 aaatctatag cacaaatagc actatcagtt ttggcaatga taatctcaac ctctcttata
+      181 attgcagcca taatattcat catctctgcc aatcacaaag ttacactaac aactgtcaca
+      241 gttcaaacaa taaaaaacca cactgagaaa aacataacca cttaccttac tcaagtctca
+      301 ccagaaaggg ttagcccatc caaacaaccc acagccacac caccaatcca cacaaactca
+      361 gccacaatat cacccaatac aaaatcagaa acacaccata caacagcaca aaccaaaggc
+      421 acaacctcta ctccaacaca gaacaacaag ccaagcacaa aaccacgtcc aaaaaatcca
+      481 ccaaaaaaag atgattacca ttttgaagtg ttcaactttg ttccctgtag tatatgtggc
+      541 aacaatcaac tttgcaaatc catttgcaaa acaataccaa gcaataaacc aaagaaaaaa
+      601 ccaactacaa aacccacaaa caaaccacct accaaaacca caaacaaaag ggaccccaaa
+      661 acactagcca aaacaccgaa aaaagaaacc accattaacc caacaaaaaa accaaccccc
+      721 aagactacag aaagagactc cagcacccca caatccactg tgctcgacat aaccacatca
+      781 aaacacacag aaagagacac cagcacctca caatccattg cgcttgacac aaccacatca
+      841 aaacacacaa cccaacagca atctctctac tcaaccaccc ccgaaaacac acccaactcc
+      901 acgcaaacac ccacagcatc cgagccctcc acatcaaatt ctacctaaag actccagtca
+      961 tatgcttagt tatttaaaaa ctacatctta gcagagaacc gtgatccctc aagcaagaac
+     1021 gaaattaaat ctggggca
+//
+
+LOCUS       OP928052                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2020/14
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928052
+VERSION     OP928052.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2020/14"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="06-Mar-2020"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38559.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTTQTKGTISTPTQNNKPSTNPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTPA
+                     KTPKKETTINLTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca acacaaacca aaggcacaat ctctactcca
+      421 acacagaaca acaagccaag cacaaaccca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagacc ccaaaacacc agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacctaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cacagaaagg
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928088                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2021/97
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928088
+VERSION     OP928088.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2021/97"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="28-Sep-2021"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38595.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTTNPTKKPTPKTTERDTSTPQSTVLDTTTSKHTERDTSTPQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccatct gcaaaacaat accaagcaac aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ccaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccac taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaaaca cacagaaagg
+      781 gacaccagca ccccacaatc cactgcgctc gacacaacca caccaaaaca cacaacccaa
+      841 cagcaatctc tccactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928018                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2021/63
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928018
+VERSION     OP928018.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2021/63"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="16-Oct-2021"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38525.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPETTERDTSTPQSTVLDTTTPNHTERDTSTPQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat caacccaaca aaaaaaccaa cccccgagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca caccaaacca cacagaaagg
+      781 gacaccagca ccccacaatc cactgcgctc gacacaacca caccaaaaca cacaacccaa
+      841 cagcaatccc tccactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcgtccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928121                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2019/4
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928121
+VERSION     OP928121.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2019/4"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="22-Feb-2019"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38628.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTTQTKGTISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca acacaaacca aaggcacaat ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cacagaaagg
+      781 gacaccagca cctcacaatc cattgcactt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       OP928116                 933 bp    cRNA    linear   VRL 01-DEC-2023
+DEFINITION  Human respiratory syncytial virus B isolate RSVB/Leipzig/2018/15
+            attachment glycoprotein gene, complete cds.
+ACCESSION   OP928116
+VERSION     OP928116.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     RSV in Paediatric and Adult Patients in a Tertiary Care Hospital in
+            Germany: Molecular Epidemiology and Clinical Significance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 933)
+  AUTHORS   Honemann,M., Bergs,S. and Thiem,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2022) Virologie, Institut Fur Medizinische
+            Mikrobiologie Und Virologie, Johannisallee 30, Leipzig, Saxony
+            04103, Germany
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="RSVB/Leipzig/2018/15"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="Germany"
+                     /collection_date="11-Dec-2018"
+     CDS             1..933
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="WBO38623.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTTQTKGTISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPPNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTPIASKPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca acacaaacca aaggcacaat ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 ccaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cacagaaagg
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac catccccgaa aacacaccca actccacaca aacacccata
+      901 gcatccaagc cctccacatc aaattctatc taa
+//
+
+LOCUS       PQ822441                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 240201VS01 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822441
+VERSION     PQ822441.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="240201VS01"
+                     /isolation_source="bronchoalveolar lavage fluid"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="01-Feb-2024"
+                     /collected_by="Yulin Zhang"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ20035.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSAAISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSNHTERDTSTPQSTALDTTTPK
+                     RTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc tactccacca atccacacaa actcagccgc aatatcaccc
+      361 aacacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctacccca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaacca cacagaaagg
+      781 gacaccagca ccccacaatc taccgcgctc gacacaacca caccaaaacg cacaacccaa
+      841 cagcaatccc tccactcaac catccccgaa aacacaccca actctacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taaaaactcc agtcatatgc ttag
+//
+
+LOCUS       PQ822438                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 240130VS21 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822438
+VERSION     PQ822438.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="240130VS21"
+                     /isolation_source="oropharyngeal swab"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="30-Jan-2024"
+                     /collected_by="Yulin Zhang"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ20032.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSNHTERDTSTSQSTALDTTTPK
+                     HTTKQQSLHSTIPENTPNSTQTPTASEPSISNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atctaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaacca cacagaaagg
+      781 gacaccagca cctcacaatc cactgcgctc gacacaacca caccaaaaca tacaaccaaa
+      841 cagcaatctc tccactcaac catccccgaa aacacaccca actctacaca aacacccaca
+      901 gcatccgagc cctccatatc aaattctatc taaaaactcc agtcatatgc ttag
+//
+
+LOCUS       PZ111218                 933 bp    cRNA    linear   VRL 11-MAR-2026
+DEFINITION  Human respiratory syncytial virus B isolate NCR100 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PZ111218
+VERSION     PZ111218.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Lai,L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (05-MAR-2026) Department of Clinical Laboratory, The
+            First Affiliated Hospital, Jiangxi Medical College, Nanchang
+            University, No. 1519, Dongyue Avenue, Nanchang, Jiangxi 330006,
+            China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="NCR100"
+                     /isolation_source="nasopharyngeal swabs"
+                     /host="huamn"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2025-09-11"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="YDH96989.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTVQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDASTPQSTVLDTTTSNHTERDTSTSKSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaatat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gtacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat caacccaaca aaaaaaccaa cccccaagac cacagaaaga
+      721 gacgccagca ccccacaatc cactgtgctc gacacaacca catcaaacca cacagaaagg
+      781 gacaccagca cctcaaaatc cactgcgctc gacactacca caccaaaaca tacaacccaa
+      841 cagcaatctc tccactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaactctatc taa
+//
+
+LOCUS       PQ822391                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 231229XP11 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822391
+VERSION     PQ822391.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="231229XP11"
+                     /isolation_source="nasopharyngeal swab"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="29-Dec-2023"
+                     /collected_by="Yulin Zhang"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ19985.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     ILAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPEMVSPS
+                     KQLTATPPIHTNSATISPSTKSETHHTTTQTKGTISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINSTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTSTSQSIALDTTTSK
+                     HTTQQQSLYSTIPENTPYSTQTPIASEPSTPNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat caattttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aatggttagc
+      301 ccatccaaac aactcacagc cacaccacca atccacacaa actcagccac aatatcaccc
+      361 agtacaaaat cagaaacaca ccatacaaca acacaaacca aaggcacaat ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taactcaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacataacca catcaaaaca cacagaaagg
+      781 gacaccagca cctcacaatc cattgcgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac catccccgaa aacacaccct actccacaca aacacccata
+      901 gcatccgagc cctccacacc aaattctatc taaagacttc agtcttatgc ttag
+//
+
+LOCUS       PZ111245                 954 bp    cRNA    linear   VRL 11-MAR-2026
+DEFINITION  Human respiratory syncytial virus B isolate NCR87 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PZ111245
+VERSION     PZ111245.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Lai,L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (05-MAR-2026) Department of Clinical Laboratory, The
+            First Affiliated Hospital, Jiangxi Medical College, Nanchang
+            University, No. 1519, Dongyue Avenue, Nanchang, Jiangxi 330006,
+            China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="NCR87"
+                     /isolation_source="nasopharyngeal swabs"
+                     /host="huamn"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2025-09-30"
+     gene            1..954
+                     /gene="G"
+     CDS             1..954
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="YDH97016.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     ILAMIISTSLIIAAIIFIISANHKVTLTAVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTVTPPIHTNSATISPNTKSETHHTTAQTKGTTSTLTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINSTKKPTPKTTERDTSTPQSTVLDATTPNHTERDTSTPQSTALDTTTPK
+                     HTTQQQPLHSTIPENTPNSTQTPTASEPSTSNSIQKLQSYA"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgct aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat caattttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacagctg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagt cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcta
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgac
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat caactcaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacgcaacca caccaaacca cacagaaagg
+      781 gacaccagca ccccacaatc cactgcgctc gacacaacca caccaaaaca cacaacccaa
+      841 cagcaaccac tccactcaac catccccgaa aacacaccca actctacaca aacacccaca
+      901 gcatccgagc cctccacatc aaactccatc caaaaactcc agtcatatgc ttag
+//
+
+LOCUS       PQ822461                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 240208VS44 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822461
+VERSION     PQ822461.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="240208VS44"
+                     /isolation_source="oropharyngeal swab"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="08-Feb-2024"
+                     /collected_by="Yulin Zhang"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ20055.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHATAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSNHTERDTSTSQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacttctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatgcaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaac aaaccaaaga aaaaaccaac cacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaacca cacagaaagg
+      781 gacaccagca cctcacaatc cactgcgctc gacacaacca caccaaaaca tacaacccaa
+      841 cagcaatctc tccactcaac catccccgaa aacacaccca actctacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taaaaactcc agtcatatgc ttag
+//
+
+LOCUS       PQ822383                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 231206VS39 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822383
+VERSION     PQ822383.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="231206VS39"
+                     /isolation_source="sputum"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="06-Dec-2023"
+                     /collected_by="Yulin Zhang"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ19977.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPLIHTNSATISPNTKSETHHTTAQTKSTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSNYTERDTSTSQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASKPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacta atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaagcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaacta cacagaaagg
+      781 gacaccagca cctcacaatc cactgcgctc gacacaacca caccaaaaca tacaacccaa
+      841 cagcaatctc tccactcaac catccccgaa aacacaccca actctacaca aacacccaca
+      901 gcatccaagc cctccacatc aaattctatc taaaaactcc agtcatatgc ttag
+//
+
+LOCUS       PQ822345                1005 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 201118VS12 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822345
+VERSION     PQ822345.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 1005)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1005)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1005
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="201118VS12"
+                     /isolation_source="nasopharyngeal swab"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="18-Nov-2020"
+                     /collected_by="Yulin Zhang"
+     gene            52..1005
+                     /gene="G"
+     CDS             52..1005
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ19939.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSDTHHTTTQTKGTISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGSNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLDITTSKHTERDTSTSQSIVLDTTASK
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSTSNSIQRLQSYA"
+ORIGIN      
+        1 atgatgaatt atgagtatgg gatcaaaaac aacattgggg caaatgcaac aatgtccaaa
+       61 aacaagaatc aacgcactgc caggactcta gaaaagacct gggatactct taatcatcta
+      121 attgtaatat cctcttgttt atacaaatta aatttaaaat ctatagcaca aatagcacta
+      181 tcagttttgg caatgataat ctcaacctct cttataattg cagccataat attcatcatc
+      241 tctgccaatc acaaagttac actaacaact gtcacagttc aaacaataaa aaaccacact
+      301 gagaaaaaca taaccactta ccttactcaa gtctcgccag aaagggttag cccatccaaa
+      361 caacccacag ccacaccacc aatccacaca aactcagcca caatatcacc caatacaaaa
+      421 tcagatacac accatacaac aacacaaacc aaaggcacaa tctctactcc aacacagaac
+      481 aacaagccaa gcacaaaacc acgtccaaaa aatccaccaa aaaaagatga ttaccatttt
+      541 gaagtgttca actttgttcc ctgtagtata tgtggcagca atcaactctg caaatccatt
+      601 tgcaaaacaa taccaagcaa taaaccaaag aaaaaaccaa ccacaaaacc cacaaacaaa
+      661 ccacctacca aaaccacaaa caaaagagac cccaaaacac tagccaaaac accgaaaaaa
+      721 gaaaccacca ttaacccaac aaaaaaacca acccccaaga ctacagaaag agacaccagc
+      781 acaccacaat ccactgtgct cgacataacc acatcaaaac acacagaaag ggacaccagc
+      841 acctcacaat ccattgtgct tgacacaacc gcatcaaaac acacaaccca acagcaatct
+      901 ctctactcaa ccatccccga aaacacaccc aactccacac aaacacccac agcatccgag
+      961 ccctccacat caaattctat ccaaagactc cagtcatatg cttag
+//
+
+LOCUS       PQ822462                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 240208XP02 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822462
+VERSION     PQ822462.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="240208XP02"
+                     /isolation_source="oropharyngeal swab"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="08-Feb-2024"
+                     /collected_by="Yulin Zhang"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ20056.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKKLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSNHTERDTSTPQSTVIDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc tactccacca atccacacaa actcagccac aatatcaccc
+      361 aacacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctacccca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaaaact agccaaaaca
+      661 ctgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaacca cacagaaagg
+      781 gacaccagca ccccacaatc taccgtgatc gacacaacca caccaaaaca cacaacccaa
+      841 cagcaatccc tccactcaac catccccgaa aacacaccca actctacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taaaaactcc agtcatatgc ttag
+//
+
+LOCUS       PQ822369                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 220218VS16 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822369
+VERSION     PQ822369.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="220218VS16"
+                     /isolation_source="oropharyngeal swab"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="18-Feb-2022"
+                     /collected_by="Yulin Zhang"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ19963.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KLPTATPPIHTNSATISPNTKSETHHTTTQTKSTISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTALDITTSKHIERDTSTSQSIVLDTTTSK
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac tacccacagc cacaccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccacacaaca acacaaacca aaagcacaat ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 tatcattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgcgctc gacataacca catcaaaaca catagaaagg
+      781 gacaccagca cctcacaatc cattgtgctt gacacaacca catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taaagactct agtcatatgc ttag
+//
+
+LOCUS       PQ822439                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 240130VS22 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822439
+VERSION     PQ822439.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="240130VS22"
+                     /isolation_source="nasopharyngeal swab"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="30-Jan-2024"
+                     /collected_by="Yulin Zhang"
+     gene            1..954
+                     /gene="G"
+     CDS             1..954
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ20033.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTSQSTVLDTTTSNHTERDTSTSQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSIQKLQSYA"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgaactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac atctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca cctcacaatc cactgtgctc gacacaacca catcaaacca cacagaaagg
+      781 gacaccagca cctcacaatc cactgcgctc gacacaacca caccaaaaca tacaacccaa
+      841 cagcaatctc tccactcaac catccccgaa aacacaccca actctacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc caaaaactcc agtcatatgc ttag
+//
+
+LOCUS       PZ111249                 933 bp    cRNA    linear   VRL 11-MAR-2026
+DEFINITION  Human respiratory syncytial virus B isolate NCR95 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PZ111249
+VERSION     PZ111249.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Lai,L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (05-MAR-2026) Department of Clinical Laboratory, The
+            First Affiliated Hospital, Jiangxi Medical College, Nanchang
+            University, No. 1519, Dongyue Avenue, Nanchang, Jiangxi 330006,
+            China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="NCR95"
+                     /isolation_source="nasopharyngeal swabs"
+                     /host="huamn"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2025-09-05"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="YDH97020.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSNHTERDTSTPQSTALDTTTPK
+                     HTTQQQSLHSTIPDNTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacctacagc tactccacca atccacacaa actcagccac aatatcaccc
+      361 aacacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctacccca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa gaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ttgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaatca cacagaaagg
+      781 gacaccagca ccccacaatc taccgcgctt gacacaacca caccaaaaca cacaacccaa
+      841 cagcaatccc tccactcaac catccccgat aacacaccca actctacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       PQ822385                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 231207VS63 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822385
+VERSION     PQ822385.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="231207VS63"
+                     /isolation_source="nasopharyngeal swab"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="07-Dec-2023"
+                     /collected_by="Yulin Zhang"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ19979.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPEGVSPS
+                     KQPTATPPINTNSATIPPNTKSETHHTTTQTKGTISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTXA
+                     KTPKKETTINPTKKPTPKTTERDTSTPQSTVLNTTTSKHTERDTSTPQSTVPDTTTPK
+                     HTTQQQPPHSTIPENTPNSTQTPTASEPSTSNFI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tataaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct cagccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aggggttagc
+      301 ccatccaaac aacccacagc cacaccacca atcaacacaa actcagccac aataccaccc
+      361 aatacaaaat cagaaacaca ccatacaaca acacaaacca aaggcacaat ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggaaacaa tcagctctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacacn agccaaaaca
+      661 ccgaaaaaag aaaccaccat caacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc tactgtgctc aacacaacca catcaaaaca cacagaaagg
+      781 gacaccagca ccccacaatc caccgtgccc gacacaacca caccaaaaca cacaacccaa
+      841 cagcaacccc cccactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacttc aaattttatc taaagactcc agccatatgc ttag
+//
+
+LOCUS       PQ822428                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 240123XP06 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822428
+VERSION     PQ822428.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="240123XP06"
+                     /isolation_source="sputum"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="23-Jan-2024"
+                     /collected_by="Yulin Zhang"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ20022.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTVTPPIHTNSATISPNTKSETHHTTAQTKGTTSTLTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTPNHTERDTSTSQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgct aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagt cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcta
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat caacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca caccaaacca cacagaaagg
+      781 gacaccagca cctcacaatc cactgcgctc gatacaacca caccaaaaca cacaacccaa
+      841 cagcaatctc tccactcaac catccccgaa aacacaccca actctacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taaaaactcc agtcatatgc ttag
+//
+
+LOCUS       PQ822367                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 220126VS32 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822367
+VERSION     PQ822367.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="220126VS32"
+                     /isolation_source="bronchoalveolar lavage fluid"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="26-Jan-2022"
+                     /collected_by="Yulin Zhang"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ19961.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVSPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTTQTKGIISTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGSNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDPKTLA
+                     KTPKKETTINPTKKPTPKITERDTSTPQSTVLDITTSKHTGRDTSTSQSIVLDTTASK
+                     HTTQQQSLYSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttagc
+      301 ccatccaaac aacccacagc cacaccacca atccacacaa actcagctac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca acacaaacca aaggcataat ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcagcaa tcaactctgt
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagacc ccaaaacact agccaaaaca
+      661 ccgaaaaaag aaaccaccat caacccaaca aaaaaaccaa cccccaagat tacagaaaga
+      721 gacaccagca ccccacaatc cactgttctc gacataacca catcaaaaca cacaggaagg
+      781 gacaccagca cctcacaatc cattgtgctt gacacaactg catcaaaaca cacaacccaa
+      841 cagcaatctc tctactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taaagactcc agtcatatgc ttag
+//
+
+LOCUS       PQ822437                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 240129XP19 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822437
+VERSION     PQ822437.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="240129XP19"
+                     /isolation_source="nasopharyngeal swab"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="29-Jan-2024"
+                     /collected_by="Yulin Zhang"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ20031.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSNHTERDTSTPQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac ctcactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc tactccacca atccacacaa actcagccac aatatcaccc
+      361 aacacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctacccca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ccaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaacca cacagaaagg
+      781 gacaccagca ccccacaatc taccgcgctc gacacaacca caccaaaaca cacaacccaa
+      841 cagcaatccc tccactcaac catccccgaa aacacaccca actctacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taaaaactcc agtcatatgc ttag
+//
+
+LOCUS       PZ111250                 933 bp    cRNA    linear   VRL 11-MAR-2026
+DEFINITION  Human respiratory syncytial virus B isolate NCR99 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PZ111250
+VERSION     PZ111250.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Lai,L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (05-MAR-2026) Department of Clinical Laboratory, The
+            First Affiliated Hospital, Jiangxi Medical College, Nanchang
+            University, No. 1519, Dongyue Avenue, Nanchang, Jiangxi 330006,
+            China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="NCR99"
+                     /isolation_source="nasopharyngeal swabs"
+                     /host="huamn"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2025-09-10"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="YDH97021.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTKSAAISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSNHTERDTSTPQSTALDTTTPK
+                     RTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc tactccacca atccacacaa aatcagccgc aatatcaccc
+      361 aacacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctacccca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacccaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca cgtcaaacca cacagaaagg
+      781 gacaccagca ccccacaatc taccgcgctc gacacaacca caccaaaacg cacaacccaa
+      841 cagcaatccc tccactcaac catccccgaa aacacaccca actctacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taa
+//
+
+LOCUS       PQ822354                 954 bp    cRNA    linear   VRL 01-JAN-2026
+DEFINITION  Human respiratory syncytial virus B isolate 210705VS12 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PQ822354
+VERSION     PQ822354.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Epidemic outbreak of respiratory syncytial virus infection after
+            the optimization of the Zero-COVID 19 policy in China: molecular
+            characterization and disease severity associated with a novel RSV-B
+            clade
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 954)
+  AUTHORS   Zhang,Y.L. and Pu,D.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JAN-2025) National Center for Respiratory Medicine;
+            State Key Laboratory of Respiratory Health and Multimorbidity;
+            National Clinical Research Center for Respiratory Diseases;
+            Institute of Respiratory Medicine, Chinese Academy of Medical
+            Sciences; Department of Pulm, China-Japan Friendship Hospital, 2
+            Yinghuayuan East Street, Chaoyang District, Beijing 100000, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..954
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="210705VS12"
+                     /isolation_source="oropharyngeal swab"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="05-Jul-2021"
+                     /collected_by="Yulin Zhang"
+     gene            1..954
+                     /gene="G"
+     CDS             1..954
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="XLZ19948.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTGQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTLKTTERDTSATQSTVLDTTTSNHTERDTSTSQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSIQKLQSYA"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca ggacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat taacccaaca aaaaaaccaa ccctcaagac tacagaaaga
+      721 gacaccagcg ccacacaatc cactgtgctc gacacaacca catcaaacca cacagaaagg
+      781 gacaccagca cctcacaatc cactgcgctc gacacaacca caccaaaaca tacaacccaa
+      841 cagcaatctc tccactcaac catccccgaa aacacaccca actctacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc caaaaactcc agtcatatgc ttag
+//
+
+LOCUS       PZ111241                 933 bp    cRNA    linear   VRL 11-MAR-2026
+DEFINITION  Human respiratory syncytial virus B isolate NCR66 attachment
+            glycoprotein (G) gene, complete cds.
+ACCESSION   PZ111241
+VERSION     PZ111241.1
+KEYWORDS    .
+SOURCE      Human respiratory syncytial virus B
+  ORGANISM  Human respiratory syncytial virus B
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae;
+            Orthopneumovirus; Orthopneumovirus hominis.
+REFERENCE   1  (bases 1 to 933)
+  AUTHORS   Lai,L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (05-MAR-2026) Department of Clinical Laboratory, The
+            First Affiliated Hospital, Jiangxi Medical College, Nanchang
+            University, No. 1519, Dongyue Avenue, Nanchang, Jiangxi 330006,
+            China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..933
+                     /organism="Human respiratory syncytial virus B"
+                     /mol_type="viral cRNA"
+                     /isolate="NCR66"
+                     /isolation_source="nasopharyngeal swabs"
+                     /host="huamn"
+                     /db_xref="taxon:208895"
+                     /geo_loc_name="China"
+                     /collection_date="2025-06-02"
+     gene            1..933
+                     /gene="G"
+     CDS             1..933
+                     /gene="G"
+                     /codon_start=1
+                     /product="attachment glycoprotein"
+                     /protein_id="YDH97012.1"
+                     /translation="MSKNKNQRTARTLEKTWDTLNHLIVISSCLYKLNLKSIAQIALS
+                     VLAMIISTSLIIAAIIFIISANHKVTLTTVTVQTIKNHTEKNITTYLTQVSPERVGPS
+                     KQPTATPPIHTNSATISPNTKSETHHTTAQTKGTTSTPTQNNKPSTKPRPKNPPKKDD
+                     YHFEVFNFVPCSICGNNQLCKSICKTIPSNKPKKKPTTKPTNKPPTKTTNKRDSKTLA
+                     KTLKKETTINPTKKPTPKTTERDTSTPQSTVLDTTTSNHTERDTSTPQSTALDTTTPK
+                     HTTQQQSLHSTIPENTPNSTQTPTASEPSTSNSI"
+ORIGIN      
+        1 atgtccaaaa acaagaatca acgcactgcc aggactctag aaaagacctg ggatactctt
+       61 aatcatctaa ttgtaatatc ctcttgttta tacaaattaa atttaaaatc tatagcacaa
+      121 atagcactat cagttttggc aatgataatc tcaacctctc ttataattgc agccataata
+      181 ttcatcatct ctgccaatca caaagttaca ctaacaactg tcacagttca aacaataaaa
+      241 aaccacactg agaaaaacat aaccacttac cttactcaag tctcaccaga aagggttggc
+      301 ccatccaaac aacccacagc cactccacca atccacacaa actcagccac aatatcaccc
+      361 aatacaaaat cagaaacaca ccatacaaca gcacaaacca aaggcacaac ctctactcca
+      421 acacagaaca acaagccaag cacaaaacca cgtccaaaaa atccaccaaa aaaagatgat
+      481 taccattttg aagtgttcaa ctttgttccc tgtagtatat gtggcaacaa tcaactctgc
+      541 aaatccattt gcaaaacaat accaagcaat aaaccaaaga aaaaaccaac tacaaaaccc
+      601 acaaacaaac cacctaccaa aaccacaaac aaaagagact ctaaaacact agccaaaaca
+      661 ctgaaaaaag aaaccaccat taacccaaca aaaaaaccaa cccccaagac tacagaaaga
+      721 gacaccagca ccccacaatc cactgtgctc gacacaacca catcaaacca cacagaaagg
+      781 gacaccagca ccccacaatc cactgcgctc gacacaacca caccaaaaca tacaacccaa
+      841 cagcaatctc tccactcaac catccccgaa aacacaccca actccacaca aacacccaca
+      901 gcatccgagc cctccacatc aaattctatc taa
+//
+

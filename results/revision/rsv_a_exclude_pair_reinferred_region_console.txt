@@ -1,0 +1,22 @@
+
+=== REGION-LEVEL SELECTION (revision/rsv_a_exclude_pair_reinferred) ===
+A2 ref len 298 (expected 298); 322 codons total
+
+region          n  mean dN-dS    median  divers.  purif.  %purif
+----------------------------------------------------------------
+Nterm         156     -0.4100    0.0000        0      15    9.6%
+CCR            42     -0.9842   -0.0248        0       5   11.9%
+CX3C_nested     5     -1.3751   -0.8828        0       1   20.0%
+Mucin         100     -0.2121    0.0000        2       6    6.0%
+insertion      24     -0.4549    0.0000        2       0    0.0%
+
+Omnibus (Kruskal-Wallis, Nterm/CCR/Mucin): H = 8.831, df = 2, p = 0.01209, eps^2 = 0.023
+
+Directional tests (Mann-Whitney U on dN-dS; rbc = rank-biserial effect):
+  H1 CCR < Mucin (more purifying): p = 0.00387  rbc = -0.283  (n_CCR=42, n_Mucin=100)
+     CCR < non-CCR              : p = 0.005361  rbc = -0.241
+     CX3C < Mucin              : p = 0.06495  rbc = -0.404
+  Fisher purifying CCR>Mucin   : OR=2.12, p = 0.1927
+
+wrote -> results/revision/rsv_a_exclude_pair_reinferred_region_selection.json
+wrote -> results/revision/rsv_a_exclude_pair_reinferred_region_selection_percodon.csv

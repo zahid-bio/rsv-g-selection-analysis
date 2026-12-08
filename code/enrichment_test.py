@@ -38,6 +38,21 @@ def main():
     else:
         sys.exit(f"Unknown target: {target}")
 
+    domain = list(range(1, domain_len + 1))
+    # Only archived A2-mappable residues were eligible for selection mapping.
+    if target.startswith("rsv_"):
+        from map_numbering_rsv import build_aln_to_a2
+        root = Path(__file__).resolve().parents[1]
+        datasets = ["rsv_a", "rsv_b"] if "combined" in target else [target[:5]]
+        eligible = set()
+        for dataset in datasets:
+            mapping, _ = build_aln_to_a2(root / "results" /
+                                       f"{dataset}_prot_aligned_with_A2.fasta", "M11486_A2")
+            eligible.update(v for v in mapping.values() if v is not None)
+        domain = sorted(eligible)
+        domain_len = len(domain)
+        region &= eligible
+
     selected = []
     for r in csv.DictReader(open(sites_csv)):
         raw = r.get(residue_col, "")
@@ -45,6 +60,8 @@ def main():
             selected.append(int(raw))
     selected = sorted(set(selected))
     n = len(selected)
+    if not set(selected) <= set(domain):
+        raise ValueError("Selected residues fall outside the eligible mapping universe")
 
     if n > domain_len:
         raise ValueError(f"Number of selected sites ({n}) cannot exceed domain length ({domain_len}).")
@@ -62,7 +79,6 @@ def main():
         observed = hits / n
 
         random.seed(SEED)
-        domain = list(range(1, domain_len + 1))
         null = []
         for _ in range(n_perm):
             draw = random.sample(domain, n)
@@ -90,7 +106,8 @@ def main():
         "domain_length": domain_len,
         "null_distribution": null,
     }
-    outpath = Path("results") / f"{target}_enrichment.json"
+    stem = f"{target[:-5]}_enrichment_cx3c" if target.endswith("_cx3c") else f"{target}_enrichment"
+    outpath = Path("results") / f"{stem}.json"
     json.dump(out, open(outpath, "w"))
 
     print(f"target                    : {target} (regions locked {locked})")

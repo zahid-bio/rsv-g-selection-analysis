@@ -1,0 +1,18 @@
+{
+  "rsv_a": {
+    "n_fasta": 108,
+    "n_accession_list": 108,
+    "n_with_collection_year": 108,
+    "collection_year_min": 2007,
+    "collection_year_max": 2025,
+    "n_sequence_matches": 108
+  },
+  "rsv_b": {
+    "n_fasta": 115,
+    "n_accession_list": 115,
+    "n_with_collection_year": 111,
+    "collection_year_min": 2007,
+    "collection_year_max": 2025,
+    "n_sequence_matches": 115
+  }
+}

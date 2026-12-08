@@ -1,0 +1,20 @@
+{
+  "dataset": "rsv_b",
+  "scenario": "CCR12",
+  "replicate": 7,
+  "seed": 831070,
+  "n_taxa": 115,
+  "alignment_codons": 336,
+  "eligible_reference_codons": 294,
+  "n_true_selected": 12,
+  "n_detected": 2,
+  "n_detected_mapped": 2,
+  "true_positive_hits": 1,
+  "false_positive_hits": 1,
+  "n_fdr_positive": 0,
+  "fel_seconds": 320.2340309510473,
+  "CCR_enrichment_p": 0.26572403705509506,
+  "CCR_enrichment_reject": false,
+  "CX3C_enrichment_p": 1.0,
+  "CX3C_enrichment_reject": false
+}

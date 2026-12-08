@@ -1,0 +1,20 @@
+{
+  "current_manuscript": "papers/RSV_G_SELECTION_PAPER.tex",
+  "regression_tests_passed": 12,
+  "declared_sequence_fits": 160,
+  "validated_sequence_fits": 160,
+  "all_scenario_target_summary_rows": 16,
+  "unique_tex_labels": 23,
+  "references_in_citation_order": 21,
+  "referenced_figure_assets_checked": 17,
+  "minimum_figure_dpi": 300,
+  "approximate_main_prose_words": 5111,
+  "abstract_words": 222,
+  "original_submitted_raw_files_verified_unchanged": 12,
+  "native_editor_compile_success": false,
+  "native_editor_compile_error": "Unable to load figures/graphical_abstract.png at manuscript line 83; standalone compiler does not support project assets",
+  "all_local_figure_and_table_inputs_exist": true,
+  "project_pdf_export_status": "Pending explicit author authorization under the current editor instruction; first-pass PDF exports and marked derivative are outdated",
+  "remote_publication_performed": false,
+  "journal_submission_performed": false
+}

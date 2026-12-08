@@ -1,0 +1,5 @@
+dataset,missing_a2_residue,reason
+rsv_b,285,reference residue deleted by MAFFT --add --keeplength; no alignment column
+rsv_b,286,reference residue deleted by MAFFT --add --keeplength; no alignment column
+rsv_b,287,reference residue deleted by MAFFT --add --keeplength; no alignment column
+rsv_b,288,reference residue deleted by MAFFT --add --keeplength; no alignment column

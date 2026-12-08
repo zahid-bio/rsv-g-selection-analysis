@@ -1,0 +1,8 @@
+{
+  "accession": "KU955276.1",
+  "rid": "EZKRASF8014",
+  "database": "refseq_rna",
+  "program": "blastn",
+  "megablast": "on",
+  "url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi"
+}

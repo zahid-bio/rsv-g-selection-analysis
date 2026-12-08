@@ -1,0 +1,8 @@
+{
+  "accession": "KC297324.1",
+  "rid": "EZKR9Y73014",
+  "database": "refseq_rna",
+  "program": "blastn",
+  "megablast": "on",
+  "url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi"
+}

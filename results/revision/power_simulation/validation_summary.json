@@ -1,0 +1,16 @@
+{
+  "validated_completed_fits": 160,
+  "all_declared_fits_required": true,
+  "divergence": {
+    "rsv_a": {
+      "observed_mean_pairwise_nt_difference": 0.029452136850682913,
+      "null_simulation_mean": 0.03381743653635528
+    },
+    "rsv_b": {
+      "observed_mean_pairwise_nt_difference": 0.034419452386148824,
+      "null_simulation_mean": 0.038005785534324155
+    }
+  },
+  "branch_scale": 3,
+  "why": "nucleotide per-site tree lengths expressed as codon-state lengths; see development unit check"
+}

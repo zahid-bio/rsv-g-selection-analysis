@@ -1,0 +1,17 @@
+dataset,scenario,target_region,completed,rejections,rejection_probability,ci95_low,ci95_high,mean_detected_mapped,per_true_site_detection,scope
+rsv_a,null,CCR,20,0,0.0,0.0,0.16843347098308548,0.3,,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_a,null,CX3C,20,0,0.0,0.0,0.16843347098308548,0.3,,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_a,CCR3,CCR,20,0,0.0,0.0,0.16843347098308548,0.7,0.05,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_a,CCR3,CX3C,20,0,0.0,0.0,0.16843347098308548,0.7,0.05,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_a,CCR12,CCR,20,2,0.1,0.012348527170295887,0.3169827140190792,0.75,0.029166666666666667,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_a,CCR12,CX3C,20,0,0.0,0.0,0.16843347098308548,0.75,0.029166666666666667,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_a,CX3C3,CCR,20,1,0.05,0.0012650894979560339,0.24873276277202772,0.7,0.11666666666666667,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_a,CX3C3,CX3C,20,6,0.3,0.11893159040572766,0.5427891822764719,0.7,0.11666666666666667,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_b,null,CCR,20,0,0.0,0.0,0.16843347098308548,0.45,,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_b,null,CX3C,20,0,0.0,0.0,0.16843347098308548,0.45,,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_b,CCR3,CCR,20,0,0.0,0.0,0.16843347098308548,0.3,0.1,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_b,CCR3,CX3C,20,1,0.05,0.0012650894979560339,0.24873276277202772,0.3,0.1,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_b,CCR12,CCR,20,1,0.05,0.0012650894979560339,0.24873276277202772,0.5,0.029166666666666667,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_b,CCR12,CX3C,20,1,0.05,0.0012650894979560339,0.24873276277202772,0.5,0.029166666666666667,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_b,CX3C3,CCR,20,0,0.0,0.0,0.16843347098308548,0.5,0.08333333333333333,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated
+rsv_b,CX3C3,CX3C,20,4,0.2,0.05733399705002387,0.4366140029966687,0.5,0.08333333333333333,model-based; conditional on archived topology/depth/gap mask; global FEL fit repeated

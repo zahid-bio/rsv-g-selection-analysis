@@ -1,0 +1,397 @@
+[
+  {
+    "pmid": "35511713",
+    "title": "AliSim: A Fast and Versatile Phylogenetic Sequence Simulator for the Genomic Era.",
+    "authors": [
+      "Nhan Ly-Trong",
+      "Suha Naser-Khdour",
+      "Robert Lanfear",
+      "Bui Quang Minh"
+    ],
+    "doi": [
+      "10.1093/molbev/msac092"
+    ],
+    "journal": "Molecular biology and evolution",
+    "year": "2022"
+  },
+  {
+    "pmid": "19119418",
+    "title": "Positive selection results in frequent reversible amino acid replacements in the G protein gene of human respiratory syncytial virus.",
+    "authors": [
+      "Viviane F Botosso",
+      "Paolo M de A Zanotto",
+      "Mirthes Ueda",
+      "Eurico Arruda",
+      "Alfredo E Gilio",
+      "Sandra E Vieira",
+      "Klaus E Stewien",
+      "Teresa C T Peret",
+      "Leda F Jamal",
+      "Maria I de M C Pardini",
+      "Jo\u00e3o R R Pinho",
+      "Eduardo Massad",
+      "Osvaldo A Sant'anna",
+      "Eddie C Holmes",
+      "Edison L Durigon",
+      ""
+    ],
+    "doi": [
+      "10.1371/journal.ppat.1000254"
+    ],
+    "journal": "PLoS pathogens",
+    "year": "2009"
+  },
+  {
+    "pmid": "42085559",
+    "title": "IQ-TREE 3: phylogenomic inference software using complex evolutionary models.",
+    "authors": [
+      "Thomas K F Wong",
+      "Nhan Ly-Trong",
+      "Huaiyan Ren",
+      "Piyumal Demotte",
+      "Hector Ba\u00f1os",
+      "Andrew J Roger",
+      "Edward Susko",
+      "Chris Bielow",
+      "Nicola De Maio",
+      "Nick Goldman",
+      "Matthew W Hahn",
+      "Mario Dos Reis",
+      "Le Sy Vinh",
+      "Gavin Huttley",
+      "Robert Lanfear",
+      "Bui Quang Minh"
+    ],
+    "doi": [
+      "10.1093/molbev/msag117"
+    ],
+    "journal": "Molecular biology and evolution",
+    "year": "2026"
+  },
+  {
+    "pmid": "29077904",
+    "title": "UFBoot2: Improving the Ultrafast Bootstrap Approximation.",
+    "authors": [
+      "Diep Thi Hoang",
+      "Olga Chernomor",
+      "Arndt von Haeseler",
+      "Bui Quang Minh",
+      "Le Sy Vinh"
+    ],
+    "doi": [
+      "10.1093/molbev/msx281"
+    ],
+    "journal": "Molecular biology and evolution",
+    "year": "2018"
+  },
+  {
+    "pmid": "39999081",
+    "title": "Microevolution and phylogenomic study of Respiratory Syncytial Virus type A.",
+    "authors": [
+      "Ashfaq Ahmad",
+      "Sidra Majaz",
+      "Aamir Saeed",
+      "Shumaila Noreen",
+      "Muhammad Abbas",
+      "Bilal Khan",
+      "Hamid Ur Rahman",
+      "Faisal Nouroz",
+      "Yingqiu Xie",
+      "Abdur Rashid",
+      "Atta Ur Rehman"
+    ],
+    "doi": [
+      "10.1371/journal.pone.0319437"
+    ],
+    "journal": "PloS one",
+    "year": "2025"
+  },
+  {
+    "pmid": "35773301",
+    "title": "Immunogenicity and protective efficacy of RSV G central conserved domain vaccine with a prefusion nanoparticle.",
+    "authors": [
+      "Jennifer N Rainho-Tomko",
+      "Vincent Pavot",
+      "Michael Kishko",
+      "Kurt Swanson",
+      "Darin Edwards",
+      "Heesik Yoon",
+      "Lilibeth Lanza",
+      "Judith Alamares-Sapuay",
+      "Robert Osei-Bonsu",
+      "Sophia T Mundle",
+      "Dave A Murison",
+      "Scott Gallichan",
+      "Simon Delagrave",
+      "Chih-Jen Wei",
+      "Linong Zhang",
+      "Gary J Nabel"
+    ],
+    "doi": [
+      "10.1038/s41541-022-00487-9"
+    ],
+    "journal": "NPJ vaccines",
+    "year": "2022"
+  },
+  {
+    "pmid": "34372490",
+    "title": "Functional Features of the Respiratory Syncytial Virus G Protein.",
+    "authors": [
+      "Larry J Anderson",
+      "Samadhan J Jadhao",
+      "Clinton R Paden",
+      "Suxiang Tong"
+    ],
+    "doi": [
+      "10.3390/v13071214"
+    ],
+    "journal": "Viruses",
+    "year": "2021"
+  },
+  {
+    "pmid": "32011700",
+    "title": "IQ-TREE 2: New Models and Efficient Methods for Phylogenetic Inference in the Genomic Era.",
+    "authors": [
+      "Bui Quang Minh",
+      "Heiko A Schmidt",
+      "Olga Chernomor",
+      "Dominik Schrempf",
+      "Michael D Woodhams",
+      "Arndt von Haeseler",
+      "Robert Lanfear"
+    ],
+    "doi": [
+      "10.1093/molbev/msaa015"
+    ],
+    "journal": "Molecular biology and evolution",
+    "year": "2020"
+  },
+  {
+    "pmid": "31515478",
+    "title": "A potent broadly neutralizing human RSV antibody targets conserved site IV of the fusion glycoprotein.",
+    "authors": [
+      "Aimin Tang",
+      "Zhifeng Chen",
+      "Kara S Cox",
+      "Hua-Poo Su",
+      "Cheryl Callahan",
+      "Arthur Fridman",
+      "Lan Zhang",
+      "Sangita B Patel",
+      "Pedro J Cejas",
+      "Ryan Swoyer",
+      "Sinoeun Touch",
+      "Michael P Citron",
+      "Dhanasekaran Govindarajan",
+      "Bin Luo",
+      "Michael Eddins",
+      "John C Reid",
+      "Stephen M Soisson",
+      "Jennifer Galli",
+      "Dai Wang",
+      "Zhiyun Wen",
+      "Gwendolyn J Heidecker",
+      "Danilo R Casimiro",
+      "Daniel J DiStefano",
+      "Kalpit A Vora"
+    ],
+    "doi": [
+      "10.1038/s41467-019-12137-1"
+    ],
+    "journal": "Nature communications",
+    "year": "2019"
+  },
+  {
+    "pmid": "30142227",
+    "title": "Protective antigenic sites in respiratory syncytial virus G attachment protein outside the central conserved and cysteine noose domains.",
+    "authors": [
+      "Jeehyun Lee",
+      "Laura Klenow",
+      "Elizabeth M Coyle",
+      "Hana Golding",
+      "Surender Khurana"
+    ],
+    "doi": [
+      "10.1371/journal.ppat.1007262"
+    ],
+    "journal": "PLoS pathogens",
+    "year": "2018"
+  },
+  {
+    "pmid": "29523582",
+    "title": "Structures of respiratory syncytial virus G antigen bound to broadly neutralizing antibodies.",
+    "authors": [
+      "Stanislav O Fedechkin",
+      "Natasha L George",
+      "Jacob T Wolff",
+      "Lawrence M Kauvar",
+      "Rebecca M DuBois"
+    ],
+    "doi": [
+      "10.1126/sciimmunol.aar3534"
+    ],
+    "journal": "Science immunology",
+    "year": "2018"
+  },
+  {
+    "pmid": "28481363",
+    "title": "ModelFinder: fast model selection for accurate phylogenetic estimates.",
+    "authors": [
+      "Subha Kalyaanamoorthy",
+      "Bui Quang Minh",
+      "Thomas K F Wong",
+      "Arndt von Haeseler",
+      "Lars S Jermiin"
+    ],
+    "doi": [
+      "10.1038/nmeth.4285"
+    ],
+    "journal": "Nature methods",
+    "year": "2017"
+  },
+  {
+    "pmid": "23329690",
+    "title": "MAFFT multiple sequence alignment software version 7: improvements in performance and usability.",
+    "authors": [
+      "Kazutaka Katoh",
+      "Daron M Standley"
+    ],
+    "doi": [
+      "10.1093/molbev/mst010"
+    ],
+    "journal": "Molecular biology and evolution",
+    "year": "2013"
+  },
+  {
+    "pmid": "22807683",
+    "title": "Detecting individual sites subject to episodic diversifying selection.",
+    "authors": [
+      "Ben Murrell",
+      "Joel O Wertheim",
+      "Sasha Moola",
+      "Thomas Weighill",
+      "Konrad Scheffler",
+      "Sergei L Kosakovsky Pond"
+    ],
+    "doi": [
+      "10.1371/journal.pgen.1002764"
+    ],
+    "journal": "PLoS genetics",
+    "year": "2012"
+  },
+  {
+    "pmid": "22470426",
+    "title": "Genetic variability of human respiratory syncytial virus A strains circulating in Ontario: a novel genotype with a 72 nucleotide G gene duplication.",
+    "authors": [
+      "Alireza Eshaghi",
+      "Venkata R Duvvuri",
+      "Rachel Lai",
+      "Jeya T Nadarajah",
+      "Aimin Li",
+      "Samir N Patel",
+      "Donald E Low",
+      "Jonathan B Gubbay"
+    ],
+    "doi": [
+      "10.1371/journal.pone.0032807"
+    ],
+    "journal": "PloS one",
+    "year": "2012"
+  },
+  {
+    "pmid": "19304878",
+    "title": "Biopython: freely available Python tools for computational molecular biology and bioinformatics.",
+    "authors": [
+      "Peter J A Cock",
+      "Tiago Antao",
+      "Jeffrey T Chang",
+      "Brad A Chapman",
+      "Cymon J Cox",
+      "Andrew Dalke",
+      "Iddo Friedberg",
+      "Thomas Hamelryck",
+      "Frank Kauff",
+      "Bartek Wilczynski",
+      "Michiel J L de Hoon"
+    ],
+    "doi": [
+      "10.1093/bioinformatics/btp163"
+    ],
+    "journal": "Bioinformatics (Oxford, England)",
+    "year": "2009"
+  },
+  {
+    "pmid": "16818476",
+    "title": "Automated phylogenetic detection of recombination using a genetic algorithm.",
+    "authors": [
+      "Sergei L Kosakovsky Pond",
+      "David Posada",
+      "Michael B Gravenor",
+      "Christopher H Woelk",
+      "Simon D W Frost"
+    ],
+    "doi": [
+      "10.1093/molbev/msl051"
+    ],
+    "journal": "Molecular biology and evolution",
+    "year": "2006"
+  },
+  {
+    "pmid": "15703242",
+    "title": "Not so different after all: a comparison of methods for detecting amino acid sites under selection.",
+    "authors": [
+      "Sergei L Kosakovsky Pond",
+      "Simon D W Frost"
+    ],
+    "doi": [
+      "10.1093/molbev/msi105"
+    ],
+    "journal": "Molecular biology and evolution",
+    "year": "2005"
+  },
+  {
+    "pmid": "15509596",
+    "title": "HyPhy: hypothesis testing using phylogenies.",
+    "authors": [
+      "Sergei L Kosakovsky Pond",
+      "Simon D W Frost",
+      "Spencer V Muse"
+    ],
+    "doi": [
+      "10.1093/bioinformatics/bti079"
+    ],
+    "journal": "Bioinformatics (Oxford, England)",
+    "year": "2005"
+  },
+  {
+    "pmid": "11477410",
+    "title": "CX3C chemokine mimicry by respiratory syncytial virus G glycoprotein.",
+    "authors": [
+      "R A Tripp",
+      "L P Jones",
+      "L M Haynes",
+      "H Zheng",
+      "P M Murphy",
+      "L J Anderson"
+    ],
+    "doi": [
+      "10.1038/90675"
+    ],
+    "journal": "Nature immunology",
+    "year": "2001"
+  },
+  {
+    "pmid": "6162101",
+    "title": "Structural identification of the antibody-binding sites of Hong Kong influenza haemagglutinin and their involvement in antigenic variation.",
+    "authors": [
+      "D C Wiley",
+      "I A Wilson",
+      "J J Skehel"
+    ],
+    "doi": [
+      "10.1038/289373a0"
+    ],
+    "journal": "Nature",
+    "year": "1981"
+  }
+]

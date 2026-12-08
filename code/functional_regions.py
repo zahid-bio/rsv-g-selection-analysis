@@ -1,3 +1,4 @@
+# Dates below are original notebook annotations, not external preregistration evidence.
 FLU_REGIONS_LOCKED = "2026-07-04"
 
 H3_ANTIGENIC_SITES = {

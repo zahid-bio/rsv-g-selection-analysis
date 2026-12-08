@@ -1,0 +1,116 @@
+
+Analysis Description
+--------------------
+FEL (Fixed Effects Likelihood) estimates site-wise synonymous (&alpha;)
+and non-synonymous (&beta;) rates, and uses a likelihood ratio test to
+determine if beta &neq; alpha at a site. The estimates aggregate
+information over all branches, so the signal is derived from pervasive
+diversification or conservation. A subset of branches can be selected
+for testing as well, in which case an additional (nuisance) parameter
+will be inferred -- the non-synonymous rate on branches NOT selected for
+testing. Multiple partitions within a NEXUS file are also supported for
+recombination - aware analysis. Version 2.5 adds MH support. Version 2.6
+adds substitution mapping. 
+
+- __Requirements__: in-frame codon alignment and a phylogenetic tree
+
+- __Citation__: Not So Different After All: A Comparison of Methods for Detecting Amino
+Acid Sites Under Selection (2005). _Mol Biol Evol_ 22 (5): 1208-1222
+
+- __Written by__: Sergei L Kosakovsky Pond and Simon DW Frost
+
+- __Contact Information__: spond@temple.edu
+
+- __Analysis Version__: 2.6
+
+
+>code => Universal
+
+-------
+>[WARNING]
+'/home/zahid/Documents/RSV-G/rsv-g-selection-analysis/results/revision/power_simulation/rsv_b/CCR12/017/simulated.fasta'
+contains 6 duplicate sequences. Identical sequences do not contribute
+any information to the analysis and only slow down computation. Please
+consider removing duplicate or 'nearly' duplicate sequences, e.g. using
+https://github.com/veg/hyphy-analyses/tree/master/remove-duplicates
+prior to running selection analyses
+-------
+/home/zahid/Documents/RSV-G/rsv-g-selection-analysis/results/rsv_b_codon_iqtree.treefile
+/home/zahid/Documents/RSV-G/rsv-g-selection-analysis/results/rsv_b_codon_iqtree.treefile
+
+>Loaded a multiple sequence alignment with **115** sequences, **336** codons, and **1** partitions from `/home/zahid/Documents/RSV-G/rsv-g-selection-analysis/results/revision/power_simulation/rsv_b/CCR12/017/simulated.fasta`
+
+>branches => All
+
+>srv => Yes
+
+>multiple-hits => None
+
+>Select the p-value threshold to use when testing for selection (permissible range = [0,1], default value = 0.1): 
+>pvalue => .05
+
+>ci => No
+Only analyze sites whose 1-based indices match the following list (null to skip) : 
+>limit-to-sites => null
+For sites whose 1-based indices match the following list, write out likelihood function snapshots (null string to skip) : 
+>save-lf-for-sites => null
+
+>[Advanced setting, will result in MUCH SLOWER run time] Perform parametric bootstrap resampling to derive site-level null LRT distributions up to this many replicates per site. Recommended use for small to medium (<30 sequences) datasets (permissible range = [0,1000], default value = 50, integer): 
+>resample => 0
+
+
+### Branches to include in the FEL analysis
+Selected 227 branches to include in FEL calculations: `DQ270233_1, DQ270227_1, KC297465_1, KU954941_1, Node15, KC297476_1, KU954841_1, Node22, KU954842_1, KU954803_1, MF445680_1, KU954804_1, KU954792_1, OP928061_1, OP928027_1, Node47, OP928076_1, Node46, OP928086_1, OP928052_1, Node51, Node45, OP928130_1, Node44, OP928116_1, PQ822391_1, Node55, Node43, OP928136_1, OP928077_1, Node59, OP928121_1, Node58, Node42, OP928043_1, PQ822345_1, PQ822367_1, Node67, PQ822369_1, Node66, PQ822385_1, Node65, Node63, Node41, OP928064_1, OP928001_1, OP928018_1, Node80, OP928035_1, Node79, Node77, OP928042_1, Node76, PZ111245_1, PQ822428_1, Node85, Node75, PQ822441_1, PZ111250_1, Node90, PQ822462_1, PQ822437_1, Node93, Node89, PZ111249_1, Node88, Node74, PQ822438_1, PQ822461_1, Node101, PQ822439_1, PQ822354_1, Node104, Node100, PQ822383_1, Node99, PZ111218_1, Node98, PZ111241_1, Node97, Node73, OP928088_1, Node72, Node40, OP928108_1, Node39, OP928109_1, Node38, OP928128_1, Node37, Node35, OK357498_1, Node34, Node32, Node30, Node28, KU954845_1, Node27, Node25, Node21, KC297464_1, Node20, KC297473_1, Node19, KU954935_1, Node18, Node14, KU954892_1, Node13, KU954942_1, KU954979_1, Node120, Node12, HQ699290_1, HQ699309_1, Node123, Node11, KC297480_1, KC297440_1, Node133, KU954883_1, Node132, KC297482_1, KU954795_1, Node143, KC297439_1, KU954888_1, Node146, Node142, KC297458_1, Node141, KC297422_1, KU954952_1, Node150, Node140, KU954939_1, Node139, KC297469_1, Node138, KU954990_1, Node137, Node131, KU954901_1, Node130, HQ699307_1, HQ699287_1, Node157, Node129, KC297424_1, Node128, HQ699305_1, Node127, KC297487_1, Node126, Node10, HQ699298_1, Node9, KU954965_1, Node8, HQ699296_1, HQ699292_1, HQ699291_1, Node173, HQ699301_1, Node172, HQ699294_1, Node171, KU954927_1, KU954891_1, Node178, Node170, KU954994_1, KU954970_1, Node181, Node169, HQ699289_1, HQ699297_1, Node185, KU954929_1, Node184, Node168, Node166, KU954896_1, Node165, Node7, KC297489_1, KU954958_1, Node193, KU954961_1, Node192, KC297490_1, KC297429_1, Node198, KC297493_1, Node197, Node191, MF445721_1, MF445708_1, Node204, MF445703_1, MF445707_1, Node207, Node203, MF445720_1, Node202, Node190, Node6, Node4, DQ270230_1, KU954884_1, Node212, MF445692_1, Node211, Node3, KU954782_1, Node2, DQ270232_1, KC297466_1, KC297474_1, Node220, KC297468_1, KC297450_1, KC297471_1, Node225, Node223, Node219, Node217`
+
+>precision => standard
+
+
+### Obtaining branch lengths and nucleotide substitution biases under the nucleotide GTR model
+
+>kill-zero-lengths => Yes
+
+### Deleted 57 zero-length internal branches: `Node10, Node100, Node101, Node104, Node126, Node128, Node130, Node131, Node132, Node133, Node137, Node139, Node140, Node141, Node142, Node143, Node146, Node150, Node165, Node172, Node18, Node193, Node198, Node20, Node204, Node207, Node211, Node217, Node22, Node220, Node223, Node225, Node25, Node27, Node28, Node32, Node34, Node35, Node37, Node38, Node39, Node42, Node43, Node44, Node47, Node58, Node59, Node63, Node66, Node74, Node77, Node79, Node8, Node80, Node89, Node93, Node97`
+* Log(L) = -6717.38, AIC-c = 13905.73 (235 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  0.907
+
+### Obtaining the global omega estimate based on relative GTR branch lengths and nucleotide substitution biases
+* Log(L) = -6638.80, AIC-c = 13649.40 (185 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  0.909
+* non-synonymous/synonymous rate ratio for *test* =   0.5235
+
+>full-model => Yes
+
+### Improving branch lengths, nucleotide substitution biases, and global dN/dS ratios under a full codon model
+* Log(L) = -6636.68, AIC-c = 13645.14 (185 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  0.910
+* non-synonymous/synonymous rate ratio for *test* =   0.5047
+
+### For partition 1 these sites are significant at p <=0.05
+
+|     Codon      |   Partition    |     alpha      |      beta      |      LRT       |Selection detected?|
+|:--------------:|:--------------:|:--------------:|:--------------:|:--------------:|:-----------------:|
+|       20       |       1        |        5.828   |        0.926   |        6.979   |  Neg. p = 0.0082  |
+|       28       |       1        |        4.213   |        0.000   |        5.397   |  Neg. p = 0.0202  |
+|       33       |       1        |        1.334   |        0.000   |        4.118   |  Neg. p = 0.0424  |
+|       34       |       1        |        4.792   |        1.282   |        4.540   |  Neg. p = 0.0331  |
+|       53       |       1        |        6.408   |        1.240   |        4.904   |  Neg. p = 0.0268  |
+|       65       |       1        |        3.942   |        0.648   |        5.338   |  Neg. p = 0.0209  |
+|       67       |       1        |        1.279   |        0.000   |        4.409   |  Neg. p = 0.0357  |
+|       93       |       1        |        2.237   |        0.000   |        7.448   |  Neg. p = 0.0063  |
+|      111       |       1        |        6.263   |        0.632   |       10.369   |  Neg. p = 0.0013  |
+|      124       |       1        |        2.419   |        0.289   |        3.960   |  Neg. p = 0.0466  |
+|      136       |       1        |        1.308   |        0.000   |        4.374   |  Neg. p = 0.0365  |
+|      148       |       1        |        4.213   |        0.000   |        5.627   |  Neg. p = 0.0177  |
+|      150       |       1        |        3.477   |        0.632   |        4.551   |  Neg. p = 0.0329  |
+|      153       |       1        |        5.186   |        0.570   |        4.000   |  Neg. p = 0.0455  |
+|      174       |       1        |        5.034   |        1.119   |        4.815   |  Neg. p = 0.0282  |
+|      201       |       1        |        4.812   |        1.212   |        4.414   |  Neg. p = 0.0356  |
+|      215       |       1        |        1.504   |        0.000   |        3.914   |  Neg. p = 0.0479  |
+|      234       |       1        |       10.686   |        1.387   |        7.048   |  Neg. p = 0.0079  |
+|      262       |       1        |        3.843   |        0.342   |        6.732   |  Neg. p = 0.0095  |
+|      277       |       1        |        1.472   |        0.000   |        4.115   |  Neg. p = 0.0425  |
+|      287       |       1        |        1.663   |        0.000   |        3.903   |  Neg. p = 0.0482  |
+|      292       |       1        |        1.308   |        0.000   |        4.402   |  Neg. p = 0.0359  |
+|      294       |       1        |        5.173   |        0.725   |        6.860   |  Neg. p = 0.0088  |
+
+### ** Found _0_ sites under pervasive positive diversifying and _23_ sites under negative selection at p <= 0.05**

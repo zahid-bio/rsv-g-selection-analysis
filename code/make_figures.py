@@ -26,7 +26,7 @@ def null_histogram(enrichment_json_path, out_png, title, region_label):
     exp = d["expected_fraction"]
     p = d["p_value"]
 
-    fig, ax = plt.subplots(figsize=(6.0, 4.0), dpi=150)
+    fig, ax = plt.subplots(figsize=(6.0, 4.0), dpi=300)
     if null:
         ax.hist([x * 100 for x in null], bins=30, color="#8ea9d8", edgecolor="#3b64a6",
                 alpha=0.85, label="null (random placement)")
@@ -58,7 +58,7 @@ def rsv_lollipop(out_png):
     A = read_sites(RES_DIR / "rsv_a_selected_a2.csv", "A")
     B = read_sites(RES_DIR / "rsv_b_selected_a2.csv", "B")
 
-    fig, ax = plt.subplots(figsize=(9.0, 3.6), dpi=150)
+    fig, ax = plt.subplots(figsize=(9.0, 3.6), dpi=300)
     ax.axhline(0, color="#666", linewidth=1.0)
     ax.axvspan(min(fr.RSV_G_CCR), max(fr.RSV_G_CCR),
                ymin=0.15, ymax=0.85, color="#c6dbef", alpha=0.55,
@@ -105,7 +105,7 @@ def tree_figure(treefile, out_png, title):
         pass
     n_taxa = tree.count_terminals()
     fig_h = max(4.0, min(0.14 * n_taxa, 18.0))
-    fig, ax = plt.subplots(figsize=(8.0, fig_h), dpi=150)
+    fig, ax = plt.subplots(figsize=(8.0, fig_h), dpi=300)
     Phylo.draw(tree, do_show=False, axes=ax, show_confidence=False,
                label_func=lambda c: c.name if c.is_terminal() else "")
     ax.set_title(f"{title}  (n={n_taxa} taxa)")
@@ -258,6 +258,16 @@ def summary_tables():
             "p_value": round(cn["p_one_sided_CCR_lower"], 4) if cn else "",
             "significant_at_0.05": ("YES" if cn and cn["p_one_sided_CCR_lower"] < 0.05 else "no"),
         })
+    for target in ("rsv_a", "rsv_b"):
+        t = json.load(open(RES_DIR / f"{target}_region_selection.json"))["tests"]["fisher_purifying_CCR_gt_Mucin"]
+        region_rows.append({
+            "target": target, "comparison": "Purifying fraction CCR > Mucin",
+            "test": "Fisher exact (1-sided)", "statistic": f"OR={t['odds_ratio']:.3f}",
+            "effect_size": "", "p_value": round(t["p_one_sided_CCR_more_purifying"], 4),
+            "significant_at_0.05": "YES" if t["p_one_sided_CCR_more_purifying"] < 0.05 else "no",
+        })
+    for row in region_rows:
+        row["inferential_scope"] = "exploratory; unadjusted; codon independence not established"
     if region_rows:
         reg_csv = RES_DIR / "summary_region_selection.csv"
         with open(reg_csv, "w", newline="") as f:
@@ -267,10 +277,10 @@ def summary_tables():
                 w.writerow(row)
         print(f"  wrote {reg_csv}")
         with open(md, "a", encoding="utf-8") as f:
-            f.write("\n## Region-level selection (threshold-free companion)\n\n")
+            f.write("\n## Region-level selection (exploratory threshold-free companion)\n\n")
             f.write("Per-codon dN-dS (FEL beta-alpha) compared across regions using ALL codons "
-                    "(not just the FEL-significant handful). Negative effect size = CCR "
-                    "under stronger purifying selection.\n\n")
+                    "(not just the FEL-significant handful). Negative effect size = lower CCR rate estimates, "
+                    "consistent with constraint.\n\n")
             f.write("| Target | Comparison | Test | Statistic | Effect size | p-value | sig |\n")
             f.write("|---|---|---|---|---|---:|:---:|\n")
             for r in region_rows:
@@ -278,7 +288,9 @@ def summary_tables():
                         f"{r['statistic']} | {r['effect_size']} | {r['p_value']} | "
                         f"{r['significant_at_0.05']} |\n")
             f.write("\nRank-biserial (rbc): 0.1 small, 0.3 medium, 0.5 large. "
-                    "RSV-B A2 mapping loses 4 C-terminal mucin residues "
+                    "All conventional p-values are exploratory and unadjusted; spatial robustness is in results/revision/. "
+                    "RSV-B A2 mapping loses residues 285-288; downstream canonical labels are restored. "
+                    "The retained reference has "
                     "(a2_ref_len 294 vs 298; MAFFT --keeplength).\n")
     print(f"  wrote {md}")
 

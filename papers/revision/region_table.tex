@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\small
+\ifdefined\MARKED\color{blue}\fi
+\setlength{\tabcolsep}{5pt}
+\caption{\ifdefined\MARKED\color{blue}\fi Exploratory regional comparisons. Conventional KW, MWU, and Fisher $p$-values are unadjusted and do not account for codon dependence. Fisher uses 5/42 versus 7/100 purifying codons in RSV-A and 5/42 versus 10/96 in RSV-B. See spatial sensitivity results in Supplementary Table~\ref{tab:spatial}.}
+\label{tab:region_selection}
+\begin{tabular}{lllrrr}
+\toprule
+Target & Comparison & Test & Statistic & Effect & $p$ \\
+\midrule
+RSV-A & N-term/CCR/mucin & KW & $H=7.19$ & $\epsilon^2=0.018$ & 0.0275 \\
+RSV-A & CCR $<$ mucin & MWU & $U=1546.5$ & $r_{bc}=-0.264$ & 0.0066 \\
+RSV-A & CCR $<$ rest & MWU & $U=4171.5$ & $r_{bc}=-0.224$ & 0.0094 \\
+RSV-A & Purifying: CCR/mucin & Fisher & OR=1.795 & -- & 0.2579 \\
+RSV-B & N-term/CCR/mucin & KW & $H=2.76$ & $\epsilon^2=0.003$ & 0.2520 \\
+RSV-B & CCR $<$ mucin & MWU & $U=1705.0$ & $r_{bc}=-0.154$ & 0.0742 \\
+RSV-B & CCR $<$ rest & MWU & $U=4494.5$ & $r_{bc}=-0.151$ & 0.0561 \\
+RSV-B & Purifying: CCR/mucin & Fisher & OR=1.162 & -- & 0.5028 \\
+\bottomrule
+\end{tabular}
+\end{table}

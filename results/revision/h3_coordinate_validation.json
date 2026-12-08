@@ -1,0 +1,10 @@
+{
+  "dataset_reference": "U26830.1",
+  "curated_reference": "UniProt P03437; A/Aichi/2/1968 H3N2",
+  "precursor_length": 566,
+  "signal_peptide_offset": 16,
+  "mature_HA1_length": 329,
+  "optimal_alignment_unique": true,
+  "reference_relative_indels": 0,
+  "effect_on_archived_coordinates": "none; explicit named reference replaces implicit fewest-gap choice"
+}

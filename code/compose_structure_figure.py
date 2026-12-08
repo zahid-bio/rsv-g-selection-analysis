@@ -25,8 +25,7 @@ def main():
     ax.imshow(img)
     ax.axis("off")
 
-    fig.suptitle("RSV-A2 G central conserved domain: the CX3C / cystine-noose core "
-                 "is under purifying selection",
+    fig.suptitle("FEL rate contrasts in the RSV-A2 G CX3C/cystine-noose core",
                  fontsize=13, fontweight="bold", y=0.975)
     ax.set_title("PDB 5WN9 chain A (residues 169–189), backbone colored by per-codon dN−dS (FEL, RSV-A). "
                  "Gold = disulfides 173–186 & 176–182.",
@@ -36,19 +35,18 @@ def main():
     norm = Normalize(vmin=-3, vmax=3)
     cb = fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap=PYMOL_BWR), cax=cax)
     cb.set_ticks([-3, -2, -1, 0, 1, 2, 3])
-    cb.set_label("per-codon dN − dS  (FEL β − α)", fontsize=10)
-    cax.text(0.5, 1.03, "diversifying", transform=cax.transAxes,
+    cb.set_label("FEL relative-rate contrast (β − α)", fontsize=10)
+    cax.text(0.5, 1.03, "positive", transform=cax.transAxes,
              ha="center", va="bottom", fontsize=8.5, color="#b00000")
-    cax.text(0.5, -0.03, "purifying", transform=cax.transAxes,
+    cax.text(0.5, -0.03, "negative", transform=cax.transAxes,
              ha="center", va="top", fontsize=8.5, color="#0000b0")
 
     fig.text(0.03, 0.045,
-             "Peptide spans the CX3C motif and cystine noose only; the full CCR (157–198) and the "
-             "intrinsically-disordered mucin domains are not part of any experimental G structure. "
-             "dN−dS from this study (rsv_a FEL); colorbar limits match the render (white = 0).",
+             "Only ordered residues 169–189 are shown; this is a subset of CCR 157–198. Mucin-like regions are outside this window.\n"
+             "Limits ±3 saturate 3 negative contrasts; no positive contrast is clipped. White = zero, including jointly zero rate estimates.",
              fontsize=7.8, color="0.3", wrap=True)
 
-    fig.savefig(OUT, dpi=200)
+    fig.savefig(OUT, dpi=300)
     print(f"wrote -> {OUT}")
 
 

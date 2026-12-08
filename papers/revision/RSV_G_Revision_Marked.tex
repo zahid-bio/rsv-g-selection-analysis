@@ -1,0 +1,578 @@
+\def\MARKED{1}
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{pdflscape}
+\usepackage[table]{xcolor}
+\usepackage[super,sort&compress]{natbib}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage[modulo]{lineno}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.85\baselineskip}
+\setlength{\headheight}{14pt}
+\renewcommand{\arraystretch}{1.12}
+
+% Double spacing and line numbering for peer review
+\doublespacing
+\linenumbers
+
+\newcommand{\dndsdiff}{\ensuremath{d_N-d_S}}
+\newcommand{\dn}{\ensuremath{d_N}}
+\newcommand{\ds}{\ensuremath{d_S}}
+\newcommand{\rbc}{\ensuremath{r_{\mathrm{bc}}}}
+\newcommand{\yes}{\textbf{YES}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{RSV G CX3C core constraint}
+\rhead{\thepage}
+
+\title{\color{blue} \textbf{RSV G selection patterns are consistent with CX3C/cystine-noose constraint and mucin-region diversification}}
+\author{Zahid Ayomide Nassoro-Ally\textsuperscript{1,*}\\[0.5em]
+\small \textsuperscript{1}Independent Researcher, Chicago, IL, USA\\
+\small ORCID: \href{https://orcid.org/0009-0002-0550-5115}{0009-0002-0550-5115}\\
+\small \textsuperscript{*}Correspondence: \href{mailto:nassorozahid@gmail.com}{nassorozahid@gmail.com}}
+\date{}
+
+\usepackage{xurl}
+\setlength{\emergencystretch}{3em}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Running title:} RSV G CX3C core constraint
+
+
+\begin{abstract}
+{\color{blue} \noindent\textbf{Background:} RSV attachment glycoprotein G contains a central conserved region (CCR; RSV-A2 residues 157--198) and nested CX3C motif (182--186) within variable mucin-like sequence.\par}
+
+{\color{blue} \noindent\textbf{Objectives:} To test whether detected diversifying sites are enriched in these regions and compare fitted rate distributions between CCR and C-terminal mucin-like sequence.\par}
+
+{\color{blue} \noindent\textbf{Methods:} Archived RSV-A ($n=108$) and RSV-B ($n=115$) datasets were analyzed with codon alignment, maximum-likelihood trees, FEL/MEME, FDR control, and exploratory regional comparisons. Influenza H3N2 haemagglutinin provided an implementation control. Sensitivities examined spatial dependence, alignment occupancy, rate scaling, removal of two divergent taxa, and sequence-to-FEL power calibration.\par}
+
+{\color{blue} \noindent\textbf{Results:} No A2-mappable FEL-positive RSV site occurred in CCR/CX3C (enrichment $p=1.0$). MEME identified one screening-level broader-CCR site per subtype but none within CX3C; no RSV diversifying site survived BH-FDR. The original CCR-versus-mucin shift was small-to-moderate in RSV-A (rank-biserial $=-0.264$; conventional $p=0.0066$) and weaker in RSV-B ($-0.154$; $p=0.074$). RSV-A block-permutation $p=0.012$--$0.016$ contrasted with circular-shift $p=0.059$; coverage and rate-scale checks remained assumption-sensitive. Sequence simulations gave CCR-enrichment recovery of 0--10\% under the specified alternatives, with wide confidence intervals. GARD detected no improving breakpoint model. Structural mapping illustrated predominantly non-positive estimates in the ordered core.\par}
+
+{\color{blue} \noindent\textbf{Conclusion:} These patterns are consistent with core constraint and variable-region diversification, but regional evidence is exploratory and depends on subtype and statistical assumptions. Shared-tree/rate-estimation uncertainty and sparse detected sites limit mechanistic claims.\par}
+
+{\color{blue} \noindent\textbf{Registration:} Not registered; the analysis is retrospective.\par}
+
+\end{abstract}
+
+\noindent\textbf{Keywords:} respiratory syncytial virus; G glycoprotein; central conserved region; CX3C motif; purifying selection; \dn/\ds; molecular evolution; FEL; MEME
+
+\vspace{0.5em}
+\begin{center}
+{\small\textbf{\color{blue} Graphical abstract (revised)}}\\[0.3em]
+\includegraphics[width=0.95\textwidth]{figures/graphical_abstract.png}
+\end{center}
+
+\section{Introduction}
+
+{\color{blue} Respiratory syncytial virus (RSV) is a leading cause of lower-respiratory-tract infection in infants, older adults, and immunocompromised individuals. Two antigenic subgroups, RSV-A and RSV-B, co-circulate and are distinguished largely by their attachment (G) glycoprotein.\cite{rainho2022,anderson2021} G is a heavily O-glycosylated type-II membrane protein whose ectodomain is dominated by two mucin-like, hypervariable regions flanking a short central conserved region (CCR). The CCR (residues approximately 157--198 in the RSV-A2 reference, GenBank M11486) is the least variable segment of an otherwise highly variable protein and contains two functionally critical features: a CX3C chemokine motif (residues 182--186, Cys-X-X-X-Cys) that mimics the chemokine fractalkine (CX3CL1) and engages its receptor CX3CR1, and a cystine noose formed by two nested disulfide bonds that structurally locks the motif.\cite{tripp2001,pdb5wn9,anderson2021}\par}
+
+{\color{blue} Here, CCR denotes RSV-A2 G residues 157--198, CX3C denotes residues 182--186, and the structural core denotes the ordered CX3C/cystine-noose segment visualized from PDB 5WN9 (residues 169--189). The term CCR is used throughout; the experimentally ordered structural core covers only part of this region.\par}
+
+{\color{blue} RSV F remains the leading target of licensed and advanced vaccine and immunoprophylaxis approaches because it is more conserved and contains potent neutralizing epitopes. RSV F and G are both major targets of the humoral immune response, but vaccine and therapeutic development has largely focused on F.\cite{tang2019,rainho2022} G is more variable, yet its CCR is antibody-accessible and has re-emerged as a vaccine and monoclonal-antibody target.\cite{rainho2022,lee2018} This creates a clear, testable evolutionary prediction. If antibody pressure drives adaptive change in G, two non-exclusive patterns are plausible: (i) the CCR is a hotspot of episodic positive, or diversifying, selection, as is seen in the antigenic sites of influenza haemagglutinin~\cite{wiley1981}; and (ii) functional and structural constraint on the CX3C motif and cystine noose may limit amino-acid change in the core while permitting diversification in the mucin-like flanks.\par}
+
+{\color{blue} To describe these potentially coexisting patterns, a uniform molecular-evolution pipeline is used. Selection is quantified at each codon by comparing the non-synonymous (amino-acid-changing) substitution rate with the synonymous (silent) rate: an excess of amino-acid change indicates diversifying selection, whereas a deficit indicates purifying (conserving) selection. Two complementary site-wise tests are applied---FEL, which detects \emph{pervasive} selection acting consistently across the tree, and MEME, which additionally detects \emph{episodic} selection acting on only a subset of lineages. Influenza H3N2 haemagglutinin is used as a positive control because its antibody-binding antigenic sites are already known to be under diversifying selection, providing an implementation check with a known qualitative expectation. The original analysis targeted enrichment of positively selected sites in literature-defined CCR and CX3C regions. These literature-defined targets were documented in the analysis notebook; the study was retrospective and was not externally preregistered. The pipeline is first validated on influenza H3N2 haemagglutinin, where the expected answer is known, and is then applied to RSV-A and RSV-B G. Recognising that the site-count test is statistically weak when few sites reach significance, the analysis is complemented with a threshold-free comparison of the selection-pressure distribution across regions, and the result is anchored to the experimental structure of the CX3C core.\par}
+
+\section{Methods}
+
+\subsection{Sequence data}
+
+{\color{blue} Coding sequences of the RSV G gene were obtained for RSV-A ($n=108$ sequences) and RSV-B ($n=115$ sequences); influenza A/H3N2 haemagglutinin (HA) coding sequences were obtained as a positive-control dataset ($n=148$ sequences). Accession lists are provided in \nolinkurl{notes/rsv_a_nt_accessions.tsv}, \nolinkurl{notes/rsv_b_nt_accessions.tsv}, and \nolinkurl{notes/flu_h3_ha_nt_accessions.tsv}.\par}
+
+{\color{blue} The influenza control set was retrieved reproducibly from the NCBI Nucleotide database with the scripted query \nolinkurl{code/download_sequences.py}: \texttt{"Influenza A virus"[Organism] AND H3N2[All Fields] AND hemagglutinin[Title] AND "complete cds"[Title] AND "Homo sapiens"[All Fields]}, stratified across nine publication-date windows spanning 1968--2026, sampling up to 22 records per window from a pool of up to 400, retaining sequences of 1650--1780~nt after sequence-level deduplication, under fixed random seed 42.\par}
+
+{\color{blue} The RSV-A and RSV-B G sequences are treated as frozen inputs: the archived FASTA files and accession lists (collection dates verified against fresh GenBank source features: 2007--2025 for all 108 RSV-A records and for 111 of 115 RSV-B records; four RSV-B records lack a collection date) define the reproducible input set, but the exact original NCBI query string and download date for the RSV sets were not captured at acquisition time and are not reconstructable from the workspace. Analyses are therefore reproducible from the archived RSV FASTA/accession files forward, with SHA256 checksums recorded in \nolinkurl{notes/lab_notebook.txt}. The frozen FASTA sequences match the current accession-version records for all 223 RSV sequences; the metadata audit and archived records are supplied in \nolinkurl{results/revision/}. All coordinates for RSV G are reported in RSV-A2 G protein residue numbering, using GenBank M11486 as the 298-aa reference; H3 HA sites are reported in mature-HA1 (H3) numbering. The fixed dataset reference U26830.1 was compared with curated A/Aichi/2/1968 H3N2 HA (UniProt P03437): a unique global alignment without reference-relative indels over all 566 residues supports the precursor-minus-16 numbering used for mature HA1 residues 1--329. The validation and reference sequence are archived with the revision.\par}
+
+\subsection{Alignment and phylogenetics}
+
+{\color{blue} Nucleotide coding sequences were codon-aware aligned with MAFFT v7.526 using a translation-guided alignment that was back-translated to a codon alignment.\cite{katoh2013} Maximum-likelihood phylogenies were inferred with IQ-TREE v3.1.3 with automated model selection using ModelFinder.\cite{wong2026,kalyaanamoorthy2017} The best-fit substitution models were TVM+F+I+R2 for H3N2 HA and TN+F+I+R2 for both RSV-A and RSV-B G. The archived trees used 1,000 ultrafast-bootstrap replicates.\cite{hoang2018} Trees were used unrooted for the selection analysis (Supplementary Figures~\ref{fig:s1_flu_tree}--\ref{fig:s3_rsvb_tree}).\par}
+
+\subsection{Site-wise selection}
+
+{\color{blue} Per-codon selection was estimated with FEL (Fixed Effects Likelihood) in HyPhy v2.5.100, run in Docker using image \nolinkurl{quay.io/biocontainers/hyphy:2.5.100--h74d3ee0_0}.\cite{kosakovsky2005fel,kosakovsky2005hyphy} FEL estimates a synonymous rate ($\alpha=\ds$) and a non-synonymous rate ($\beta=\dn$) at each codon and tests for pervasive site-wise selection. A site was called positively, or diversifyingly, selected when $\beta>\alpha$ at $p\leq0.05$, and purifying when $\beta<\alpha$ at $p\leq0.05$. Site-wise $p$-values are unadjusted and are used as screening thresholds for region-enrichment and summary analyses; individual selected sites are therefore interpreted cautiously. The per-codon selection metric used throughout is the FEL relative-rate contrast $\beta-\alpha$, denoted \dndsdiff{} for consistency with the original analysis. These are site-specific rate multipliers on the globally fitted codon tree, not absolute substitution counts or a scale-free measure of selection strength. A zero contrast can include sites with jointly zero estimates, which do not establish neutrality or constraint.\par}
+
+{\color{blue} The IQ-TREE topology was supplied to HyPhy, but IQ-TREE branch lengths were not held fixed: the archived outputs contain nucleotide-GTR and global MG94xREV fits, and console logs record full-codon-model re-optimization of branch lengths, nucleotide biases, and global rate ratios. These global fits supply nuisance estimates for the subsequent site-wise fits. FEL used synonymous-rate variation (\texttt{srv=1}, i.e., site-specific $\alpha$); MEME estimated a site-specific $\alpha$ and a two-class nonsynonymous mixture. Multiple-hit models were disabled, all branches were tested, and MEME used standard preliminary-fit precision (\texttt{fit-mode=0}). FEL's archived reporting threshold was 0.1; the parsers applied the manuscript's 0.05 screening threshold to the raw site-wise results. The settings audit is supplied in \nolinkurl{results/revision/hyphy_settings.json}.\par}
+
+{\color{blue} As a companion analysis for episodic diversifying selection, MEME (Mixed Effects Model of Evolution) was run on the same codon alignments and phylogenies.\cite{murrell2012meme} A site was called MEME-positive at an unadjusted $p\leq0.05$, and the estimated number of branches under selection was retained from the MEME output.\par}
+
+{\color{blue} To account for multiple testing across codons, Benjamini--Hochberg false-discovery-rate (FDR) $q$-values were computed over all site-wise $p$-values, separately for each dataset and method (\nolinkurl{code/apply_fdr.py}), and the FDR was controlled at $q\leq0.05$. Both the unadjusted $p$-value and the FDR-adjusted $q$-value are reported for every selected site (Supplementary Tables~\ref{tab:selected_sites}--\ref{tab:fel_meme_sites}); site-level claims are treated as screening-level, and the regional comparison below is threshold-free but exploratory, conditional on fitted site rates and the shared tree. Site-level FDR control does not validate regional-test independence or constitute an FDR-adjusted enrichment test.\par}
+
+\subsection{Recombination screen}
+
+{\color{blue} Because recombination can distort single-tree selection inference, each RSV G codon alignment was screened for recombination with GARD (Genetic Algorithm for Recombination Detection) under HyPhy,\cite{kosakovsky2006gard} using the small-sample AIC (c-AIC) to compare models with increasing numbers of breakpoints (\nolinkurl{code/run_gard.sh}). A lower c-AIC breakpoint model would motivate partitioned selection analyses and checks of topological incongruence; a c-AIC improvement alone is not a topology test.\par}
+
+\subsection{\color{blue} Functional regions}
+
+{\color{blue} The literature-defined RSV-A2 G regions used for coordinate annotation were: N-terminal region, residues 1--156; CCR, residues 157--198; CX3C motif, residues 182--186 nested within the CCR; and mucin-like C-terminal domain, residues 199--298. For the RSV-A ON1 genotype, the 24-amino-acid C-terminal duplication has no A2-equivalent residue and was labelled as insertion/unmappable sequence.\cite{eshaghi2012} In RSV-B, A2 mapping covered all CCR/CX3C residues but MAFFT \texttt{--keeplength} omitted reference residues 285--288. Canonical positions downstream of these omissions were restored by aligning the retained reference to the full archived A2 sequence; regional assignments use these complete-reference coordinates. RSV-A has 24 alignment columns without an A2 residue; RSV-B has 42. These alignment columns are distinct from the four missing RSV-B reference residues, which have no alignment column. Full eligibility and missing-reference tables are supplied (Supplementary Table~\ref{tab:eligibility}). H3 HA antigenic sites A--E were taken from the canonical Wiley/Wilson definitions.\cite{wiley1981}\par}
+
+\subsection{Primary test: enrichment of selected sites}
+
+{\color{blue} FEL-significant site positions were mapped to reference coordinates via the reference sequence added to each protein alignment with MAFFT \texttt{--add --keeplength}. Enrichment of positively selected sites within a target region was assessed by a one-sided permutation test (10,000 permutations, seed 42): the observed fraction of selected sites falling in the region was compared to a null distribution generated by placing the same number of sites at random over eligible mapped residues (298 for RSV-A, 294 for RSV-B, and the union of 298 reference residues for the descriptive pool). The null distribution therefore respects subtype-specific mapping eligibility. This one-sided test evaluates enrichment only, not formal depletion. Tests were run for the CCR and the CX3C motif in RSV-A and RSV-B. As a descriptive pooled summary, the six A2-mappable FEL-positive sites from the two subtype-specific analyses were also combined; this is not a joint evolutionary model.\par}
+
+\subsection{Threshold-free companion analysis: region-level selection distribution}
+
+{\color{blue} The full per-codon \dndsdiff{} distribution was summarized across regions using all mapped codons. These are fitted site summaries from one alignment and tree, not independent biological replicates. Kruskal--Wallis, directional Mann--Whitney U, and Fisher exact results from the original analysis are retained as unadjusted exploratory comparisons, not confirmatory evidence. Rank-biserial effects summarize the direction and magnitude of the CCR-minus-mucin shift; negative values indicate lower CCR estimates. The companion analysis followed the sparse original site-count result. Neither it nor subsequent sensitivity checks constitute a prospectively registered analysis.\par}
+
+{\color{blue} To assess sensitivity to local codon dependence, we used contiguous-block permutations of the complete alignment-ordered rate vector using 5-, 10-, and 20-codon blocks, 10,000 permutations per size, with deterministic seeds 20261107 plus block size. For each permutation a random circular origin was chosen, the vector was cut into blocks (retaining the shorter final block), and block order was randomized; region masks remained fixed. The statistic was the CCR-versus-mucin rank-biserial contrast, with ties assigned midranks. Lower-tail Monte Carlo $p$-values use the plus-one correction. We also enumerated every circular offset, including the identity (322 RSV-A; 336 RSV-B); the exact conditional $p$-value is the fraction at least as negative as observed. All schemes and block sizes are reported without choosing a favorable scheme. They retain local runs to differing degrees but assume exchangeability under relocation and do not propagate shared-tree or site-estimation uncertainty. Hence even robustness-check $p$-values are exploratory, not a complete correction for phylogenetic dependence.\par}
+
+{\color{blue} For quantitative calibration of the primary test, exact conditional power was calculated for the observed numbers of mappable detected sites ($n=3$ per subtype; $n=6$ in the descriptive pool). A central hypergeometric upper-tail test defined rejection at $\alpha=0.05$; Fisher's noncentral hypergeometric distribution supplied alternatives with relative within-region sampling odds 1--100. This estimates the probability of rejecting conditional on already detecting $n$ sites, not end-to-end power at the observed taxon count or tree depth; it excludes FEL detection, sampling, and phylogenetic uncertainty. The discrete rejection threshold is reported alongside each power value.\par}
+
+{\color{blue} Alignment coverage and rate scaling were evaluated as additional exploratory sensitivities. Occupancy was the fraction of sequences with an unambiguous A/C/G/T codon at each alignment column. We reported thresholds of 0\%, 90\%, 95\%, and 100\% without choosing a threshold from its outcome. Besides the original $\beta-\alpha$ contrast, we examined it after excluding sites with $\alpha=\beta=0$, and a bounded relative-rate contrast $(\beta-\alpha)/(\beta+\alpha)$ on that same informative subset. The latter is monotonic in $\beta/\alpha$ where the ratio is finite, avoids infinite ratios when $\alpha=0$, and is undefined at jointly zero estimates; it changes the estimand and does not replace the original metric. Circular shifts relocated each rate together with its occupancy and informativeness indicator, keeping region boundaries fixed. Thus the eligible group sizes could change across shifts. All such comparisons were unadjusted and post hoc.\par}
+
+{\color{blue} A separate sequence-to-FEL calibration used AliSim~\cite{lytrong2022} on each archived phylogeny with its observed 108/115 taxa and topology (summed nucleotide-tree branch lengths 0.7718/0.7727, respectively). Original branch lengths in nucleotide-per-site units were multiplied by three for the codon-state simulation; simulated nucleotide divergence was checked against the observed order of magnitude. Twenty replicates per subtype and scenario were specified before the formal fits: no positive sites, three or twelve positive sites placed within CCR, and three within CX3C. Background codons used MG $\omega=0.5$, positive codons $\omega=5$, empirical F1X4 nucleotide frequencies, and four gamma rate categories with shape 0.5. Each simulated dataset retained the original codon-availability pattern; a codon with any non-ACGT symbol in the observed alignment was treated as wholly missing, rather than combining simulated bases with archived ambiguity symbols. The global and site-wise FEL models were refitted for each replicate. We recorded detected sites, true-site detection, and exact upper-tail hypergeometric enrichment rejection at 0.05, with exact binomial 95\% intervals across replicates. The calibration is conditional on the chosen generating model, fixed phylogeny, and missingness; it does not simulate taxon sampling, alignment estimation, tree inference, or episodic selection. The modest replicate count limits Monte Carlo precision, so the rejection frequencies are calibration estimates, not a precise universal power curve. This experiment calibrates diversifying-site enrichment, not the exploratory regional rate-distribution test.\par}
+
+{\color{blue} The divergent RSV-A pair KC297324.1 and KU955276.1 was checked against newly retrieved GenBank annotations and nucleotide BLAST searches against RefSeq RNA. Both taxa were then removed from the archived alignment, retaining alignment columns. The original IQ-TREE topology was pruned, and FEL was rerun with HyPhy 2.5.100 from source (commit \texttt{8a119b7}), all branches, synonymous-rate variation enabled, and global branch/model parameters refitted. Regional and spatial summaries were recalculated. A second exclusion analysis independently re-inferred the 106-taxon nucleotide tree with IQ-TREE 3.1.3 and ModelFinder (seed 711001), then refitted FEL on that topology. ModelFinder again selected TN+F+I+R2. Both pruned- and re-inferred-tree results are reported; neither constitutes a comprehensive topology or alternative-alignment uncertainty analysis.\par}
+
+\subsection{Structural mapping}
+
+{\color{blue} The experimental structure of the RSV-A2 G central conserved domain (CCD) peptide (PDB 5WN9, ordered chain-A coordinate residues 169--189, bound to scFv 2D10) was retrieved from the RCSB PDB. Identity and residue range were verified programmatically: chain A source organism \emph{Human respiratory syncytial virus A2}, ordered coordinate sequence \texttt{NFVPCSICSNNPTCWAICKRI}; disulfides 173--186 and 176--182 were confirmed from coordinates at S--S $\approx2.0$~\AA. The deposited peptide includes additional flanking residues; the colouring here uses the ordered coordinate residues available for this core segment. Per-codon \dndsdiff{} values from the RSV-A FEL analysis were written into the B-factor column and rendered with open-source PyMOL v3.1.0 using \nolinkurl{code/render_ccd_pymol.pml}, with a Matplotlib-composited colorbar and annotation using \nolinkurl{code/compose_structure_figure.py}.\cite{pymol}\par}
+
+\subsection{Software and reproducibility}
+
+{\color{blue} Analyses used Python 3.11 with Biopython 1.87, NumPy, SciPy, and Matplotlib.\cite{cock2009} Recombination screening used HyPhy GARD run under MPI with the \nolinkurl{TOLERATE_NUMERICAL_ERRORS} option enabled for numerical stability (\nolinkurl{code/run_gard.sh}); FDR $q$-values were computed by \nolinkurl{code/apply_fdr.py} and the graphical abstract by \nolinkurl{code/graphical_abstract.py}. Summary CSVs, HyPhy JSON outputs (FEL, MEME, and GARD), figures, and SHA256 checksums are in the project repository. Revised-output checksums are recorded in \nolinkurl{notes/revision_SHA256SUMS}. Revision tables are generated from archived audit CSV/JSON files by \nolinkurl{code/revision_manuscript_tables.py}; the manuscript is rebuilt from LaTeX. The original submitted PDF is retained separately from the revised outputs.\par}
+
+\section{Results}
+
+\subsection{The pipeline recovers known positive selection in influenza HA}
+
+{\color{blue} Applied to influenza H3N2 HA, the FEL output contained six positively selected alignment codons, of which five were mappable to mature-HA1 antigenic-site coordinates. All five mappable sites (100\%) fall in antigenic sites A--E (observed 100\% vs. 39.4\% expected by chance; enrichment 2.5$\times$; permutation $p=0.0081$; Figure~\ref{fig:flu_validation}; Table~\ref{tab:enrichment}). These sites map to HA1 antigenic sites C (residue 50), A (135), B (157), B (193), and E (261). Some individual influenza control sites survive multiple-testing correction: two of the FEL codons (HA1 sites 135 and 261) and one MEME codon (HA1 site 131), all in antigenic site A or E, survive Benjamini--Hochberg FDR control at $q\leq0.05$ (Supplementary Tables~\ref{tab:selected_sites}--\ref{tab:fel_meme_sites}). This provides an implementation check for individual control-site signals; it does not show that the original regional enrichment $p$-value survives an FDR-adjusted enrichment analysis.\par}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{figures/flu_null_hist.png}
+\caption{\textbf{Pipeline validation on influenza H3N2 HA.} Permutation-null distribution of the fraction of positively selected HA sites expected in antigenic sites A--E. The observed fraction, shown by the red line, is 100\% and lies far in the upper tail ($p=0.0081$).}
+\label{fig:flu_validation}
+\end{figure}
+
+\subsection{No recombination is detected in the RSV G alignments}
+
+{\color{blue} Screening each RSV G codon alignment with GARD gave no evidence of recombination. The exhaustive single-breakpoint scan identified no breakpoint that improved the small-sample AIC (c-AIC) over the no-breakpoint model in either RSV-A (373 candidate breakpoints) or RSV-B (360 candidate breakpoints), and the multi-breakpoint genetic-algorithm search (run to full convergence) returned a best-fitting model containing no breakpoints, with zero c-AIC improvement relative to the archived no-breakpoint baseline ($\Delta$c-AIC $=0$; RSV-A baseline c-AIC $=11600.6$, RSV-B $=11932.2$). Define $\Delta\mathrm{AICc}$ as baseline minus candidate AICc, so a positive value favors the breakpoint model; an improvement of 2 corresponds to an Akaike-weight ratio of about $e^{2/2}=2.7$ in favor of the lower-AICc model, and 10 to about 148. These quantify relative model support, not a hypothesis-test significance cutoff. Here no breakpoint model improved the baseline. Failure to detect a breakpoint does not exclude recombination or establish that it cannot bias selection inference; single-tree inference is retained subject to this limitation.\par}
+
+\subsection{\color{blue} No detected FEL-positive-site enrichment in RSV G CCR or CX3C}
+
+{\color{blue} In contrast to influenza, no FEL-positive site fell within the RSV G CCR or CX3C motif in either subtype or in the descriptive pooled summary (Table~\ref{tab:enrichment}; Figure~\ref{fig:rsv_selected}). RSV-A had 0/3 mappable FEL-positive sites in the CCR (observed 0\% vs. 13.9\% expected; $p=1.0$) and 0/3 in the CX3C motif ($p=1.0$). RSV-B likewise had 0/3 in the CCR ($p=1.0$) and 0/3 in the CX3C motif ($p=1.0$); the per-subtype permutation-null distributions are shown in Supplementary Figure~\ref{fig:s4_subtype_nulls}. In the descriptive pooled data, 0/6 FEL-positive sites fell in the CCR (0\% vs. 14.1\% expected; $p=1.0$) and 0/6 fell in the CX3C motif ($p=1.0$; pooled CX3C null in Supplementary Figure~\ref{fig:s5_combined_cx3c}). The CCR/CX3C FEL enrichment hypothesis was not supported: no mappable FEL-positive RSV G sites fell in the CCR or CX3C motif. Because this site-count test has low power with only 3--6 significant sites, this result should be interpreted as absence of enrichment evidence, not proof that the region never experiences positive selection. Section~\ref{sec:region_result} addresses the result with a threshold-free companion analysis.\par}
+
+\begin{table}[H]
+\color{blue}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{\color{blue} \textbf{FEL-positive site enrichment in literature-defined regions.} Permutation tests used 10,000 permutations, seed 42, and a one-sided enrichment alternative. Source data: \nolinkurl{results/summary_enrichment.csv}.}
+\label{tab:enrichment}
+\begin{tabular}{llrrrrrrc}
+\toprule
+Target & Region & $n$ & Hits & Obs. \% & Exp. \% & Enrichment & $p$-value & Sig. \\
+\midrule
+Flu & H3 antigenic sites A--E & 5 & 5 & 100.0 & 39.43 & 2.54$\times$ & 0.0081 & \yes \\
+RSV-A & CCR 157--198 & 3 & 0 & 0.0 & 13.9 & 0$\times$ & 1.0 & no \\
+RSV-A & CX3C 182--186 & 3 & 0 & 0.0 & 1.58 & 0$\times$ & 1.0 & no \\
+RSV-B & CCR 157--198 & 3 & 0 & 0.0 & 14.08 & 0$\times$ & 1.0 & no \\
+RSV-B & CX3C 182--186 & 3 & 0 & 0.0 & 1.59 & 0$\times$ & 1.0 & no \\
+RSV-A+B & CCR 157--198 & 6 & 0 & 0.0 & 14.1 & 0$\times$ & 1.0 & no \\
+RSV-A+B & CX3C 182--186 & 6 & 0 & 0.0 & 1.66 & 0$\times$ & 1.0 & no \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{FEL-positive RSV G sites localize to the mucin-like C-terminal domain}
+
+{\color{blue} Every mappable FEL-positive site---six across both subtypes (RSV-A2 positions 237, 247, and 274 from RSV-A; 218, 266, and 284 from RSV-B)---lies in the C-terminal mucin-like hypervariable domain (residues 199--298), i.e., 6/6 versus approximately 34\% expected (Figure~\ref{fig:rsv_selected}; the complete FEL-positive site list with coordinate mapping is given in Supplementary Table~\ref{tab:selected_sites}). An additional screening-positive RSV-A site ($\beta=8.9$, $p=0.009$) falls within the ON1-genotype C-terminal duplication itself, making that segment a candidate for further examination. These RSV site-level calls are screening-level: none of the RSV G FEL-positive sites survives Benjamini--Hochberg FDR control ($q>0.09$ for all; Supplementary Table~\ref{tab:selected_sites}), so their spatial clustering in the mucin-like domain is reported as an exploratory, post hoc pattern rather than a set of individually significant sites. The threshold-free regional analysis below summarizes the same fitted data across all codons, providing a complementary description rather than independent corroboration.\par}
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}{0.47\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/rsv_combined_ccr_null_hist.png}
+  \caption{Pooled CCR enrichment null.}
+\end{subfigure}\hfill
+\begin{subfigure}{0.50\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/rsv_selected_sites_lollipop.png}
+  \caption{Selected-site lollipop plot.}
+\end{subfigure}
+\caption{\color{blue} \textbf{No detected FEL-positive-site enrichment in the conserved core.} The descriptive pooled CCR permutation-null distribution shows observed enrichment of zero ($p=1.0$). The lollipop plot places every FEL-positive site along the RSV-A2 G coordinate axis, with the CCR and CX3C motif shaded; all mappable sites fall in the C-terminal mucin-like domain.}
+\label{fig:rsv_selected}
+\end{figure}
+
+\subsection{MEME detects sparse episodic selection in the CCR but not the CX3C motif}
+
+MEME identified more RSV G positive sites than FEL, consistent with its sensitivity to episodic branch-specific selection (Table~\ref{tab:meme_region_counts}; Supplementary Table~\ref{tab:fel_meme_sites}). In RSV-A, MEME found 8 positive sites, 6 of which were A2-mappable: 1 in the CCR, 0 in the CX3C motif, 4 in the mucin-like C-terminal domain, and 1 in another mapped region. Two additional RSV-A MEME sites were ON1 insertion or otherwise unmappable sites. In RSV-B, MEME found 7 positive sites, all A2-mappable: 1 in the CCR, 0 in the CX3C motif, 5 in the mucin-like C-terminal domain, and 1 in another mapped region. Thus MEME softens the strict FEL-only statement for the broader CCR, but the CX3C motif remains free of positive-site calls in both subtypes, and most RSV MEME signal is still concentrated in the mucin-like/ON1 portion of G. As with FEL, these MEME calls are screening-level: no RSV G MEME site survives Benjamini--Hochberg FDR control ($q>0.17$ for all; Supplementary Table~\ref{tab:fel_meme_sites}), so the sparse broader-CCR MEME hits should be read as unadjusted sensitivity signals rather than individually significant episodic sites.
+
+\begin{table}[H]
+\color{blue}
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\caption{\color{blue} \textbf{FEL/MEME screening-site counts.} CX3C is nested within CCR. Other denotes mapped N-terminal sites; insertions are alignment columns without an A2-equivalent residue. No RSV diversifying site survives BH-FDR. The influenza panel reports HA1 antigenic hits separately; no A2 mapping applies.}
+\label{tab:meme_region_counts}
+\begin{tabular}{llrrrrrr}
+\toprule
+ & & Total & Mapped & CCR & CX3C & Mucin & Other / insertion \\
+\midrule
+RSV-A & FEL & 4 & 3 & 0 & 0 & 3 & 0 / 1 \\
+RSV-A & MEME & 8 & 6 & 1 & 0 & 4 & 1 / 2 \\
+RSV-B & FEL & 3 & 3 & 0 & 0 & 3 & 0 / 0 \\
+RSV-B & MEME & 7 & 7 & 1 & 0 & 5 & 1 / 0 \\
+\bottomrule
+\end{tabular}
+\medskip
+
+\begin{tabular}{llrr}
+\toprule
+Control & Method & Total & HA1 antigenic hits \\
+\midrule
+H3N2 HA & FEL & 6 & 5 \\
+H3N2 HA & MEME & 11 & 6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{\color{blue} Exploratory regional shifts and spatial robustness}\label{sec:region_result}
+
+{\color{blue} RSV-A shows a small-to-moderate CCR-versus-mucin shift toward lower FEL \dndsdiff{} (rank-biserial $=-0.264$; conventional Mann--Whitney $p=0.0066$); RSV-B has a weaker shift ($-0.154$; $p=0.0742$). The omnibus exploratory Kruskal--Wallis results are $H=7.19$, $p=0.0275$ for RSV-A and $H=2.76$, $p=0.252$ for RSV-B (Figure~\ref{fig:region_selection}; Table~\ref{tab:region_selection}). These conventional $p$-values do not account for codon dependence.\par}
+
+{\color{blue} The added spatial checks gave RSV-A block-permutation $p=0.0120$, 0.0127, and 0.0157 for 5-, 10-, and 20-codon blocks, but the all-offset circular-shift comparison gave $p=0.0590$. RSV-B remained non-significant for every scheme ($p=0.0563$--0.1012). Thus the RSV-A regional shift is not robust to every reasonable spatial randomization assumption; it is retained as exploratory evidence consistent with constraint, not a definitive region-level significance claim (Supplementary Table~\ref{tab:spatial}; Supplementary Figure~\ref{fig:spatial}).\par}
+
+{\color{blue} At 90\% occupancy, the original rate contrast retained all 42 CCR and 99 mucin codons in RSV-A ($r_{bc}=-0.256$, circular-shift $p=0.0776$), and 40 CCR and 93 mucin codons in RSV-B ($-0.136$, $p=0.1786$). Fully occupied columns gave the same effect direction. Results also depended on the treatment of uninformative sites and on rate scale: on the informative subset at 90\% occupancy, the bounded relative contrast had $r_{bc}=-0.459$ in RSV-A and $-0.410$ in RSV-B, but circular-shift $p=0.1335$ and $0.0387$, respectively. These post-hoc comparisons are not used to select a new primary outcome or to make a multiplicity-adjusted claim. The full filter-by-metric grid is reported in Supplementary Table~\ref{tab:coverage} and deposited in \nolinkurl{results/revision/rate_occupancy_sensitivity.csv}.\par}
+
+{\color{blue} The one-sided Fisher comparison is non-significant in both subtypes: RSV-A, 5/42 purifying CCR codons versus 7/100 mucin codons, odds ratio 1.795, $p=0.2579$; RSV-B, 5/42 versus 10/96, odds ratio 1.162, $p=0.5028$. These threshold-dependent count comparisons are also exploratory (Table~\ref{tab:region_selection}).\par}
+
+{\color{blue} Both divergent accessions have current RSV-A G annotations and archived CDS translations identical to their annotated proteins. Their top RefSeq RNA BLAST hit is RSV-A reference NC\_001803 (KC297324.1: 852/903 aligned identities, 100\% query coverage; KU955276.1: 851/895 identities, 895/897 query bases covered; both $E=0$). This supports identity and annotation but cannot exclude original sequencing errors. Removing the pair and refitting FEL retained a small-to-moderate CCR-versus-mucin shift (rank-biserial $=-0.285$; conventional $p=0.00366$), with block-permutation $p=0.0052$--0.0090 and circular-shift $p=0.0342$. Four screening-level FEL-positive sites remained, none mapped to CCR/CX3C; none survived BH-FDR. Independent tree re-inference after exclusion gave a similar modest effect ($r_{bc}=-0.283$; conventional $p=0.00387$). Thus the observed effect direction and magnitude do not depend on retaining this pair or only pruning its original topology (Supplementary Table~\ref{tab:outlier}).\par}
+
+{\color{blue} Conditional-power calibration illustrates the sparse-count limitation. With three detected sites, the exact CCR test requires all three inside CCR to reject at 0.05. At fivefold within-CCR sampling odds and $n=3$ detected sites, exact rejection probabilities are only 8.7\% for RSV-A and 8.9\% for RSV-B. For CX3C they are 21.6\% and 1.4\%, respectively: the apparently counterintuitive subtype difference arises because one hit has exact null $p=0.0497$ in 298 eligible residues but $p=0.0503$ in 294, changing the rejection threshold from one to two hits. This is test discreteness, not a difference in biological selection or sequencing power. The full conditional curves and rejection thresholds are supplied (Supplementary Figure~\ref{fig:power}); they do not estimate end-to-end FEL power.\par}
+
+{\color{blue} All 160 declared sequence-to-FEL fits completed and passed checks of codon availability, stop codons, and finite rate/$p$-value output. With three true CCR-positive codons, neither subtype yielded a CCR-enrichment rejection (0/20 each; exact 95\% CI 0--16.8\%). With twelve CCR-positive codons, rejection was 2/20 in RSV-A (10\%; CI 1.2--31.7\%) and 1/20 in RSV-B (5\%; CI 0.13--24.9\%). Three CX3C-positive codons yielded CX3C rejection in 6/20 RSV-A replicates (30\%; CI 11.9--54.3\%) and 4/20 RSV-B replicates (20\%; CI 5.7--43.7\%). No-positive scenarios gave 0/20 rejections for each target/subtype. Mean pairwise nucleotide differences were 2.95\%/3.44\% in the observed A/B alignments and 3.38\%/3.80\% in null simulations: the generator approximates, rather than exactly reproduces, observed divergence. These model-dependent calibrations illustrate weak recovery under the specified alternatives, with substantial Monte Carlo uncertainty. Every scenario/target combination is reported in Supplementary Table~\ref{tab:sequence_power} and Figure~\ref{fig:sequence_power}.\par}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/rsv_region_selection_dnds.png}
+\caption{\color{blue} \textbf{Region-level selection pressure.} Per-codon \dndsdiff{} distributions by region (N-terminal, CCR, and mucin) for RSV-A and RSV-B, with exploratory Kruskal--Wallis and CCR-versus-mucin Mann--Whitney statistics annotated. The RSV-A shift is small-to-moderate; spatial-check outcomes differ by null scheme (Supplementary Table~\ref{tab:spatial}). These are shared-tree point estimates, not independent biological replicates.}
+\label{fig:region_selection}
+\end{figure}
+
+\subsection{\color{blue} FEL rate contrasts mapped onto the CX3C/cystine-noose structure}
+
+{\color{blue} Colouring the ordered experimental CCD coordinates (PDB 5WN9, residues 169--189) by per-codon \dndsdiff{} shows mostly non-positive fitted values in the CX3C/cystine-noose core (Figure~\ref{fig:structure}). The two nested disulfides (173--186 and 176--182) that lock the fractalkine-mimic motif fall entirely within this segment. Eleven mapped contrasts are negative, seven have jointly zero rate estimates, and three are positive; these signs are descriptive and are not site-wise significance calls. The image illustrates the fitted spatial pattern and is not an independent statistical test.\par}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{figures/rsv_g_ccd_structure_pymol.png}
+\caption{\color{blue} \textbf{FEL rate contrasts in the CX3C/cystine-noose core.} Ray-traced structure of the ordered RSV-A2 G CCD coordinates from PDB 5WN9 (residues 169--189) with the backbone coloured by per-codon \dndsdiff{} (blue = negative, red = positive; white = zero). The two nested disulfides (173--186 and 176--182) are shown in gold and the CX3C motif is labelled. Colour encodes $\beta-\alpha$, not the $\beta$ values in Supplementary Table S1. The symmetric $[-3,+3]$ scale saturates three negative estimates (A2 181, 184, 189); the actual window spans $-4.964$ to $+0.457$, so no positive value is saturated. Exact values are supplied in \nolinkurl{results/revision/structure_window_values.csv}.}
+\label{fig:structure}
+\end{figure}
+
+\input{papers/revision/region_table.tex}
+
+\section{Discussion}
+
+{\color{blue} The observed selection pattern is consistent with functional-core constraint and diversification mainly in variable regions, but the aggregate evidence is limited. No mappable FEL-positive RSV site falls in CCR/CX3C, yet the enrichment tests are null and no RSV diversifying site survives FDR control. MEME identifies screening-level broader-CCR and N-terminal sites. The RSV-A regional shift is small-to-moderate ($\rbc=-0.264$) and persists with local-block permutations, but its circular-shift result is non-significant. For the original rate-difference metric, RSV-B is non-significant under every spatial scheme. These observations do not establish uniform constraint of the entire CCR or absence of episodic adaptation. The magnitude of $\beta-\alpha$ also depends on the synonymous-rate scale; it is not a direct measure of functional constraint, and the relative-rate sensitivities do not resolve all sources of regional heterogeneity.\par}
+
+{\color{blue} The pattern is mechanistically plausible given CX3CR1 engagement and the disulfide scaffold,\cite{tripp2001,pdb5wn9,anderson2021} but this study does not test those mechanisms. Flexible mucin-like regions may tolerate substitutions and duplications.\cite{eshaghi2012,anderson2021} The influenza control shows that this implementation can recover expected antigenic-site screening signals; surviving individual control sites after BH-FDR should not be confused with an FDR-adjusted regional enrichment result.\par}
+
+{\color{blue} Diversifying selection in RSV G is not a new observation. Botosso et al. described putatively selected G sites in both subtypes, including repeated amino-acid reversals, in a substantially larger time-stamped sequence collection.\cite{botosso2009} Their work supports a dynamic and constrained repertoire of G substitutions rather than an unrestricted immune-escape model. Our contribution is a coordinate-explicit comparison with an influenza implementation control and transparent statistical calibration; it is not the first demonstration of positive selection in RSV G, and the present small frozen datasets cannot establish that every mucin region or lineage shares the same pattern.\par}
+
+{\color{blue} Ahmad et al. analyzed 474 global RSV-A genomes sampled through 2022 and used HyPhy SLAC; they reported high G diversity and entropy and high inferred $d_N/d_S$ at G positions 115, 286, and 290.\cite{ahmad2025} The latter two positions are in the C-terminal range under our region definitions, while 115 is N-terminal, providing qualitative regional convergence; exact site equivalence would require harmonized reference coordinates. Their SLAC ratio-based report differs from the present FEL/MEME screening, influenza control, explicit region-enrichment test, and BH-FDR reporting. Neither their absence of a reported multiplicity correction nor our use of one establishes the truth of any individual site; differences in sampling and methodology limit direct comparison, and overlap between the underlying samples was not quantified.\par}
+
+{\color{blue} Excluding the divergent pair and re-inferring its tree preserves the modest RSV-A effect, which reduces concern that these taxa alone explain it. It does not address every alternative tree, sampling bias, or model misspecification. Likewise, conditional power curves quantify the weakness and discreteness of the enrichment test given a few detected sites, while the sequence simulations provide a model-dependent calibration of detection on these phylogenies rather than a universal power guarantee. These limitations motivate broader sampling, explicit propagation of phylogenetic/rate uncertainty, and experimental evaluation before vaccine or therapeutic conclusions are drawn.\par}
+
+\section{Limitations}
+
+\begin{enumerate}
+\item {\color{blue} \textbf{Sparse detected sites and conditional power.} Enrichment uses only three mapped FEL-positive sites per subtype. The exact count-based curves condition on this count. Sequence-to-FEL enrichment calibration adds substitution and estimation variability on the observed trees, but uses only 20 replicates per scenario and a specified generating model; it does not cover sampling, alignment or topology uncertainty. Pooled results remain descriptive.}
+\item {\color{blue} \textbf{Regional dependence and multiplicity.} Conventional rank and Fisher tests treat codons as independent; local-block and circular-shift checks retain dependence to different degrees, and the all-offset RSV-A result exceeds 0.05. All regional comparisons and robustness checks are exploratory and unadjusted across comparisons. No shared-tree or rate-estimation uncertainty is propagated.}
+\item {\color{blue} \textbf{Subtype dependence.} The original RSV-A CCR-versus-mucin rate-difference shift is small-to-moderate and assumption-sensitive; RSV-B gives weaker, non-significant results on this metric. Alternative relative-rate summaries yield different spatial-test outcomes. Neither establishes a universal subtype-independent effect.}
+\item {\color{blue} \textbf{Coordinate eligibility.} RSV-A has 24 and RSV-B 42 alignment columns without an A2 residue. RSV-B reference residues 285--288 were deleted by reference addition and are absent from the 294-residue eligible mapping universe. Their correction preserves all CCR/mucin assignments but changes later tail labels. Unmappable columns must not be equated automatically with ON1 sequence in RSV-B.}
+\item {\color{blue} \textbf{Structural coverage and visual scaling.} The depicted PDB 5WN9 ordered core covers residues 169--189, not the full CCR or mucin regions. Three negative values saturate the symmetric colour scale; no positive value does. Mapping fitted values onto a structure is illustrative, not independent evidence.}
+\item {\color{blue} \textbf{Post-hoc analyses.} The mucin-localization comparison, threshold-free companion analysis, and reviewer-requested robustness checks are exploratory. The original CCR/CX3C targets were documented in the notebook, but neither prospective public time-stamping before results nor external preregistration is available.}
+\item {\color{blue} \textbf{Sampling and dates.} RSV inputs are frozen because the exact original query, random seed, and acquisition date were not captured. Fresh source annotations correct the collection range to 2007--2025; four RSV-B collection dates are missing. These records do not imply representative epidemiological sampling.}
+\item {\color{blue} \textbf{Site-wise multiplicity.} No RSV diversifying FEL/MEME site survives BH-FDR at $q\leq0.05$; unadjusted site lists are screens. Individual influenza sites surviving FDR do not turn the RSV regional comparison into a confirmatory result.}
+\item {\color{blue} \textbf{Recombination, topology, and sequencing uncertainty.} GARD detected no improving breakpoint model, which does not rule out recombination. Pair exclusion refits FEL on both a pruned and independently re-inferred topology, without a comprehensive topology/alternative-alignment uncertainty analysis. Fresh annotation and RefSeq BLAST checks support identity but cannot establish sequencing accuracy.}
+\item {\color{blue} \textbf{Method scope.} FEL targets pervasive and MEME episodic selection; additional branch/lineage models and experimental evidence would be needed to resolve mechanisms or clinical relevance.}
+\end{enumerate}
+
+\section{Conclusion}
+
+{\color{blue} RSV G selection patterns are consistent with CX3C/cystine-noose constraint and diversification mainly in variable mucin-like sequence. This interpretation is provisional: the primary enrichment test is null, no RSV diversifying site survives FDR, and the small-to-moderate RSV-A regional shift is sensitive to the spatial null scheme, with RSV-B non-significant on the original rate-difference metric. The conserved core remains a biologically motivated subject for surveillance and experimental study; these analyses alone do not establish a protective target or exclude adaptive change within the broader CCR.\par}
+
+\section*{Data and code availability}
+
+{\color{blue} The project repository at \url{https://github.com/zahid-bio/rsv-g-selection-analysis} contains the manuscript source, analysis scripts, accession lists, archived input sequence files, codon and protein alignments, maximum-likelihood trees and IQ-TREE reports, FEL and MEME outputs, summary CSV files, publication figures, and SHA256 checksums required to reproduce the reported analyses from the archived input files forward. The revision analysis archive supplied with this resubmission includes the additional robustness checks, accession/coordinate audits, and all 160 sequence-calibration fits. Structure coordinates are from the RCSB PDB, accession 5WN9.\cite{pdb5wn9} The RSV FASTA and accession files are treated as frozen inputs because the exact original RSV Entrez query text and random seed were not captured; the RSV download step is therefore not byte-for-byte reproducible, but the analysis from the archived FASTA files forward is reproducible from repository files. Analysis code is released under the MIT License, and the manuscript text, figures, tables, and derived data are released under the Creative Commons Attribution 4.0 (CC~BY~4.0) License; third-party structure coordinates (PDB 5WN9) remain under their original RCSB PDB terms.\par}
+
+\section*{Author contributions}
+
+{\color{blue} Zahid Ayomide Nassoro-Ally: conceptualization, data curation, investigation, interpretation, and manuscript preparation.\par}
+
+\section*{\color{blue} Statements and Declarations}
+
+\subsection*{\color{blue} Ethical considerations}
+
+{\color{blue} Not applicable. This secondary computational study used publicly available viral sequence records and structure coordinates; it involved no new recruitment, intervention, animal experiment, or analysis of identifiable participant information. No new ethical approval was required for these analyses.\par}
+
+\subsection*{\color{blue} Consent to participate}
+
+{\color{blue} Not applicable.\par}
+
+\subsection*{\color{blue} Consent for publication}
+
+{\color{blue} Not applicable.\par}
+
+\subsection*{\color{blue} Declaration of conflicting interest}
+
+{\color{blue} The author declared no potential conflicts of interest with respect to the research, authorship, or publication of this article.\par}
+
+\subsection*{\color{blue} Funding statement}
+
+No specific funding was received.
+
+\bigskip
+\section*{Supplementary tables}
+\setcounter{table}{0}
+\renewcommand{\thetable}{S\arabic{table}}
+\captionsetup[table]{name=Supplementary Table}
+
+\begin{table}[H]
+\color{blue}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{\color{blue} \textbf{FEL-positive sites with reference-coordinate mapping and FDR-adjusted $q$-values.} Positive (diversifying) sites at unadjusted $p\leq0.05$ with $\beta>\alpha$. The $q$-value column is the Benjamini--Hochberg FDR adjustment computed across all codons for that dataset. Only the two influenza antigenic-site codons in bold survive FDR control at $q\leq0.05$; no RSV G diversifying site survives FDR. The influenza rows show the five HA1-mappable sites; the sixth, outside HA1, is listed in Supplementary Table~\ref{tab:fel_meme_sites}. For RSV, ``outside denotes outside CCR/CX3C; all mapped rows are C-terminal mucin-like. Source data: \nolinkurl{results/summary_selected_sites.csv}, \nolinkurl{results/summary_fdr_qvalues.csv}.}
+\label{tab:selected_sites}
+\begin{tabular}{lllp{2.5cm}llrr}
+\toprule
+Target & Aln. pos. & Ref. residue & Reference & Region/site & $\beta$ & $p$-value & FDR $q$ \\
+\midrule
+flu (H3N2) & 66 & 50 & H3 mature HA1 & Site C & 2.3248 & 0.03510 & 0.1371 \\
+flu (H3N2) & \textbf{161} & 135 & H3 mature HA1 & Site A & 4.2112 & 0.00193 & \textbf{0.0264} \\
+flu (H3N2) & 183 & 157 & H3 mature HA1 & Site B & 4.1714 & 0.04621 & 0.1642 \\
+flu (H3N2) & 219 & 193 & H3 mature HA1 & Site B & 2.5898 & 0.01495 & 0.0823 \\
+flu (H3N2) & \textbf{287} & 261 & H3 mature HA1 & Site E & 4.3934 & 0.00167 & \textbf{0.0263} \\
+RSV-A & 237 & 237 & RSV-A2 (M11486) & outside & 3.9430 & 0.03408 & 0.4113 \\
+RSV-A & 247 & 247 & RSV-A2 (M11486) & outside & 2.3345 & 0.00385 & 0.1378 \\
+RSV-A & 274 & n/a (ON1 insertion) & RSV-A2 (M11486) & -- & 8.9442 & 0.00876 & 0.2169 \\
+RSV-A & 298 & 274 & RSV-A2 (M11486) & outside & 5.2034 & 0.00260 & 0.1194 \\
+RSV-B & 236 & 218 & RSV-A2 (M11486) & outside & 5.0000 & 0.00205 & 0.0985 \\
+RSV-B & 304 & 266 & RSV-A2 (M11486) & outside & 7.6912 & 0.01965 & 0.3668 \\
+RSV-B & 322 & 284 & RSV-A2 (M11486) & outside & 2.0747 & 0.02770 & 0.4432 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\color{blue}
+\centering
+\tiny
+\setlength{\tabcolsep}{2pt}
+\caption{\color{blue} \textbf{FEL-positive and MEME-positive sites with coordinate mapping and FDR-adjusted $q$-values.} Site-wise $p$-values are unadjusted; $q$-values are the Benjamini--Hochberg FDR adjustment computed across all codons per dataset and method. Values in bold survive FDR control at $q\leq0.05$: only three influenza antigenic/HA1 codons do so (FEL 161, 287; MEME 157), and no RSV G diversifying site survives FDR by either method. Source data: \nolinkurl{results/meme/summary_fel_meme_sites.csv}, \nolinkurl{results/summary_fdr_qvalues.csv}.}
+\label{tab:fel_meme_sites}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllrlcccccc}
+\toprule
+Dataset & Method & Aln. codon & A2/ref. residue & Region & A2-map. & FEL $p$ & FEL $q$ & MEME $p$ & MEME $q$ & MEME branches \\
+\midrule
+RSV-A & MEME & 142 & 142 & N-terminal region & yes & -- & -- & 0.0174 & 0.917 & 3 \\
+RSV-A & MEME & 178 & 178 & CCR & yes & -- & -- & 0.0438 & 0.917 & 1 \\
+RSV-A & FEL+MEME & 237 & 237 & C-terminal mucin-like domain & yes & 0.0341 & 0.411 & 0.0487 & 0.917 & 3 \\
+RSV-A & FEL+MEME & 247 & 247 & C-terminal mucin-like domain & yes & 0.0039 & 0.138 & 0.0066 & 0.591 & 6 \\
+RSV-A & MEME & 267 & -- & ON1/unmappable insertion & no & -- & -- & 0.0073 & 0.591 & 1 \\
+RSV-A & FEL+MEME & 274 & -- & ON1/unmappable insertion & no & 0.0088 & 0.217 & 0.0145 & 0.917 & 5 \\
+RSV-A & FEL+MEME & 298 & 274 & C-terminal mucin-like domain & yes & 0.0026 & 0.119 & 0.0047 & 0.591 & 4 \\
+RSV-A & MEME & 321 & 297 & C-terminal mucin-like domain & yes & -- & -- & 0.0067 & 0.591 & 2 \\
+RSV-B & MEME & 94 & 77 & N-terminal region & yes & -- & -- & 0.0255 & 1.00 & 1 \\
+RSV-B & MEME & 181 & 164 & CCR & yes & -- & -- & 5.27e-04 & 0.177 & 1 \\
+RSV-B & MEME & 235 & 217 & C-terminal mucin-like domain & yes & -- & -- & 0.0241 & 1.00 & 2 \\
+RSV-B & FEL+MEME & 236 & 218 & C-terminal mucin-like domain & yes & 0.0021 & 0.099 & 0.0037 & 0.629 & 5 \\
+RSV-B & FEL+MEME & 304 & 266 & C-terminal mucin-like domain & yes & 0.0197 & 0.367 & 0.0295 & 1.00 & 8 \\
+RSV-B & MEME & 311 & 273 & C-terminal mucin-like domain & yes & -- & -- & 0.0396 & 1.00 & 2 \\
+RSV-B & FEL+MEME & 322 & 284 & C-terminal mucin-like domain & yes & 0.0277 & 0.443 & 0.0402 & 1.00 & 5 \\
+H3N2 HA & MEME & 2 & -- & outside mature HA1 & -- & -- & -- & 0.0334 & 0.734 & 3 \\
+H3N2 HA & FEL & 9 & -- & outside mature HA1 & -- & 0.0459 & 0.164 & -- & -- & -- \\
+H3N2 HA & MEME & 16 & -- & outside mature HA1 & -- & -- & -- & 0.0205 & 0.734 & 2 \\
+H3N2 HA & FEL & 66 & 50 & H3 antigenic site C & -- & 0.0351 & 0.137 & -- & -- & -- \\
+H3N2 HA & MEME & 150 & 124 & H3 antigenic site A & -- & -- & -- & 0.0016 & 0.413 & 4 \\
+H3N2 HA & MEME & 157 & 131 & H3 antigenic site A & -- & -- & -- & 1.23e-05 & \textbf{0.0071} & 2 \\
+H3N2 HA & FEL+MEME & 161 & 135 & H3 antigenic site A & -- & 0.0019 & \textbf{0.026} & 0.0036 & 0.413 & 8 \\
+H3N2 HA & FEL & 183 & 157 & H3 antigenic site B & -- & 0.0462 & 0.164 & -- & -- & -- \\
+H3N2 HA & MEME & 216 & 190 & H3 antigenic site B & -- & -- & -- & 0.0440 & 0.734 & 2 \\
+H3N2 HA & FEL+MEME & 219 & 193 & H3 antigenic site B & -- & 0.0150 & 0.082 & 0.0239 & 0.734 & 5 \\
+H3N2 HA & MEME & 249 & 223 & non-antigenic HA1 & -- & -- & -- & 0.0053 & 0.514 & 4 \\
+H3N2 HA & FEL+MEME & 287 & 261 & H3 antigenic site E & -- & 0.0017 & \textbf{0.026} & 0.0031 & 0.413 & 6 \\
+H3N2 HA & MEME & 374 & -- & outside mature HA1 & -- & -- & -- & 0.0033 & 0.413 & 4 \\
+H3N2 HA & MEME & 557 & -- & outside mature HA1 & -- & -- & -- & 0.0264 & 0.734 & 4 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+
+\bigskip
+\input{papers/revision/supplement_tables.tex}
+\FloatBarrier
+
+\begin{thebibliography}{21}
+
+\bibitem{rainho2022}
+{\color{blue} Rainho-Tomko JN, Pavot V, Kishko M, et al. Immunogenicity and protective efficacy of RSV G central conserved domain vaccine with a prefusion nanoparticle. \emph{NPJ Vaccines}. 2022;7:74. doi:\href{https://doi.org/10.1038/s41541-022-00487-9}{10.1038/s41541-022-00487-9}.\par}
+
+\bibitem{anderson2021}
+{\color{blue} Anderson LJ, Jadhao SJ, Paden CR, Tong S. Functional Features of the Respiratory Syncytial Virus G Protein. \emph{Viruses}. 2021;13(7):1214. doi:\href{https://doi.org/10.3390/v13071214}{10.3390/v13071214}.\par}
+
+\bibitem{tripp2001}
+{\color{blue} Tripp RA, Jones LP, Haynes LM, Zheng H, Murphy PM, Anderson LJ. CX3C chemokine mimicry by respiratory syncytial virus G glycoprotein. \emph{Nat Immunol}. 2001;2(8):732--738. doi:\href{https://doi.org/10.1038/90675}{10.1038/90675}.\par}
+
+\bibitem{pdb5wn9}
+{\color{blue} Fedechkin SO, George NL, Wolff JT, Kauvar LM, DuBois RM. Structures of respiratory syncytial virus G antigen bound to broadly neutralizing antibodies. \emph{Sci Immunol}. 2018;3(21):eaar3534. doi:\href{https://doi.org/10.1126/sciimmunol.aar3534}{10.1126/sciimmunol.aar3534}. PDB 5WN9: \href{https://doi.org/10.2210/pdb5wn9/pdb}{10.2210/pdb5wn9/pdb}.\par}
+
+\bibitem{tang2019}
+{\color{blue} Tang A, Chen Z, Cox KS, et al. A potent broadly neutralizing human RSV antibody targets conserved site IV of the fusion glycoprotein. \emph{Nat Commun}. 2019;10:4153. doi:\href{https://doi.org/10.1038/s41467-019-12137-1}{10.1038/s41467-019-12137-1}.\par}
+
+\bibitem{lee2018}
+{\color{blue} Lee J, Klenow L, Coyle EM, Golding H, Khurana S. Protective antigenic sites in respiratory syncytial virus G attachment protein outside the central conserved and cysteine noose domains. \emph{PLoS Pathog}. 2018;14(8):e1007262. doi:\href{https://doi.org/10.1371/journal.ppat.1007262}{10.1371/journal.ppat.1007262}.\par}
+
+\bibitem{wiley1981}
+Wiley DC, Wilson IA, Skehel JJ. Structural identification of the antibody-binding sites of Hong Kong influenza haemagglutinin and their involvement in antigenic variation. \emph{Nature}. 1981;289(5796):373--378. doi:\href{https://doi.org/10.1038/289373a0}{10.1038/289373a0}.
+
+\bibitem{katoh2013}
+{\color{blue} Katoh K, Standley DM. MAFFT multiple sequence alignment software version 7: improvements in performance and usability. \emph{Mol Biol Evol}. 2013;30(4):772--780. doi:\href{https://doi.org/10.1093/molbev/mst010}{10.1093/molbev/mst010}.\par}
+
+\bibitem{wong2026}
+{\color{blue} Wong TKF, Ly-Trong N, Ren H, et al. IQ-TREE 3: phylogenomic inference software using complex evolutionary models. \emph{Mol Biol Evol}. 2026;43(5):msag117. doi:\href{https://doi.org/10.1093/molbev/msag117}{10.1093/molbev/msag117}.\par}
+
+\bibitem{kalyaanamoorthy2017}
+{\color{blue} Kalyaanamoorthy S, Minh BQ, Wong TKF, von Haeseler A, Jermiin LS. ModelFinder: fast model selection for accurate phylogenetic estimates. \emph{Nat Methods}. 2017;14(6):587--589. doi:\href{https://doi.org/10.1038/nmeth.4285}{10.1038/nmeth.4285}.\par}
+
+\bibitem{hoang2018}
+{\color{blue} Hoang DT, Chernomor O, von Haeseler A, Minh BQ, Vinh LS. UFBoot2: improving the ultrafast bootstrap approximation. \emph{Mol Biol Evol}. 2018;35(2):518--522. doi:\href{https://doi.org/10.1093/molbev/msx281}{10.1093/molbev/msx281}.\par}
+
+\bibitem{kosakovsky2005fel}
+{\color{blue} Kosakovsky Pond SL, Frost SD. Not so different after all: a comparison of methods for detecting amino acid sites under selection. \emph{Mol Biol Evol}. 2005;22(5):1208--1222. doi:\href{https://doi.org/10.1093/molbev/msi105}{10.1093/molbev/msi105}.\par}
+
+\bibitem{kosakovsky2005hyphy}
+{\color{blue} Pond SL, Frost SD, Muse SV. HyPhy: hypothesis testing using phylogenies. \emph{Bioinformatics}. 2005;21(5):676--679. doi:\href{https://doi.org/10.1093/bioinformatics/bti079}{10.1093/bioinformatics/bti079}.\par}
+
+\bibitem{murrell2012meme}
+{\color{blue} Murrell B, Wertheim JO, Moola S, Weighill T, Scheffler K, Kosakovsky Pond SL. Detecting individual sites subject to episodic diversifying selection. \emph{PLoS Genet}. 2012;8(7):e1002764. doi:\href{https://doi.org/10.1371/journal.pgen.1002764}{10.1371/journal.pgen.1002764}.\par}
+
+\bibitem{kosakovsky2006gard}
+{\color{blue} Kosakovsky Pond SL, Posada D, Gravenor MB, Woelk CH, Frost SD. Automated phylogenetic detection of recombination using a genetic algorithm. \emph{Mol Biol Evol}. 2006;23(10):1891--1901. doi:\href{https://doi.org/10.1093/molbev/msl051}{10.1093/molbev/msl051}.\par}
+
+\bibitem{eshaghi2012}
+{\color{blue} Eshaghi A, Duvvuri VR, Lai R, et al. Genetic variability of human respiratory syncytial virus A strains circulating in Ontario: a novel genotype with a 72 nucleotide G gene duplication. \emph{PLoS One}. 2012;7(3):e32807. doi:\href{https://doi.org/10.1371/journal.pone.0032807}{10.1371/journal.pone.0032807}.\par}
+
+\bibitem{lytrong2022}
+{\color{blue} Ly-Trong N, Naser-Khdour S, Lanfear R, Minh BQ. AliSim: a fast and versatile phylogenetic sequence simulator for the genomic era. \emph{Mol Biol Evol}. 2022;39(5):msac092. doi:\href{https://doi.org/10.1093/molbev/msac092}{10.1093/molbev/msac092}.\par}
+\bibitem{pymol}
+{\color{blue} Schr\"odinger, LLC. The PyMOL Molecular Graphics System, Version 3.1.0. \url{https://pymol.org/}.\par}
+\bibitem{cock2009}
+{\color{blue} Cock PJ, Antao T, Chang JT, et al. Biopython: freely available Python tools for computational molecular biology and bioinformatics. \emph{Bioinformatics}. 2009;25(11):1422--1423. doi:\href{https://doi.org/10.1093/bioinformatics/btp163}{10.1093/bioinformatics/btp163}.\par}
+
+\bibitem{botosso2009}
+{\color{blue} Botosso VF, Zanotto PM, Ueda M, et al. Positive selection results in frequent reversible amino acid replacements in the G protein gene of human respiratory syncytial virus. \emph{PLoS Pathog}. 2009;5(1):e1000254. doi:\href{https://doi.org/10.1371/journal.ppat.1000254}{10.1371/journal.ppat.1000254}.\par}
+\bibitem{ahmad2025}
+{\color{blue} Ahmad A, Majaz S, Saeed A, et al. Microevolution and phylogenomic study of Respiratory Syncytial Virus type A. \emph{PLoS One}. 2025;20(2):e0319437. doi:\href{https://doi.org/10.1371/journal.pone.0319437}{10.1371/journal.pone.0319437}.\par}
+
+\end{thebibliography}
+
+\appendix
+\section{Supplementary figures}
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\captionsetup[figure]{name=Supplementary Figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[height=0.7\textheight,keepaspectratio]{figures/flu_h3_ha_tree.png}
+\caption{Maximum-likelihood phylogeny for influenza H3N2 HA.}
+\label{fig:s1_flu_tree}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[height=0.7\textheight,keepaspectratio]{figures/rsv_a_tree.png}
+\caption{Maximum-likelihood phylogeny for RSV-A G.}
+\label{fig:s2_rsva_tree}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[height=0.7\textheight,keepaspectratio]{figures/rsv_b_tree.png}
+\caption{Maximum-likelihood phylogeny for RSV-B G.}
+\label{fig:s3_rsvb_tree}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}{0.48\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/rsv_a_ccr_null_hist.png}
+  \caption{RSV-A CCR.}
+\end{subfigure}\hfill
+\begin{subfigure}{0.48\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/rsv_a_cx3c_null_hist.png}
+  \caption{RSV-A CX3C.}
+\end{subfigure}
+
+\begin{subfigure}{0.48\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/rsv_b_ccr_null_hist.png}
+  \caption{RSV-B CCR.}
+\end{subfigure}\hfill
+\begin{subfigure}{0.48\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{figures/rsv_b_cx3c_null_hist.png}
+  \caption{RSV-B CX3C.}
+\end{subfigure}
+\caption{Per-subtype permutation-null histograms for CCR and CX3C enrichment tests: (a) RSV-A CCR, (b) RSV-A CX3C, (c) RSV-B CCR, (d) RSV-B CX3C.}
+\label{fig:s4_subtype_nulls}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{figures/rsv_combined_cx3c_null_hist.png}
+\caption{Pooled RSV-A+B permutation-null histogram for the CX3C enrichment test.}
+\label{fig:s5_combined_cx3c}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/revision_spatial_robustness.png}
+\caption{\color{blue} Exploratory spatial checks of the CCR-versus-mucin shift. All schemes are conditional on the fitted rate vector. The dashed line is 0.05 and does not imply adjustment across checks or propagation of shared-tree uncertainty.}
+\label{fig:spatial}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/revision_conditional_power.png}
+\caption{\color{blue} Exact site-count power conditional on the observed detected-site count. Relative sampling odds weight within-region sites under Fisher's noncentral hypergeometric distribution. These curves condition on already detected sites; sequence-to-FEL calibration is reported separately. The large CX3C subtype difference reflects a discrete one-hit rejection threshold at 298 eligible residues versus two hits at 294.}
+\label{fig:power}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/revision_sequence_power.png}
+\caption{\color{blue} Sequence-to-FEL calibration conditional on the observed phylogenies and codon availability. Each bar reports enrichment rejections among 20 replicates, with exact 95\% binomial intervals. All four scenarios are shown for both targets and subtypes. Positives have $\omega=5$, background $\omega=0.5$; the exact hypergeometric test uses 0.05 per target without multiplicity adjustment. Sampling, alignment estimation, topology uncertainty, and episodic selection are not simulated. Zero observed rejection does not establish zero power.}
+\label{fig:sequence_power}
+\end{figure}
+\end{document}

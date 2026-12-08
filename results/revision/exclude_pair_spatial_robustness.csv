@@ -1,0 +1,5 @@
+dataset,method,block_codons,replicates,rank_biserial,p_one_sided,seed
+rsv_a_exclude_pair,circular_shift,all,322,-0.28500000000000003,0.034161490683229816,not random; all offsets including identity
+rsv_a_exclude_pair,random_origin_block_permutation,5,10000,-0.28500000000000003,0.0051994800519948,20261112
+rsv_a_exclude_pair,random_origin_block_permutation,10,10000,-0.28500000000000003,0.006399360063993601,20261117
+rsv_a_exclude_pair,random_origin_block_permutation,20,10000,-0.28500000000000003,0.008999100089991,20261127

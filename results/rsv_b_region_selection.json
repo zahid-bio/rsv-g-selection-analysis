@@ -9,7 +9,7 @@
     "CCR": "A2 157-198",
     "CX3C_nested": "A2 182-186",
     "Mucin": "A2 199-298",
-    "insertion": "no A2 residue (ON1 duplication)"
+    "insertion": "no A2 reference residue; insertion/unmappable"
   },
   "region_stats": {
     "insertion": {
@@ -77,7 +77,7 @@
     },
     "CCR_vs_Mucin_dNdS_less": {
       "U": 1705.0,
-      "p_one_sided_CCR_lower": 0.07422736846244207,
+      "p_one_sided_CCR_lower": 0.07422736846244206,
       "rank_biserial": -0.15426587301587302,
       "n_CCR": 42,
       "n_Mucin": 96

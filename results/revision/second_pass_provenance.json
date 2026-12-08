@@ -1,0 +1,26 @@
+{
+  "iqtree_version": "3.1.3",
+  "source_commit": "6401e06905f65a11ccd6e45f369a1987d657d600",
+  "compiler": "GCC 16; OpenMP source build; official precompiled Intel executable failed during initialization on this host",
+  "reinference_seed": 711001,
+  "reinference_model_selection": "MFP; BIC",
+  "reinference_best_model": "TN+F+I+R2",
+  "simulation_replicates_per_dataset_scenario": 20,
+  "simulation_scenarios": [
+    "null",
+    "CCR3",
+    "CCR12",
+    "CX3C3"
+  ],
+  "simulation_generator": "AliSim MG omega=0.5 background /5 positives; G4 shape0.5; empirical F1X4; observed tree and gapmask",
+  "simulation_branch_length_scale": 3,
+  "simulation_missingness": "any observed non-ACGT codon made wholly missing",
+  "reinference_build": "IQ-TREE 3.1.3 source-built single-core; exact command and build header retained in *_reinferred_gcc.log",
+  "simulation_build": "Same official IQ-TREE source commit rebuilt with OpenMP for AliSim; -T 1 per generator invocation",
+  "fel_rate_interpretation": "FEL.bf site alpha/beta globals are relative-rate scalers on fixed global codon branch parameters; beta-alpha reported as a fitted rate contrast, not an absolute substitution count",
+  "fel_source_audited": "res/TemplateBatchFiles/SelectionAnalyses/FEL.bf, apply_proportional_site_constraint / store_results",
+  "original_tree_total_nucleotide_branch_length": {
+    "rsv_a": 0.7717814262999997,
+    "rsv_b": 0.7727228631
+  }
+}

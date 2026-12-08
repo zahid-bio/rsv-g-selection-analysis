@@ -1,0 +1,242 @@
+IQ-TREE single-core version 3.1.3 for Linux x86 64-bit built Nov  7 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Zahidsdesktop (AVX2, FMA3, 31 GB RAM)
+Command: /tmp/rsv-iqtree-source/build/iqtree3 -s results/revision/rsv_a_exclude_pair_codon.fasta -m MFP -seed 711001 --prefix results/revision/rsv_a_exclude_pair_reinferred_gcc
+Seed:    711001 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Nov  7 20:07:34 2026
+Kernel:  AVX+FMA
+
+NOTE: Consider using the multicore version because your CPU has 16 cores!
+
+Reading alignment file results/revision/rsv_a_exclude_pair_codon.fasta ... Fasta format detected
+Reading fasta file: done in 0.000968933 secs using 95.26% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.00087595 secs using 96.01% CPU
+Alignment has 106 sequences with 966 columns, 320 distinct patterns
+181 parsimony-informative, 152 singleton sites, 633 constant sites
+            Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 5.81741e-05 secs using 92.82% CPU
+   1  KC297269.1    7.76%    passed     98.83%
+   2  KC297404.1    7.76%    passed     97.88%
+   3  JX976359.1    7.76%    passed     99.96%
+   4  KC297243.1    7.76%    passed     98.35%
+   5  KC297362.1    7.76%    passed     97.80%
+   6  KC297370.1    7.76%    passed     99.54%
+   7  KC297375.1    7.76%    passed     99.72%
+   8  KC297397.1    7.76%    passed     97.63%
+   9  KC297244.1    7.76%    passed     97.38%
+  10  KC297406.1    7.76%    passed     98.47%
+  11  KC297259.1    7.76%    passed     97.54%
+  12  HQ699266.1    7.45%    passed     99.33%
+  13  KC297293.1    7.76%    passed     97.31%
+  14  KC297410.1    7.76%    passed     99.90%
+  15  KC297281.1    7.76%    passed     99.42%
+  16  JX976357.1    7.76%    passed     99.92%
+  17  KC297409.1    7.76%    passed     99.87%
+  18  KC297377.1    7.76%    passed     98.84%
+  19  KC297373.1    7.76%    passed     96.20%
+  20  KC297278.1    7.76%    passed     97.34%
+  21  HQ699265.1    7.45%    passed     97.12%
+  22  KC297289.1    7.76%    passed     98.58%
+  23  KC297382.1    7.76%    passed     98.47%
+  24  KC297249.1    7.76%    passed     97.41%
+  25  HQ699275.1    7.45%    passed     99.13%
+  26  KC297325.1    7.76%    passed     97.89%
+  27  KC297318.1    7.76%    passed     98.66%
+  28  KC297282.1    7.76%    passed     89.93%
+  29  KC297361.1    7.76%    passed     97.80%
+  30  JX976364.1    7.76%    passed     95.34%
+  31  MN007080.1    0.31%    passed     95.68%
+  32  KU955195.1    7.76%    passed     98.17%
+  33  KU955237.1    7.76%    passed     97.38%
+  34  KU955269.1    7.76%    passed     97.37%
+  35  MN007082.1    0.31%    passed     98.39%
+  36  MN007049.1    0.31%    passed     87.73%
+  37  KU955239.1    7.76%    passed     97.38%
+  38  MF445767.1    0.31%    passed     98.61%
+  39  MF445772.1    0.31%    passed     95.75%
+  40  KU955217.1    7.76%    passed     93.64%
+  41  MF445770.1    0.31%    passed     98.61%
+  42  KU955228.1    7.76%    passed     98.84%
+  43  KU955235.1    7.76%    passed     97.54%
+  44  MF445797.1    0.31%    passed     98.92%
+  45  KU955176.1    7.76%    passed     96.78%
+  46  KU955137.1    7.76%    passed     94.06%
+  47  MF445756.1    0.31%    passed     98.61%
+  48  MF445779.1    7.45%    passed     94.00%
+  49  KU955129.1    7.76%    passed     97.10%
+  50  KU955261.1    7.76%    passed     98.69%
+  51  KU955226.1    7.76%    passed     97.43%
+  52  KU955116.1    7.76%    passed     99.05%
+  53  MN007062.1    0.31%    passed     97.55%
+  54  MF445784.1    7.76%    passed     85.20%
+  55  MF445796.1    7.76%    passed     99.47%
+  56  MN007043.1    0.31%    passed     94.86%
+  57  KU955263.1    7.76%    passed     98.58%
+  58  MN007040.1    0.31%    passed     97.14%
+  59  MF445768.1    0.31%    passed     98.93%
+  60  KU955179.1    7.76%    passed     91.78%
+  61  MN007078.1    0.31%    passed     92.75%
+  62  KU955222.1    7.76%    passed     97.32%
+  63  OP927947.1    0.31%    passed     91.17%
+  64  OP927829.1    0.31%    passed     88.52%
+  65  OP927932.1    0.31%    passed     98.56%
+  66  OP927821.1    0.31%    passed     99.22%
+  67  OP927826.1    0.31%    passed     98.87%
+  68  OP927835.1    0.31%    passed     92.58%
+  69  OP927982.1    0.31%    passed     98.80%
+  70  OP927845.1    0.31%    passed     99.06%
+  71  OP927957.1    0.31%    passed     94.86%
+  72  OP927864.1    0.31%    passed     99.21%
+  73  OR045926.1    8.49%    passed     96.88%
+  74  OP927938.1    0.31%    passed     92.58%
+  75  OP927882.1    0.31%    passed     98.80%
+  76  OP927903.1    0.31%    passed     91.01%
+  77  OP927931.1    0.00%    passed     90.62%
+  78  OP927837.1    0.31%    passed     96.42%
+  79  OP927858.1    0.31%    passed     97.45%
+  80  OP927917.1    0.31%    passed     93.15%
+  81  OP927986.1    0.31%    passed     99.42%
+  82  OP927992.1    0.31%    passed     98.65%
+  83  OP927920.1    0.31%    passed     97.57%
+  84  OP927898.1    0.31%    passed     99.38%
+  85  MW455131.1    0.31%    passed     96.47%
+  86  PQ822255.1    0.31%    passed     98.00%
+  87  PQ822308.1    0.31%    passed     98.72%
+  88  PX103265.1    0.31%    passed     99.62%
+  89  PZ111144.1    0.31%    passed     99.98%
+  90  PQ822281.1    0.31%    passed     99.03%
+  91  PZ111146.1    0.31%    passed     91.14%
+  92  PQ822290.1    0.31%    passed     94.56%
+  93  PQ822282.1    0.31%    passed     97.84%
+  94  PX453150.1    0.31%    passed     98.65%
+  95  PQ822304.1    0.31%    passed     94.96%
+  96  PZ111147.1    0.31%    passed     94.51%
+  97  PZ111171.1    0.31%    passed     99.68%
+  98  PZ111193.1    0.31%    passed     99.59%
+  99  PZ111161.1    0.31%    passed     97.02%
+ 100  PZ111139.1    0.31%    passed     83.58%
+ 101  PQ822335.1    0.31%    passed     95.21%
+ 102  PZ111185.1    0.31%    passed     97.34%
+ 103  PX442151.1    0.31%    passed     98.48%
+ 104  PX442153.1    0.31%    passed     97.36%
+ 105  PQ822288.1    0.31%    passed     95.10%
+ 106  PZ111212.1    0.31%    passed     99.96%
+****  TOTAL         3.82%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: KU955239.1 is identical to KC297244.1 but kept for subsequent analysis
+NOTE: KU955235.1 is identical to KC297259.1 but kept for subsequent analysis
+NOTE: OP927938.1 is identical to OP927835.1 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.000128984 secs
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.004 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -4968.976
+Optimal log-likelihood: -4968.948
+Rate parameters:  A-C: 0.51898  A-G: 3.82861  A-T: 0.73428  C-G: 0.30721  C-T: 7.60941  G-T: 1.00000
+Base frequencies:  A: 0.405  C: 0.320  G: 0.107  T: 0.168
+Proportion of invariable sites: 0.309
+Gamma shape alpha: 1.652
+Parameters optimization took 1 rounds (0.024 sec)
+Time for fast ML tree search: 0.616 seconds
+
+NOTE: ModelFinder requires 11 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 966 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+Akaike Information Criterion:           TIM3+F+I+R2
+Corrected Akaike Information Criterion: TIM3+F+I+R2
+Bayesian Information Criterion:         TN+F+I+R2
+Best-fit model: TN+F+I+R2 chosen according to BIC
+
+All model information printed to results/revision/rsv_a_exclude_pair_reinferred_gcc.model.gz
+CPU time for ModelFinder: 13.289 seconds (0h:0m:13s)
+Wall-clock time for ModelFinder: 13.383 seconds (0h:0m:13s)
+
+NOTE: 2 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -4969.939
+2. Current log-likelihood: -4969.507
+Optimal log-likelihood: -4969.505
+Rate parameters:  A-C: 1.00000  A-G: 6.87993  A-T: 1.00000  C-G: 1.00000  C-T: 12.86739  G-T: 1.00000
+Base frequencies:  A: 0.405  C: 0.320  G: 0.107  T: 0.168
+Proportion of invariable sites: 0.343
+Site proportion and rates:  (0.586,1.135) (0.071,4.693)
+Parameters optimization took 2 rounds (0.035 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.019685 secs using 94.13% CPU
+Computing ML distances took 0.019804 sec (of wall-clock time) 0.018649 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000191927 secs using 99.52% CPU
+Constructing RapidNJ tree: done in 0.00035882 secs using 98.66% CPU
+Computing RapidNJ tree took 0.000580 sec (of wall-clock time) 0.000573 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -4988.521
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.482 second
+Computing log-likelihood of 98 initial trees ... 0.392 seconds
+Current best score: -4969.264
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -4968.840
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -4967.015
+Iteration 10 / LogL: -4967.906 / Time: 0h:0m:14s
+Iteration 20 / LogL: -4970.464 / Time: 0h:0m:15s
+Finish initializing candidate tree set (20)
+Current best tree score: -4967.015 / CPU time: 1.834
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -4968.522 / Time: 0h:0m:16s (0h:0m:6s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 31: -4966.201
+BETTER TREE FOUND at iteration 32: -4966.201
+Iteration 40 / LogL: -4986.592 / Time: 0h:0m:17s (0h:0m:8s left)
+Iteration 50 / LogL: -4966.216 / Time: 0h:0m:17s (0h:0m:7s left)
+Iteration 60 / LogL: -4998.847 / Time: 0h:0m:18s (0h:0m:6s left)
+Iteration 70 / LogL: -4966.214 / Time: 0h:0m:19s (0h:0m:5s left)
+Iteration 80 / LogL: -4979.705 / Time: 0h:0m:20s (0h:0m:4s left)
+Iteration 90 / LogL: -4974.978 / Time: 0h:0m:21s (0h:0m:3s left)
+Iteration 100 / LogL: -4966.217 / Time: 0h:0m:22s (0h:0m:2s left)
+Iteration 110 / LogL: -4966.208 / Time: 0h:0m:23s (0h:0m:1s left)
+Iteration 120 / LogL: -4966.206 / Time: 0h:0m:24s (0h:0m:1s left)
+Iteration 130 / LogL: -4966.211 / Time: 0h:0m:24s (0h:0m:0s left)
+TREE SEARCH COMPLETED AFTER 133 ITERATIONS / Time: 0h:0m:25s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -4966.201
+Optimal log-likelihood: -4966.198
+Rate parameters:  A-C: 1.00000  A-G: 6.93944  A-T: 1.00000  C-G: 1.00000  C-T: 12.98540  G-T: 1.00000
+Base frequencies:  A: 0.405  C: 0.320  G: 0.107  T: 0.168
+Proportion of invariable sites: 0.340
+Site proportion and rates:  (0.589,1.116) (0.071,4.798)
+Parameters optimization took 1 rounds (0.017 sec)
+BEST SCORE FOUND : -4966.198
+Total tree length: 0.642
+
+Total number of iterations: 133
+CPU time used for tree search: 11.720 sec (0h:0m:11s)
+Wall-clock time used for tree search: 11.790 sec (0h:0m:11s)
+Total CPU time used: 25.101 sec (0h:0m:25s)
+Total wall-clock time used: 25.276 sec (0h:0m:25s)
+
+Analysis results written to: 
+  IQ-TREE report:                results/revision/rsv_a_exclude_pair_reinferred_gcc.iqtree
+  Maximum-likelihood tree:       results/revision/rsv_a_exclude_pair_reinferred_gcc.treefile
+  Likelihood distances:          results/revision/rsv_a_exclude_pair_reinferred_gcc.mldist
+  Screen log file:               results/revision/rsv_a_exclude_pair_reinferred_gcc.log
+
+Date and Time: Sat Nov  7 20:07:59 2026

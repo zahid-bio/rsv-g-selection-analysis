@@ -1,0 +1,38 @@
+{
+  "revision_date_local": "2026-11-07",
+  "timezone": "America/Chicago",
+  "baseline_commit": "6670738",
+  "python": "3.11.17",
+  "biopython": "1.87",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "matplotlib": "3.11.2",
+  "requests": "2.34.2",
+  "hyphy_version": "2.5.100",
+  "hyphy_source_commit": "8a119b719d7cc06e07113286681954895db004bf",
+  "pair_exclusion": {
+    "taxa_removed": [
+      "KC297324.1",
+      "KU955276.1"
+    ],
+    "alignment_columns_retained": 322,
+    "tree": "original topology pruned; no new IQ-TREE search",
+    "global_branch_model_parameters": "refitted by HyPhy",
+    "srv": "Yes",
+    "branches": "All",
+    "pvalue": 0.05,
+    "resample": 0,
+    "ci": "No",
+    "threads": 4
+  },
+  "blast": {
+    "database": "refseq_rna",
+    "program": "blastn",
+    "megablast": true,
+    "hitlist_size": 5,
+    "date_local": "2026-11-07",
+    "query_source": "data/rsv_a_nt.fasta"
+  },
+  "tectonic": "0.15.0",
+  "original_raw_selection_outputs": "not changed"
+}

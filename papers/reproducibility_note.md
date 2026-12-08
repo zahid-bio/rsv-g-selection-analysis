@@ -1,5 +1,8 @@
 # Reproducibility Note
 
+Revision audit (7 November 2026): see `revision/REVISION_README.md`. The original notes below are supplemented by the reviewer-requested analyses in `results/revision/` and the corrected mapping/eligibility described here.
+
+
 ## Frozen Inputs
 
 - RSV-A input: `data/rsv_a_nt.fasta`, 108 records.
@@ -14,7 +17,7 @@
 - CCR: RSV-A2 residues 157-198.
 - CX3C motif: RSV-A2 residues 182-186.
 - C-terminal mucin-like domain: RSV-A2 residues 199-298.
-- The region definitions were specified and committed before RSV selected-site positions were inspected. This should be described as "pre-specified," not as formal preregistration unless an immutable external preregistration artifact is added.
+- The literature-defined targets are recorded in the original notebook. The first public commit already includes selected-site results, so the public history does not establish prospective specification. The study is retrospective and was not externally preregistered.
 
 ## Main Analysis Files
 
@@ -51,7 +54,7 @@ docker run --rm --mount type=bind,source="${PWD}",target=/data quay.io/biocontai
 ```
 
 **Input alignments:** Codon-aware alignments created from CDS files with MAFFT and back-translated to codon coordinates.
-**Input trees:** Maximum-likelihood trees inferred with IQ-TREE v3.1.3, unrooted, used as-is.
+**Input trees:** Maximum-likelihood topologies inferred with IQ-TREE v3.1.3, unrooted. HyPhy refits global branch lengths and model parameters; IQ-TREE branch lengths are not fixed during selection inference.
 **Output format:** JSON (native HyPhy MLE output).
 
 ### Parsed MEME Outputs
@@ -74,16 +77,7 @@ python code/parse_meme.py --p-cutoff 0.05 --out-dir results/meme
 
 All raw JSON and parsed CSV files are checksummed in `results/meme/SHA256SUMS`:
 
-```
-0E3B30E989C9F5FBA0E4B1BBF30CE77FD2DCAAC2F12E786B99C7ABAEC15407D6  flu_h3_ha_meme.json
-5B7F524A641FC6DCA2F4164794E4930D62B1E3F6D9FBE5B17AF1B625D7CA60D6  rsv_a_meme.json
-2990A19CE7ADBBD8168F7EB94AF4AC067BE58FDBC35D721D2331385AB153ED0B  rsv_b_meme.json
-77C9F5E39F79B0B5378DDE633F646301F95030EFCD531AF3FA2D54D30E36AE42  flu_h3_ha_meme_sites.csv
-D80B417105B082F071C1A4FBD7ECE078281C858AD707D11893AA8A0ACE1A8D64  rsv_a_meme_sites.csv
-3B4E453BAD1AE04EB3FDD55504179507040DED29767F8B738245B2502B32DB17  rsv_b_meme_sites.csv
-333E87B7DD85D6FA25761BC47E516B3839587A8D22A0F796DE2FC43AF4441BB0  summary_fel_meme_sites.csv
-CC69757E0A1CB1BB5B22CC9970C6B6041E6E86E4E78AF5343D293806F9F855B5  summary_meme_region_counts.csv
-```
+The authoritative current manifest is `results/meme/SHA256SUMS`; historical notebook hashes are not edited.
 
 Verify with: `cd results/meme && sha256sum -c SHA256SUMS`
 
@@ -105,9 +99,9 @@ Verify with: `cd results/meme && sha256sum -c SHA256SUMS`
 ## Multiple-testing correction (FDR)
 
 - Benjamini-Hochberg FDR q-values are computed across all codons per dataset and method by `code/apply_fdr.py`, writing `results/summary_fdr_qvalues.csv`. FDR is controlled at q <= 0.05.
-- Result: after FDR correction, **no RSV G site remains significant** (FEL or MEME) in either subtype. Only 3 influenza control sites survive: FEL codons 161 and 287 (antigenic sites A/E) and MEME codon 157 (antigenic site A).
+- Result: after FDR correction, **no RSV G diversifying site remains significant** (FEL or MEME) in either subtype. Only 3 influenza control sites survive: FEL codons 161 and 287 (antigenic sites A/E) and MEME codon 157 (antigenic site A).
 - Reproduce: `python code/apply_fdr.py --p-cutoff 0.05 --q-cutoff 0.05 --out results/summary_fdr_qvalues.csv`.
-- Interpretation: RSV site-level calls are screening-level; the study's inference rests on the threshold-free region-level analysis (unaffected by any per-site cutoff) and on the influenza control, whose antigenic signal survives FDR.
+- Interpretation: RSV site-level calls are screening-level; the regional comparison is exploratory, even though threshold-free. Spatial checks give assumption-dependent RSV-A results, and no shared-tree uncertainty is propagated. Some individual influenza sites survive FDR; this does not demonstrate an FDR-adjusted regional enrichment result.
 
 ## Recombination screen (GARD)
 
@@ -119,4 +113,14 @@ Verify with: `cd results/meme && sha256sum -c SHA256SUMS`
     --alignment /data/results/rsv_a_codon_aligned.fasta --output /data/results/rsv_a_gard.json \
     ENV="TOLERATE_NUMERICAL_ERRORS=1;"
   ```
-- Result: the exhaustive single-breakpoint scan found **no breakpoint improving the c-AIC** over the no-breakpoint model in either RSV-A (373 candidate breakpoints) or RSV-B (360 candidate breakpoints), and the multi-breakpoint genetic-algorithm search returned no c-AIC improvement. No evidence of recombination; single-tree FEL/MEME analyses are appropriate. Console logs: `results/rsv_a_gard_console.log`, `results/rsv_b_gard_console.log`.
+- Result: the exhaustive single-breakpoint scan found **no breakpoint improving the c-AIC** over the no-breakpoint model in either RSV-A (373 candidate breakpoints) or RSV-B (360 candidate breakpoints), and the multi-breakpoint genetic-algorithm search returned no c-AIC improvement. No improving breakpoint model was detected; this does not rule out recombination or its effects. Console logs: `results/rsv_a_gard_console.log`, `results/rsv_b_gard_console.log`.
+
+## Revision additions and corrections
+
+- Fresh source-feature collection dates: RSV-A 2007–2025 (108/108 dated); RSV-B 2007–2025 (111/115 dated). All 223 nucleotide sequences match current accession-version records.
+- Canonical RSV-B A2 residues 285–288 are absent after reference addition. The mapper restores positions downstream by uniquely aligning the retained reference to complete A2. There are 42 unmappable **alignment columns** in RSV-B, separate from these four absent reference residues; 294 residues are eligible for A2 mapping. CCR/mucin membership and regional statistics are unchanged. RSV-B enrichment permutations now use 294 eligible positions rather than 298.
+- Conventional rank/Fisher tests are exploratory and unadjusted. Block and circular-shift results, including the non-significant original RSV-A circular-shift result, are in `results/revision/spatial_robustness.csv`.
+- Pair exclusion uses 106 taxa and the same alignment columns. Separate fresh FEL fits use the pruned original topology and an independently re-inferred IQ-TREE/ModelFinder topology (seed 711001; TN+F+I+R2). These checks do not propagate comprehensive topology/realignment uncertainty.
+- Exact count-based power uses hypergeometric rejection and Fisher noncentral-hypergeometric sampling alternatives. A separate 160-replicate AliSim-to-FEL calibration adds sequence and estimation variability on the archived phylogenies; see its locked config and validation outputs. It does not simulate sampling, alignment reconstruction, or topology uncertainty.
+- Mucin, companion, and robustness comparisons are exploratory. Neither external registration nor public time-stamping of the CCR/CX3C targets before selected-site inspection is available.
+- CSV hashes in the MEME manifest are refreshed for canonical LF line endings; historical notebook hashes remain historical. The root-relative revision manifest covers the revised outputs.

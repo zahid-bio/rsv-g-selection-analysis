@@ -1,0 +1,22 @@
+[
+  {
+    "hit": "Human respiratory syncytial virus A isolate HRSV/A/UK/S2.ts1C/1995, complete genome",
+    "accession": "NC_001803",
+    "identity": 851,
+    "aligned_length": 895,
+    "query_start": 1,
+    "query_end": 895,
+    "query_length": 897,
+    "evalue": 0.0
+  },
+  {
+    "hit": "Human respiratory syncytial virus isolate HRSV/A/USA/001/198X, complete genome",
+    "accession": "NC_038235",
+    "identity": 807,
+    "aligned_length": 884,
+    "query_start": 1,
+    "query_end": 883,
+    "query_length": 897,
+    "evalue": 0.0
+  }
+]

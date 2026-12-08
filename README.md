@@ -1,24 +1,14 @@
-# RSV G selection analyses support constraint of the CX3C/cystine-noose core and diversification in mucin-like regions
+# RSV G selection patterns are consistent with CX3C/cystine-noose constraint and mucin-region diversification
 
 Reproducible pipeline and data for the manuscript by Zahid Ayomide Nassoro-Ally
 (Independent Researcher, Chicago, IL, USA; ORCID
 [0009-0002-0550-5115](https://orcid.org/0009-0002-0550-5115)).
 
-**Summary of findings.** Using a uniform align -> maximum-likelihood phylogeny -> FEL
-site-wise selection pipeline, validated on influenza H3N2 haemagglutinin, we find no
-enrichment of FEL-positive sites in the RSV G central conserved region (CCR) or CX3C
-motif in RSV-A, RSV-B, or a descriptive pooled summary (all one-sided enrichment
-*p* = 1.0). This is a negative enrichment result, not proof of absence, because only
-3-6 FEL-positive RSV sites are available for the site-count test. A threshold-free
-region-level analysis shows significantly lower CCR dN-dS than the mucin-like domain
-in RSV-A (Kruskal-Wallis *p* = 0.0275; CCR vs mucin *p* = 0.0066), with the same
-non-significant direction in RSV-B. All A2-mappable FEL-positive RSV sites fall in
-the C-terminal mucin-like domain. MEME was added as a secondary episodic-selection
-sensitivity analysis: it did not identify episodic diversifying selection in the
-CX3C motif, but it did flag one non-CX3C broader-CCR site in each RSV subtype, plus
-repeated mucin-domain and insertion/unmappable signals. Structural mapping onto the
-ordered CX3C/cystine-noose core (PDB 5WN9) is consistent with the FEL purifying
-signature over the functional motif.
+**Revision for EVB-26-0191 (PDFs built 17 November 2026).** The current manuscript source is `papers/RSV_G_SELECTION_PAPER.tex`. The clean and blue-marked revised PDFs are in `papers/revision/`; both include the completed second-pass checks and 160 validated sequence-to-FEL calibration fits. The originally submitted PDF in `papers/RSV_G_Selection_Paper.pdf` is preserved. Private journal correspondence is excluded from this repository.
+
+The site-count enrichment test remains null, and no RSV diversifying FEL/MEME site survives BH-FDR. The RSV-A CCR-versus-mucin rate shift is small-to-moderate (rank-biserial -0.264) and exploratory: block-permutation p = 0.0120–0.0157, circular-shift p = 0.0590. RSV-B remains non-significant. Excluding the two divergent taxa and refitting FEL retains the modest shift on both the pruned topology (-0.285) and a freshly re-inferred topology (-0.283). Spatial checks remain conditional on fitted rates and do not propagate shared-tree or rate-estimation uncertainty.
+
+The revision also reports the missing Fisher comparisons; adds exact conditional site-count power curves and a separate model-dependent sequence-to-FEL calibration; corrects canonical RSV-B tail mapping after deletion of A2 residues 285–288; and distinguishes unmappable alignment columns from missing reference residues. A fresh GenBank audit confirms all 223 archived sequences and corrects collection dates to 2007–2025 where available (four RSV-B dates missing). See `papers/revision/REVISION_README.md` for reproduction and a point-by-point file map.
 
 ## Repository structure
 
@@ -64,7 +54,7 @@ pip install -r requirements.txt
 |---|---|---|
 | MAFFT | 7.526 | codon-aware / protein alignment |
 | IQ-TREE | 3.1.3 | maximum-likelihood phylogeny + ModelFinder |
-| HyPhy (FEL/MEME) | 2.5.100 (Docker `quay.io/biocontainers/hyphy:2.5.100`) | pervasive and episodic site-wise selection |
+| HyPhy (FEL/MEME) | 2.5.100 (Docker `quay.io/biocontainers/hyphy:2.5.100--h74d3ee0_0`) | pervasive and episodic site-wise selection |
 | PyMOL (open-source) | 3.1.0 | structure rendering |
 
 Best-fit substitution models selected by ModelFinder: **TVM+F+I+R2** (influenza H3 HA),
@@ -84,14 +74,14 @@ and selection (HyPhy FEL/MEME) are external steps; their inputs and outputs are 
 6. **HyPhy FEL** - per-codon pervasive dN/dS (external).
 7. `code/parse_fel.py` - parse FEL JSON and list positively selected sites.
 8. `code/map_numbering.py`, `code/map_numbering_rsv.py` - map alignment columns to reference coordinates (H3 HA1; RSV-A2 M11486) via the reference added with MAFFT `--add --keeplength`.
-9. `code/functional_regions.py` - pre-specified region definitions (CCR 157-198, CX3C 182-186, mucin 199-298; H3 antigenic sites A-E). Locked before RSV selected-site positions were inspected.
+9. `code/functional_regions.py` - literature-defined regions (CCR 157-198, CX3C 182-186, mucin 199-298; H3 antigenic sites A-E). The original notebook records these targets; the first public commit already includes selected-site results, so public history does not establish prospective specification.
 10. `code/enrichment_test.py` - primary one-sided enrichment permutation test (10,000 permutations, seed 42).
 11. `code/posthoc_mucin_enrichment.py` - exploratory mucin-domain enrichment.
 12. `code/region_selection_analysis.py` - threshold-free region-level dN-dS test (Kruskal-Wallis + directional Mann-Whitney with rank-biserial effect sizes). Writes `results/*_region_selection.json` and per-codon CSVs.
 13. **HyPhy MEME** - secondary episodic site-wise sensitivity analysis (external).
 14. `code/parse_meme.py` - parse MEME JSON, map RSV sites to RSV-A2 coordinates, and write FEL/MEME comparison summaries under `results/meme/`.
 15. `code/apply_fdr.py` - Benjamini-Hochberg FDR q-values for FEL and MEME site-wise p-values (`results/summary_fdr_qvalues.csv`); FDR controlled at q <= 0.05.
-16. **HyPhy GARD** - recombination screen (`code/run_gard.sh`; requires MPI + `TOLERATE_NUMERICAL_ERRORS=1`). Writes `results/*_gard.json`.
+16. **HyPhy GARD** - recombination screen (`code/run_gard.sh`; runs Docker/MPI + `TOLERATE_NUMERICAL_ERRORS=1`). Writes `results/*_gard.json`.
 17. `code/make_figures.py` - permutation-null histograms, site lollipop, trees, and summary tables.
 18. `code/region_selection_figure.py` - per-codon dN-dS distribution figure.
 19. `code/structure_figure.py` - Matplotlib structure figure; also writes the B-factor-encoded PDB.
@@ -129,7 +119,7 @@ python code/parse_meme.py --p-cutoff 0.05 --out-dir results/meme
 | Structure panel (PyMOL) | `figures/rsv_g_ccd_structure_pymol.png` |
 | Full narrative + checksums | `notes/lab_notebook.txt` |
 | Manuscript source (LaTeX) | `papers/RSV_G_SELECTION_PAPER.tex` |
-| Compiled manuscript (PDF) | `papers/RSV_G_Selection_Paper.pdf` |
+| Original submitted manuscript (PDF; preserved baseline) | `papers/RSV_G_Selection_Paper.pdf` |
 
 ## License
 
@@ -149,8 +139,8 @@ sequences are public GenBank records; see the accession lists in `notes/`.
 If you use this pipeline or data, please cite the manuscript
 (`papers/RSV_G_SELECTION_PAPER.tex` / `papers/RSV_G_Selection_Paper.pdf`):
 
-> Nassoro-Ally ZA. RSV G selection analyses support constraint of the
-> CX3C/cystine-noose core and diversification in mucin-like regions. 2026.
+> Nassoro-Ally ZA. RSV G selection patterns are consistent with CX3C/cystine-noose
+> constraint and mucin-region diversification. Revised 2026.
 > GitHub: https://github.com/zahid-bio/rsv-g-selection-analysis
 
 Structure coordinates: RCSB PDB 5WN9.

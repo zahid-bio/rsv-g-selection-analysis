@@ -1,0 +1,9 @@
+# Direct Python dependencies used for the revision (Python 3.11.17).
+biopython==1.87
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2
+requests==2.34.2
+# Used only for automated PDF QA:
+pypdf==7.0.0
+pillow==13.0.0

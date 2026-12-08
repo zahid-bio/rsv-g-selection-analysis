@@ -15,18 +15,7 @@ MUCIN = set(range(199, fr.RSV_G_LENGTH + 1))
 PCUT = 0.05
 
 
-def build_aln_to_a2(aln_path, ref_id):
-    ref = next((r for r in SeqIO.parse(aln_path, "fasta") if r.id == ref_id), None)
-    if ref is None:
-        raise SystemExit(f"reference id {ref_id!r} not found in {aln_path}")
-    mapping, a2 = {}, 0
-    for col, aa in enumerate(str(ref.seq), start=1):
-        if aa == "-":
-            mapping[col] = None
-        else:
-            a2 += 1
-            mapping[col] = a2
-    return mapping, a2
+from map_numbering_rsv import build_aln_to_a2
 
 
 def region_of(a2):
@@ -164,7 +153,7 @@ def main(argv=None):
         "n_codons_total": len(per_codon),
         "region_definitions": {
             "Nterm": "A2 1-156", "CCR": "A2 157-198", "CX3C_nested": "A2 182-186",
-            "Mucin": "A2 199-298", "insertion": "no A2 residue (ON1 duplication)",
+            "Mucin": "A2 199-298", "insertion": "no A2 reference residue; insertion/unmappable",
         },
         "region_stats": regions,
         "tests": tests,
